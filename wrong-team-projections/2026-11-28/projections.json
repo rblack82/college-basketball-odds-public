@@ -1,6 +1,6 @@
 {
   "date": "2026-11-28",
-  "generated_at_utc": "2026-11-28T13:19:04.085Z",
+  "generated_at_utc": "2026-11-28T15:19:17.444Z",
   "torvik": [
     {
       "date": "2026-11-28",
@@ -572,7 +572,7 @@
   ],
   "torvik_retrieved_at_utc": "2026-11-28T13:19:04.085Z",
   "torvik_source": "Manual import of user-provided Bart Torvik daily schedule",
-  "torvik_collection_status": "manual",
+  "torvik_collection_status": "retained",
   "haslam": [
     {
       "date": "2026-11-28",
@@ -1133,7 +1133,7 @@
       "home_margin": 4.75
     }
   ],
-  "haslam_retrieved_at_utc": "2026-11-28T13:05:58.927Z",
+  "haslam_retrieved_at_utc": "2026-11-28T15:19:11.230Z",
   "haslam_source": "automated",
   "haslam_collection_status": "fresh"
 }
