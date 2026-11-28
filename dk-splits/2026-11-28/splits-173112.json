@@ -1,0 +1,233 @@
+{
+  "collected_at_central": "2026-11-28T17:31:12.480975-06:00",
+  "source": "https://dknetwork.draftkings.com/draftkings-sportsbook-betting-splits/",
+  "sport_id": "92483",
+  "moneyline_games": 10,
+  "spread_games": 11,
+  "games": [
+    {
+      "away": "Bethune-Cookman",
+      "home": "San Francisco",
+      "moneyline": {
+        "away": "Bethune-Cookman",
+        "home": "San Francisco",
+        "line": "-535",
+        "handle_pct": 69,
+        "bets_pct": 95,
+        "difference": -26
+      },
+      "spread": {
+        "away": "Bethune-Cookman",
+        "home": "San Francisco",
+        "line": "-9.5",
+        "handle_pct": 100,
+        "bets_pct": 81,
+        "difference": 19
+      },
+      "status": "FAIL"
+    },
+    {
+      "away": "California",
+      "home": "Minnesota",
+      "moneyline": {
+        "away": "California",
+        "home": "Minnesota",
+        "line": "-278",
+        "handle_pct": 95,
+        "bets_pct": 97,
+        "difference": -2
+      },
+      "spread": {
+        "away": "California",
+        "home": "Minnesota",
+        "line": "-6.5",
+        "handle_pct": 92,
+        "bets_pct": 71,
+        "difference": 21
+      },
+      "status": "FAIL"
+    },
+    {
+      "away": "Creighton",
+      "home": "Louisville",
+      "moneyline": {
+        "away": "Creighton",
+        "home": "Louisville",
+        "line": "-238",
+        "handle_pct": 67,
+        "bets_pct": 83,
+        "difference": -16
+      },
+      "spread": {
+        "away": "Creighton",
+        "home": "Louisville",
+        "line": "-6.5",
+        "handle_pct": 38,
+        "bets_pct": 45,
+        "difference": -7
+      },
+      "status": "FAIL"
+    },
+    {
+      "away": "Loyola Marymount",
+      "home": "UC San Diego",
+      "moneyline": {
+        "away": "Loyola Marymount",
+        "home": "UC San Diego",
+        "line": "-130",
+        "handle_pct": 52,
+        "bets_pct": 37,
+        "difference": 15
+      },
+      "spread": {
+        "away": "Loyola Marymount",
+        "home": "UC San Diego",
+        "line": "-1.5",
+        "handle_pct": 29,
+        "bets_pct": 50,
+        "difference": -21
+      },
+      "status": "FAIL"
+    },
+    {
+      "away": "Morehead State",
+      "home": "Charleston Southern",
+      "moneyline": {
+        "away": "Morehead State",
+        "home": "Charleston Southern",
+        "line": "-155",
+        "handle_pct": 72,
+        "bets_pct": 48,
+        "difference": 24
+      },
+      "spread": {
+        "away": "Morehead State",
+        "home": "Charleston Southern",
+        "line": "-3.5",
+        "handle_pct": 97,
+        "bets_pct": 50,
+        "difference": 47
+      },
+      "status": "PASS"
+    },
+    {
+      "away": "Portland State",
+      "home": "Southern Illinois",
+      "moneyline": {
+        "away": "Portland State",
+        "home": "Southern Illinois",
+        "line": "-270",
+        "handle_pct": 88,
+        "bets_pct": 94,
+        "difference": -6
+      },
+      "spread": {
+        "away": "Portland State",
+        "home": "Southern Illinois",
+        "line": "-6.5",
+        "handle_pct": 65,
+        "bets_pct": 70,
+        "difference": -5
+      },
+      "status": "FAIL"
+    },
+    {
+      "away": "Rider",
+      "home": "Army",
+      "moneyline": {
+        "away": "Rider",
+        "home": "Army",
+        "line": "-345",
+        "handle_pct": 73,
+        "bets_pct": 95,
+        "difference": -22
+      },
+      "spread": {
+        "away": "Rider",
+        "home": "Army",
+        "line": "-7.5",
+        "handle_pct": 20,
+        "bets_pct": 33,
+        "difference": -13
+      },
+      "status": "FAIL"
+    },
+    {
+      "away": "Saint Josephs",
+      "home": "Monmouth",
+      "moneyline": {
+        "away": "Saint Josephs",
+        "home": "Monmouth",
+        "line": "+164",
+        "handle_pct": 3,
+        "bets_pct": 11,
+        "difference": -8
+      },
+      "spread": {
+        "away": "Saint Josephs",
+        "home": "Monmouth",
+        "line": "+4.5",
+        "handle_pct": 32,
+        "bets_pct": 36,
+        "difference": -4
+      },
+      "status": "FAIL"
+    },
+    {
+      "away": "South Carolina State",
+      "home": "Duquesne",
+      "moneyline": {
+        "away": "South Carolina State",
+        "home": "Duquesne",
+        "line": "-2100",
+        "handle_pct": 52,
+        "bets_pct": 85,
+        "difference": -33
+      },
+      "spread": {
+        "away": "South Carolina State",
+        "home": "Duquesne",
+        "line": "-17.5",
+        "handle_pct": 4,
+        "bets_pct": 80,
+        "difference": -76
+      },
+      "status": "FAIL"
+    },
+    {
+      "away": "Stonehill",
+      "home": "Notre Dame",
+      "moneyline": null,
+      "spread": {
+        "away": "Stonehill",
+        "home": "Notre Dame",
+        "line": "-29.5",
+        "handle_pct": 67,
+        "bets_pct": 71,
+        "difference": -4
+      },
+      "status": "PENDING"
+    },
+    {
+      "away": "Utah Tech",
+      "home": "Santa Clara",
+      "moneyline": {
+        "away": "Utah Tech",
+        "home": "Santa Clara",
+        "line": "-2400",
+        "handle_pct": 88,
+        "bets_pct": 92,
+        "difference": -4
+      },
+      "spread": {
+        "away": "Utah Tech",
+        "home": "Santa Clara",
+        "line": "-17.5",
+        "handle_pct": 89,
+        "bets_pct": 82,
+        "difference": 7
+      },
+      "status": "FAIL"
+    }
+  ]
+}
