@@ -3,8 +3,8 @@ name: Collect Wrong Team Favored Projections
 on:
   workflow_dispatch:
   schedule:
-    # 8:30, 11:30, and 2:30 Central in either standard or daylight time.
-    - cron: '30 13,14,16,17,19,20 * * *'
+    # 6:30, 11:30, and 2:30 Central in either standard or daylight time.
+    - cron: '30 11,12,16,17,19,20 * * *'
 
 permissions:
   contents: write
@@ -27,7 +27,7 @@ jobs:
         run: |
           if [ "$EVENT_NAME" = "schedule" ]; then
             HOUR=$(TZ=America/Chicago date +%H)
-            if [ "$HOUR" != "08" ] && [ "$HOUR" != "11" ] && [ "$HOUR" != "14" ]; then
+            if [ "$HOUR" != "06" ] && [ "$HOUR" != "11" ] && [ "$HOUR" != "14" ]; then
               echo 'Outside Central scheduled projection collection windows'
               exit 0
             fi
