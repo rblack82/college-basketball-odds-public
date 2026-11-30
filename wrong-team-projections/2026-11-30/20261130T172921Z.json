@@ -1,0 +1,194 @@
+{
+  "date": "2026-11-30",
+  "generated_at_utc": "2026-11-30T17:29:21.724Z",
+  "torvik": [
+    {
+      "date": "2026-11-30",
+      "away": "Lindenwood",
+      "home": "Missouri St.",
+      "neutral": false,
+      "projected_favorite": "Missouri St.",
+      "home_margin": 6.3,
+      "win_probability": 0.74
+    },
+    {
+      "date": "2026-11-30",
+      "away": "Rider",
+      "home": "Connecticut",
+      "neutral": false,
+      "projected_favorite": "Connecticut",
+      "home_margin": 38,
+      "win_probability": 1
+    },
+    {
+      "date": "2026-11-30",
+      "away": "Southeast Missouri St.",
+      "home": "Wichita St.",
+      "neutral": false,
+      "projected_favorite": "Wichita St.",
+      "home_margin": 23.1,
+      "win_probability": 0.96
+    },
+    {
+      "date": "2026-11-30",
+      "away": "Montana St.",
+      "home": "South Dakota",
+      "neutral": false,
+      "projected_favorite": "Montana St.",
+      "home_margin": -6.2,
+      "win_probability": 0.72
+    },
+    {
+      "date": "2026-11-30",
+      "away": "Western Illinois",
+      "home": "Houston Christian",
+      "neutral": false,
+      "projected_favorite": "Houston Christian",
+      "home_margin": 13.7,
+      "win_probability": 0.91
+    },
+    {
+      "date": "2026-11-30",
+      "away": "Montana",
+      "home": "Arizona St.",
+      "neutral": false,
+      "projected_favorite": "Arizona St.",
+      "home_margin": 18.2,
+      "win_probability": 0.94
+    },
+    {
+      "date": "2026-11-30",
+      "away": "Binghamton",
+      "home": "Fairleigh Dickinson",
+      "neutral": false,
+      "projected_favorite": "Fairleigh Dickinson",
+      "home_margin": 1.7,
+      "win_probability": 0.57
+    },
+    {
+      "date": "2026-11-30",
+      "away": "Washington St.",
+      "home": "Murray St.",
+      "neutral": false,
+      "projected_favorite": "Murray St.",
+      "home_margin": 11.5,
+      "win_probability": 0.85
+    },
+    {
+      "date": "2026-11-30",
+      "away": "Florida A&M",
+      "home": "Kennesaw St.",
+      "neutral": false,
+      "projected_favorite": "Kennesaw St.",
+      "home_margin": 21.1,
+      "win_probability": 0.96
+    },
+    {
+      "date": "2026-11-30",
+      "away": "Chicago St.",
+      "home": "Evansville",
+      "neutral": false,
+      "projected_favorite": "Evansville",
+      "home_margin": 7.8,
+      "win_probability": 0.79
+    }
+  ],
+  "torvik_retrieved_at_utc": "2026-11-30T17:29:20.346Z",
+  "torvik_source": "automated",
+  "torvik_collection_status": "fresh",
+  "haslam": [
+    {
+      "date": "2026-11-30",
+      "away": "Rider",
+      "home": "UConn",
+      "neutral": false,
+      "away_score": 49.64,
+      "home_score": 90.75,
+      "home_margin": 41.11
+    },
+    {
+      "date": "2026-11-30",
+      "away": "SE Missouri St.",
+      "home": "Wichita State",
+      "neutral": false,
+      "away_score": 64.64,
+      "home_score": 88.96,
+      "home_margin": 24.32
+    },
+    {
+      "date": "2026-11-30",
+      "away": "Montana",
+      "home": "Arizona State",
+      "neutral": false,
+      "away_score": 67.81,
+      "home_score": 85.39,
+      "home_margin": 17.59
+    },
+    {
+      "date": "2026-11-30",
+      "away": "Washington St.",
+      "home": "Murray State",
+      "neutral": false,
+      "away_score": 77.58,
+      "home_score": 82.96,
+      "home_margin": 5.38
+    },
+    {
+      "date": "2026-11-30",
+      "away": "Montana State",
+      "home": "South Dakota",
+      "neutral": false,
+      "away_score": 79.79,
+      "home_score": 73.6,
+      "home_margin": -6.19
+    },
+    {
+      "date": "2026-11-30",
+      "away": "Florida A&M",
+      "home": "Kennesaw State",
+      "neutral": false,
+      "away_score": 61.7,
+      "home_score": 89.09,
+      "home_margin": 27.39
+    },
+    {
+      "date": "2026-11-30",
+      "away": "Chicago State",
+      "home": "Evansville",
+      "neutral": false,
+      "away_score": 67.3,
+      "home_score": 78.25,
+      "home_margin": 10.95
+    },
+    {
+      "date": "2026-11-30",
+      "away": "Lindenwood",
+      "home": "Missouri State",
+      "neutral": false,
+      "away_score": 68.31,
+      "home_score": 78.06,
+      "home_margin": 9.75
+    },
+    {
+      "date": "2026-11-30",
+      "away": "W. Illinois",
+      "home": "Houston Christian",
+      "neutral": false,
+      "away_score": 65.3,
+      "home_score": 77.36,
+      "home_margin": 12.06
+    },
+    {
+      "date": "2026-11-30",
+      "away": "Binghamton",
+      "home": "Fair. Dickinson",
+      "neutral": false,
+      "away_score": 70.69,
+      "home_score": 69.82,
+      "home_margin": -0.87
+    }
+  ],
+  "haslam_retrieved_at_utc": "2026-11-30T17:29:20.861Z",
+  "haslam_source": "automated",
+  "haslam_collection_status": "fresh"
+}
