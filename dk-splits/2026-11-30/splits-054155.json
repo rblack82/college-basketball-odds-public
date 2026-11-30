@@ -1,0 +1,198 @@
+{
+  "collected_at_central": "2026-11-30T05:41:55.084741-06:00",
+  "source": "https://dknetwork.draftkings.com/draftkings-sportsbook-betting-splits/",
+  "sport_id": "92483",
+  "moneyline_games": 7,
+  "spread_games": 10,
+  "games": [
+    {
+      "away": "Binghamton",
+      "home": "Fairleigh Dickinson",
+      "moneyline": {
+        "away": "Binghamton",
+        "home": "Fairleigh Dickinson",
+        "line": "-155",
+        "handle_pct": 8,
+        "bets_pct": 44,
+        "difference": -36
+      },
+      "spread": {
+        "away": "Binghamton",
+        "home": "Fairleigh Dickinson",
+        "line": "-3.5",
+        "handle_pct": 100,
+        "bets_pct": 100,
+        "difference": 0
+      },
+      "status": "FAIL"
+    },
+    {
+      "away": "Chicago State",
+      "home": "Evansville",
+      "moneyline": {
+        "away": "Chicago State",
+        "home": "Evansville",
+        "line": "-355",
+        "handle_pct": 99,
+        "bets_pct": 71,
+        "difference": 28
+      },
+      "spread": {
+        "away": "Chicago State",
+        "home": "Evansville",
+        "line": "-8.5",
+        "handle_pct": 99,
+        "bets_pct": 67,
+        "difference": 32
+      },
+      "status": "PASS"
+    },
+    {
+      "away": "Florida A&M",
+      "home": "Kennesaw State",
+      "moneyline": null,
+      "spread": {
+        "away": "Florida A&M",
+        "home": "Kennesaw State",
+        "line": "-26.5",
+        "handle_pct": 0,
+        "bets_pct": 14,
+        "difference": -14
+      },
+      "status": "PENDING"
+    },
+    {
+      "away": "Lindenwood",
+      "home": "Missouri State",
+      "moneyline": {
+        "away": "Lindenwood",
+        "home": "Missouri State",
+        "line": "-355",
+        "handle_pct": 100,
+        "bets_pct": 100,
+        "difference": 0
+      },
+      "spread": {
+        "away": "Lindenwood",
+        "home": "Missouri State",
+        "line": "-7.5",
+        "handle_pct": 100,
+        "bets_pct": 100,
+        "difference": 0
+      },
+      "status": "PASS"
+    },
+    {
+      "away": "Montana",
+      "home": "Arizona State",
+      "moneyline": {
+        "away": "Montana",
+        "home": "Arizona State",
+        "line": "-6500",
+        "handle_pct": 33,
+        "bets_pct": 83,
+        "difference": -50
+      },
+      "spread": {
+        "away": "Montana",
+        "home": "Arizona State",
+        "line": "-23.5",
+        "handle_pct": 0,
+        "bets_pct": 0,
+        "difference": 0
+      },
+      "status": "FAIL"
+    },
+    {
+      "away": "Montana State",
+      "home": "South Dakota",
+      "moneyline": {
+        "away": "Montana State",
+        "home": "South Dakota",
+        "line": "+160",
+        "handle_pct": 60,
+        "bets_pct": 12,
+        "difference": 48
+      },
+      "spread": {
+        "away": "Montana State",
+        "home": "South Dakota",
+        "line": "+4.5",
+        "handle_pct": 0,
+        "bets_pct": 0,
+        "difference": 0
+      },
+      "status": "PASS"
+    },
+    {
+      "away": "Rider",
+      "home": "UConn",
+      "moneyline": null,
+      "spread": {
+        "away": "Rider",
+        "home": "UConn",
+        "line": "-45.5",
+        "handle_pct": 29,
+        "bets_pct": 13,
+        "difference": 16
+      },
+      "status": "PENDING"
+    },
+    {
+      "away": "SE Missouri State",
+      "home": "Wichita State",
+      "moneyline": {
+        "away": "SE Missouri State",
+        "home": "Wichita State",
+        "line": "-4000",
+        "handle_pct": 3,
+        "bets_pct": 75,
+        "difference": -72
+      },
+      "spread": {
+        "away": "SE Missouri State",
+        "home": "Wichita State",
+        "line": "-19.5",
+        "handle_pct": 100,
+        "bets_pct": 57,
+        "difference": 43
+      },
+      "status": "FAIL"
+    },
+    {
+      "away": "Washington State",
+      "home": "Murray State",
+      "moneyline": {
+        "away": "Washington State",
+        "home": "Murray State",
+        "line": "-600",
+        "handle_pct": 14,
+        "bets_pct": 67,
+        "difference": -53
+      },
+      "spread": {
+        "away": "Washington State",
+        "home": "Murray State",
+        "line": "-10.5",
+        "handle_pct": 26,
+        "bets_pct": 31,
+        "difference": -5
+      },
+      "status": "FAIL"
+    },
+    {
+      "away": "Western Illinois",
+      "home": "Houston Christian",
+      "moneyline": null,
+      "spread": {
+        "away": "Western Illinois",
+        "home": "Houston Christian",
+        "line": "-13.5",
+        "handle_pct": 9,
+        "bets_pct": 25,
+        "difference": -16
+      },
+      "status": "PENDING"
+    }
+  ]
+}
