@@ -114,6 +114,19 @@ jobs:
           git add greg-lines/
           if ! git diff --cached --quiet; then
             git commit -m "Collect Greg Peterson daily lines"
-            git pull --rebase origin main
-            git push origin HEAD:main
+            for attempt in 1 2 3 4 5; do
+              if git pull --rebase origin main && git push origin HEAD:main; then
+                exit 0
+              fi
+              if [ -d .git/rebase-merge ] || [ -d .git/rebase-apply ]; then
+                git rebase --abort
+                echo "::error::Rebase conflict; refusing to overwrite existing data"
+                exit 1
+              fi
+              if [ "$attempt" -lt 5 ]; then
+                sleep $((attempt * 3))
+              fi
+            done
+            echo "::error::Unable to publish Greg lines after five attempts"
+            exit 1
           fi
