@@ -314,8 +314,8 @@ function setView(view){
 }
 document.querySelectorAll('.tab').forEach(b=>b.addEventListener('click',()=>setView(b.dataset.view)));
 function openStatShortcut(which){
- sortColumn=-1;sortDirection=1;shortcutFilter=which==='games'?null:which;
- setView('all');
+ sortColumn=-1;sortDirection=1;shortcutFilter=which==='games'||which==='plays'?null:which;
+ setView(which==='plays'?'model':'all');
  $('model-panel').scrollIntoView({behavior:'smooth',block:'start'});
 }
 ['games','moves','splits','plays'].forEach(id=>$(id).addEventListener('click',()=>openStatShortcut(id)));
