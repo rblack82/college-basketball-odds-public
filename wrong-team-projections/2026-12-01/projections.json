@@ -1,6 +1,6 @@
 {
   "date": "2026-12-01",
-  "generated_at_utc": "2026-12-01T13:36:14.714Z",
+  "generated_at_utc": "2026-12-01T17:39:27.767Z",
   "torvik": [
     {
       "date": "2026-12-01",
@@ -481,8 +481,8 @@
       "home": "Arizona",
       "neutral": false,
       "away_score": 60.9,
-      "home_score": 103.51,
-      "home_margin": 42.61
+      "home_score": 103.52,
+      "home_margin": 42.62
     },
     {
       "date": "2026-12-01",
@@ -498,9 +498,9 @@
       "away": "Northern Iowa",
       "home": "Kansas",
       "neutral": false,
-      "away_score": 62.4,
-      "home_score": 92.91,
-      "home_margin": 30.51
+      "away_score": 62.5,
+      "home_score": 92.71,
+      "home_margin": 30.21
     },
     {
       "date": "2026-12-01",
@@ -508,24 +508,24 @@
       "home": "Louisville",
       "neutral": false,
       "away_score": 78.05,
-      "home_score": 83.6,
-      "home_margin": 5.55
+      "home_score": 83.61,
+      "home_margin": 5.57
     },
     {
       "date": "2026-12-01",
       "away": "Columbia",
       "home": "St. John's",
       "neutral": false,
-      "away_score": 66.94,
-      "home_score": 91.29,
-      "home_margin": 24.35
+      "away_score": 66.93,
+      "home_score": 91.27,
+      "home_margin": 24.34
     },
     {
       "date": "2026-12-01",
       "away": "Oregon",
       "home": "UCLA",
       "neutral": false,
-      "away_score": 69.11,
+      "away_score": 69.1,
       "home_score": 79.18,
       "home_margin": 10.07
     },
@@ -534,70 +534,70 @@
       "away": "Rutgers",
       "home": "Indiana",
       "neutral": false,
-      "away_score": 74.61,
-      "home_score": 85.01,
-      "home_margin": 10.4
+      "away_score": 74.64,
+      "home_score": 85,
+      "home_margin": 10.37
     },
     {
       "date": "2026-12-01",
       "away": "Florida State",
       "home": "Tennessee",
       "neutral": false,
-      "away_score": 69.1,
-      "home_score": 78.52,
-      "home_margin": 9.43
+      "away_score": 69.08,
+      "home_score": 78.53,
+      "home_margin": 9.45
     },
     {
       "date": "2026-12-01",
       "away": "Ole Miss",
       "home": "Virginia Tech",
       "neutral": false,
-      "away_score": 77.72,
+      "away_score": 77.69,
       "home_score": 73.24,
-      "home_margin": -4.48
+      "home_margin": -4.45
     },
     {
       "date": "2026-12-01",
       "away": "Iowa",
       "home": "Purdue",
       "neutral": false,
-      "away_score": 65.74,
-      "home_score": 65.69,
-      "home_margin": -0.05
+      "away_score": 65.75,
+      "home_score": 65.68,
+      "home_margin": -0.07
     },
     {
       "date": "2026-12-01",
       "away": "Pittsburgh",
       "home": "Missouri",
       "neutral": false,
-      "away_score": 71.52,
-      "home_score": 78.12,
-      "home_margin": 6.6
+      "away_score": 71.54,
+      "home_score": 78.11,
+      "home_margin": 6.57
     },
     {
       "date": "2026-12-01",
       "away": "Alcorn State",
       "home": "Iowa State",
       "neutral": false,
-      "away_score": 52.7,
-      "home_score": 93.56,
-      "home_margin": 40.86
+      "away_score": 52.69,
+      "home_score": 93.58,
+      "home_margin": 40.9
     },
     {
       "date": "2026-12-01",
       "away": "Hofstra",
       "home": "Saint Mary's",
       "neutral": false,
-      "away_score": 59.41,
-      "home_score": 85.86,
-      "home_margin": 26.45
+      "away_score": 59.44,
+      "home_score": 85.83,
+      "home_margin": 26.39
     },
     {
       "date": "2026-12-01",
       "away": "Wagner",
       "home": "Marquette",
       "neutral": false,
-      "away_score": 50.31,
+      "away_score": 50.32,
       "home_score": 81.18,
       "home_margin": 30.86
     },
@@ -607,15 +607,15 @@
       "home": "West Virginia",
       "neutral": false,
       "away_score": 53.63,
-      "home_score": 80.94,
-      "home_margin": 27.31
+      "home_score": 80.93,
+      "home_margin": 27.3
     },
     {
       "date": "2026-12-01",
       "away": "South Carolina",
       "home": "NC State",
       "neutral": false,
-      "away_score": 71.4,
+      "away_score": 71.39,
       "home_score": 80.1,
       "home_margin": 8.71
     },
@@ -624,16 +624,16 @@
       "away": "Miss. Valley St.",
       "home": "Michigan",
       "neutral": false,
-      "away_score": 60.93,
-      "home_score": 99.99,
-      "home_margin": 39.06
+      "away_score": 60.91,
+      "home_score": 100.01,
+      "home_margin": 39.1
     },
     {
       "date": "2026-12-01",
       "away": "Auburn",
       "home": "Clemson",
       "neutral": false,
-      "away_score": 74.6,
+      "away_score": 74.61,
       "home_score": 71.22,
       "home_margin": -3.39
     },
@@ -642,27 +642,27 @@
       "away": "Arkansas",
       "home": "North Carolina",
       "neutral": false,
-      "away_score": 73.7,
+      "away_score": 73.69,
       "home_score": 78.45,
-      "home_margin": 4.75
+      "home_margin": 4.76
     },
     {
       "date": "2026-12-01",
       "away": "Stephen F. Austin",
       "home": "SMU",
       "neutral": false,
-      "away_score": 68.31,
-      "home_score": 83.22,
-      "home_margin": 14.9
+      "away_score": 68.41,
+      "home_score": 83.26,
+      "home_margin": 14.86
     },
     {
       "date": "2026-12-01",
       "away": "Wake Forest",
       "home": "LSU",
       "neutral": false,
-      "away_score": 73.07,
-      "home_score": 76.85,
-      "home_margin": 3.79
+      "away_score": 73.08,
+      "home_score": 76.84,
+      "home_margin": 3.76
     },
     {
       "date": "2026-12-01",
@@ -670,17 +670,17 @@
       "home": "Providence",
       "neutral": false,
       "away_score": 56.78,
-      "home_score": 83.36,
-      "home_margin": 26.58
+      "home_score": 83.34,
+      "home_margin": 26.56
     },
     {
       "date": "2026-12-01",
       "away": "Villanova",
       "home": "Temple",
       "neutral": false,
-      "away_score": 75.49,
-      "home_score": 67.5,
-      "home_margin": -7.99
+      "away_score": 75.5,
+      "home_score": 67.46,
+      "home_margin": -8.04
     },
     {
       "date": "2026-12-01",
@@ -688,7 +688,7 @@
       "home": "DePaul",
       "neutral": false,
       "away_score": 60.84,
-      "home_score": 81.67,
+      "home_score": 81.65,
       "home_margin": 20.82
     },
     {
@@ -696,27 +696,27 @@
       "away": "Wisconsin",
       "home": "Northwestern",
       "neutral": false,
-      "away_score": 70.83,
-      "home_score": 68.76,
-      "home_margin": -2.08
+      "away_score": 70.82,
+      "home_score": 68.78,
+      "home_margin": -2.04
     },
     {
       "date": "2026-12-01",
       "away": "Syracuse",
       "home": "Oklahoma",
       "neutral": false,
-      "away_score": 72.68,
-      "home_score": 75.42,
-      "home_margin": 2.74
+      "away_score": 72.72,
+      "home_score": 75.41,
+      "home_margin": 2.68
     },
     {
       "date": "2026-12-01",
       "away": "Boston College",
       "home": "Georgia",
       "neutral": false,
-      "away_score": 73.63,
-      "home_score": 79.68,
-      "home_margin": 6.05
+      "away_score": 73.64,
+      "home_score": 79.66,
+      "home_margin": 6.03
     },
     {
       "date": "2026-12-01",
@@ -724,8 +724,8 @@
       "home": "UCF",
       "neutral": false,
       "away_score": 65.52,
-      "home_score": 84.07,
-      "home_margin": 18.55
+      "home_score": 84.08,
+      "home_margin": 18.56
     },
     {
       "date": "2026-12-01",
@@ -733,70 +733,70 @@
       "home": "G. Washington",
       "neutral": false,
       "away_score": 63.78,
-      "home_score": 83.25,
-      "home_margin": 19.48
+      "home_score": 83.27,
+      "home_margin": 19.49
     },
     {
       "date": "2026-12-01",
       "away": "UT Arlington",
       "home": "Colorado State",
       "neutral": false,
-      "away_score": 65.93,
-      "home_score": 81.23,
-      "home_margin": 15.3
+      "away_score": 65.89,
+      "home_score": 81.33,
+      "home_margin": 15.44
     },
     {
       "date": "2026-12-01",
       "away": "Belmont",
       "home": "W. Kentucky",
       "neutral": false,
-      "away_score": 71.73,
-      "home_score": 82.37,
-      "home_margin": 10.64
+      "away_score": 71.74,
+      "home_score": 82.35,
+      "home_margin": 10.61
     },
     {
       "date": "2026-12-01",
       "away": "Albany",
       "home": "Penn State",
       "neutral": false,
-      "away_score": 64.45,
-      "home_score": 87.86,
-      "home_margin": 23.41
+      "away_score": 64.46,
+      "home_score": 87.88,
+      "home_margin": 23.42
     },
     {
       "date": "2026-12-01",
       "away": "UTEP",
       "home": "Colorado",
       "neutral": false,
-      "away_score": 68.39,
-      "home_score": 77.03,
-      "home_margin": 8.64
+      "away_score": 68.45,
+      "home_score": 77.01,
+      "home_margin": 8.56
     },
     {
       "date": "2026-12-01",
       "away": "Norfolk State",
       "home": "Seattle",
       "neutral": false,
-      "away_score": 62.28,
-      "home_score": 81.92,
-      "home_margin": 19.64
+      "away_score": 62.3,
+      "home_score": 81.91,
+      "home_margin": 19.61
     },
     {
       "date": "2026-12-01",
       "away": "Furman",
       "home": "Troy",
       "neutral": false,
-      "away_score": 75.5,
-      "home_score": 70.63,
-      "home_margin": -4.86
+      "away_score": 75.54,
+      "home_score": 70.62,
+      "home_margin": -4.92
     },
     {
       "date": "2026-12-01",
       "away": "Richmond",
       "home": "ECU",
       "neutral": false,
-      "away_score": 78.49,
-      "home_score": 72.41,
+      "away_score": 78.5,
+      "home_score": 72.42,
       "home_margin": -6.08
     },
     {
@@ -805,35 +805,35 @@
       "home": "URI",
       "neutral": false,
       "away_score": 61.34,
-      "home_score": 77.34,
-      "home_margin": 16
+      "home_score": 77.33,
+      "home_margin": 15.99
     },
     {
       "date": "2026-12-01",
       "away": "Tenn. Tech",
       "home": "MTSU",
       "neutral": false,
-      "away_score": 80.57,
-      "home_score": 77.84,
-      "home_margin": -2.73
-    },
-    {
-      "date": "2026-12-01",
-      "away": "Alabama A&M",
-      "home": "Chattanooga",
-      "neutral": false,
-      "away_score": 68.8,
-      "home_score": 80.41,
-      "home_margin": 11.61
+      "away_score": 80.58,
+      "home_score": 77.85,
+      "home_margin": -2.74
     },
     {
       "date": "2026-12-01",
       "away": "Boston U",
       "home": "Fordham",
       "neutral": false,
-      "away_score": 68.91,
-      "home_score": 75.45,
-      "home_margin": 6.54
+      "away_score": 68.92,
+      "home_score": 75.43,
+      "home_margin": 6.51
+    },
+    {
+      "date": "2026-12-01",
+      "away": "Alabama A&M",
+      "home": "Chattanooga",
+      "neutral": false,
+      "away_score": 68.79,
+      "home_score": 80.42,
+      "home_margin": 11.62
     },
     {
       "date": "2026-12-01",
@@ -841,7 +841,7 @@
       "home": "San Diego",
       "neutral": false,
       "away_score": 73.26,
-      "home_score": 79.66,
+      "home_score": 79.64,
       "home_margin": 6.39
     },
     {
@@ -849,17 +849,17 @@
       "away": "Pepperdine",
       "home": "Abil. Christian",
       "neutral": false,
-      "away_score": 82.23,
-      "home_score": 77.85,
-      "home_margin": -4.38
+      "away_score": 82.32,
+      "home_score": 77.45,
+      "home_margin": -4.87
     },
     {
       "date": "2026-12-01",
       "away": "Drexel",
       "home": "Old Dominion",
       "neutral": false,
-      "away_score": 67.72,
-      "home_score": 72.02,
+      "away_score": 67.73,
+      "home_score": 72.01,
       "home_margin": 4.29
     },
     {
@@ -867,7 +867,7 @@
       "away": "Mercer",
       "home": "Georgia State",
       "neutral": false,
-      "away_score": 74.17,
+      "away_score": 74.16,
       "home_score": 76.57,
       "home_margin": 2.4
     },
@@ -877,7 +877,7 @@
       "home": "La Salle",
       "neutral": false,
       "away_score": 76.26,
-      "home_score": 79.66,
+      "home_score": 79.67,
       "home_margin": 3.4
     },
     {
@@ -885,27 +885,27 @@
       "away": "Little Rock",
       "home": "Jacksonville St.",
       "neutral": false,
-      "away_score": 74.03,
-      "home_score": 76.69,
-      "home_margin": 2.66
+      "away_score": 74.01,
+      "home_score": 76.74,
+      "home_margin": 2.73
     },
     {
       "date": "2026-12-01",
       "away": "Portland",
       "home": "UC Davis",
       "neutral": false,
-      "away_score": 73.79,
-      "home_score": 79.93,
-      "home_margin": 6.14
+      "away_score": 73.72,
+      "home_score": 79.98,
+      "home_margin": 6.26
     },
     {
       "date": "2026-12-01",
       "away": "Denver",
       "home": "Air Force",
       "neutral": false,
-      "away_score": 80.49,
-      "home_score": 83.6,
-      "home_margin": 3.11
+      "away_score": 80.46,
+      "home_score": 83.61,
+      "home_margin": 3.14
     },
     {
       "date": "2026-12-01",
@@ -913,8 +913,8 @@
       "home": "VMI",
       "neutral": false,
       "away_score": 77.67,
-      "home_score": 76.65,
-      "home_margin": -1.02
+      "home_score": 76.64,
+      "home_margin": -1.03
     },
     {
       "date": "2026-12-01",
@@ -922,17 +922,17 @@
       "home": "Charleston So.",
       "neutral": false,
       "away_score": 74.64,
-      "home_score": 77.32,
-      "home_margin": 2.67
+      "home_score": 77.33,
+      "home_margin": 2.69
     },
     {
       "date": "2026-12-01",
       "away": "New Haven",
       "home": "Delaware State",
       "neutral": false,
-      "away_score": 67.68,
-      "home_score": 65.46,
-      "home_margin": -2.21
+      "away_score": 67.71,
+      "home_score": 65,
+      "home_margin": -2.71
     },
     {
       "date": "2026-12-01",
@@ -940,11 +940,11 @@
       "home": "West Georgia",
       "neutral": false,
       "away_score": 74.87,
-      "home_score": 73.2,
-      "home_margin": -1.67
+      "home_score": 73.21,
+      "home_margin": -1.66
     }
   ],
-  "haslam_retrieved_at_utc": "2026-12-01T13:36:08.645Z",
+  "haslam_retrieved_at_utc": "2026-12-01T17:39:21.577Z",
   "haslam_source": "automated",
   "haslam_collection_status": "fresh"
 }
