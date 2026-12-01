@@ -252,6 +252,14 @@ document.querySelectorAll('.wrong-sort-head').forEach(btn=>btn.addEventListener(
  btn.parentElement.setAttribute('aria-sort',wrongSortDirection===1?'ascending':'descending');
  sortWrongRows();renderWrongRows();
 }));
+function updateWrongAlert(count){
+ const tab=$('tab-wrong'),badge=$('wrongCount');
+ const active=Number.isInteger(count)&&count>0;
+ tab.classList.toggle('ranked-alert',active);
+ badge.hidden=!active;
+ badge.textContent=active?String(count):'';
+ tab.setAttribute('aria-label',active?'Wrong Team Favored: '+count+' qualifying games':'Wrong Team Favored');
+}
 function renderWrongTeam(latest,day,gm,projections){
  const gameRows=[],torvik=projections?.torvik||[],haslam=projections?.haslam||[];
  for(const e of events(latest)){
@@ -293,7 +301,7 @@ function renderWrongTeam(latest,day,gm,projections){
  $('wrongSources').textContent=projections?
   'Torvik retrieved: '+centralTime(projections.torvik_retrieved_at_utc||projections.generated_at_utc)+' · Haslametrics retrieved: '+centralTime(projections.haslam_retrieved_at_utc||projections.generated_at_utc):
   'Torvik: awaiting update · Haslametrics: awaiting update';
- $('wrongCount').textContent=plays;$('wrongCount').hidden=!plays;
+ updateWrongAlert(plays);
 }
 
 let allRows=[],currentRows=[],activeView='model',sortColumn=-1,sortDirection=1,shortcutFilter=null;
@@ -427,7 +435,7 @@ async function load(){
   if(!s.length){
    $('rankedStatus').textContent='No published odds for this date.';$('rankedRows').innerHTML='<tr><td colspan="6">No published odds yet.</td></tr>';
    $('gregStatus').textContent='No odds snapshots published for this date.';$('message').textContent='No odds snapshots published for this date.';
-   $('wrongStatus').textContent='No odds snapshots published for this date.';$('wrongSources').textContent='Torvik: awaiting update · Haslametrics: awaiting update';$('wrongRows').innerHTML='<tr><td colspan="6">No published odds yet.</td></tr>';$('wrongCount').hidden=true;
+   $('wrongStatus').textContent='No odds snapshots published for this date.';$('wrongSources').textContent='Torvik: awaiting update · Haslametrics: awaiting update';$('wrongRows').innerHTML='<tr><td colspan="6">No published odds yet.</td></tr>';updateWrongAlert(0);
    allRows=[];setView(activeView);['games','moves','splits','plays'].forEach(id=>$(id).textContent='0');$('times').textContent='';return;
   }
   const sf=splitFiles.filter(f=>f.name.endsWith('.json')).sort((a,b)=>a.name.localeCompare(b.name)),gf=gregFiles.find(f=>f.name==='lines.csv'),pf=projectionFiles.find(f=>f.name==='projections.json');
@@ -479,7 +487,7 @@ async function load(){
   $('games').textContent=total;$('moves').textContent=moves;$('splits').textContent=passing;$('plays').textContent=plays;
   $('times').textContent=`Baseline odds: ${snapshotTime(baseline,s[0])} · Current odds: ${snapshotTime(latest,s.at(-1))} · Splits: ${splitData?.collected_at_central?centralTime(splitData.collected_at_central):'unavailable'} · Greg: ${gf?'sheet available':'unavailable'} · ${comparable} games with comparable odds.`;
   $('message').textContent=`Showing ${day} · ${rows.length} games evaluated · Last refreshed ${centralTime(new Date())}`;
- }catch(err){$('wrongStatus').textContent='Wrong Team Favored data unavailable; refresh the report.';$('wrongSources').textContent='Projection retrieval time unavailable';$('message').innerHTML=`<span class="error">Unable to load report: ${esc(err.message)}. Try refreshing in a minute.</span>`;$('rows').innerHTML='<tr><td colspan="10">Data temporarily unavailable.</td></tr>'}
+ }catch(err){updateWrongAlert(0);$('wrongStatus').textContent='Wrong Team Favored data unavailable; refresh the report.';$('wrongSources').textContent='Projection retrieval time unavailable';$('message').innerHTML=`<span class="error">Unable to load report: ${esc(err.message)}. Try refreshing in a minute.</span>`;$('rows').innerHTML='<tr><td colspan="10">Data temporarily unavailable.</td></tr>'}
 }
 
 $('date').value=centralDate();$('refresh').addEventListener('click',load);$('date').addEventListener('change',load);load();
