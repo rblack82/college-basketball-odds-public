@@ -1,6 +1,6 @@
 {
   "date": "2026-12-01",
-  "generated_at_utc": "2026-12-01T19:10:01.953Z",
+  "generated_at_utc": "2026-12-01T23:54:32.346Z",
   "torvik": [
     {
       "date": "2026-12-01",
@@ -473,7 +473,7 @@
   ],
   "torvik_retrieved_at_utc": "2026-12-01T19:10:01.279Z",
   "torvik_source": "automated",
-  "torvik_collection_status": "fresh",
+  "torvik_collection_status": "retained",
   "haslam": [
     {
       "date": "2026-12-01",
@@ -944,7 +944,7 @@
       "home_margin": -1.66
     }
   ],
-  "haslam_retrieved_at_utc": "2026-12-01T19:10:01.334Z",
+  "haslam_retrieved_at_utc": "2026-12-01T23:54:26.221Z",
   "haslam_source": "automated",
   "haslam_collection_status": "fresh"
 }
