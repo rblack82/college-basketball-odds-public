@@ -399,7 +399,10 @@ async function loadRankedWatch(latest,day){
   const ranked=new Map();
   for(const entry of ap.ranks){
    const team=entry.team||{};
-   const names=[team.displayName,team.name,team.shortDisplayName,team.location,team.nickname,entry.teamName].filter(Boolean);
+   const names=[team.displayName,team.name,team.shortDisplayName,team.location,entry.teamName].filter(Boolean);
+   const identity=[team.displayName,team.name,team.shortDisplayName,team.location,team.nickname,team.abbreviation,entry.teamName].filter(Boolean).join(' ');
+   if(/miami/i.test(identity)&&/hurricanes|\bflorida\b|\bfl\b/i.test(identity))names.push('Miami (FL)');
+   if(/miami/i.test(identity)&&/redhawks|\bohio\b|\boh\b/i.test(identity))names.push('Miami (OH)');
    const rank=Number(entry.current||entry.rank||entry.position);
    if(rank>=1&&rank<=25)for(const name of names)ranked.set(teamKey(name),rank);
   }
@@ -408,7 +411,10 @@ async function loadRankedWatch(latest,day){
    if(centralDate(new Date(e.event_date))!==day)continue;
    const home=e.teams?.find(t=>t.is_home),away=e.teams?.find(t=>t.is_away),ml=market(e,'moneyline');
    if(!home||!away||!ml||ml.price>=0)continue;
-   const hr=ranked.get(teamKey(home.name)),ar=ranked.get(teamKey(away.name));
+   const hr=ranked.get(teamKey(home.name))||ranked.get(teamKey(home.name+' '+(home.mascot||''))),ar=ranked.get(teamKey(away.name))||ranked.get(teamKey(away.name+' '+(away.mascot||'')));
+   const sourceHomeRank=Number(home.ranking);
+   // A positive Top 25 rank in the odds feed is a conservative veto, not proof of AP rank.
+   if(sourceHomeRank>=1&&sourceHomeRank<=25)continue;
    if(ar&&!hr)matches.push({home:home.name,away:away.name,rank:ar,ml:ml.price,spread:market(e,'handicap')?.spread,time:e.event_date});
   }
   if(request!==rankedWatchRequest||$('date').value!==day)return;
