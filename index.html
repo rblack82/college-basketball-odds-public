@@ -247,7 +247,7 @@ function renderWrongRows(){
   esc(x.h)+'</b><br><small>vs '+esc(x.a)+'</small><br><small>'+esc(gameStartTime(x.time))+'</small></td><td>'+
   '<b>'+esc(x.fav)+'</b> '+(x.dogSpread==null?'—':fmt(-x.dogSpread))+
   '</td><td>'+(x.greg?handicapLine(x.greg,x.gregLine,x.gregResult):'—')+'</td><td>'+projectedLine(x,x.tm,x.torvikResult)+'</td><td>'+projectedLine(x,x.hm,x.haslamResult)+'</td><td>'+badge(x.result)+'</td></tr>').join(''):
-  '<tr><td colspan="6">No games with an unambiguous DK moneyline favorite for this date.</td></tr>';
+  '<tr><td colspan="6">No games with an unambiguous DK spread favorite for this date.</td></tr>';
 
 }
 document.querySelectorAll('.wrong-sort-head').forEach(btn=>btn.addEventListener('click',()=>{
@@ -271,9 +271,9 @@ function renderWrongTeam(latest,day,gm,projections){
   if(centralDate(new Date(e.event_date))!==day)continue;
   const h=e.teams?.find(t=>t.is_home),a=e.teams?.find(t=>t.is_away);
   if(!h||!a)continue;
-  const hp=teamMoneyline(e,h),ap=teamMoneyline(e,a),spread=market(e,'handicap')?.spread;
-  const dogHome=hp>0&&ap<0?true:hp<0&&ap>0?false:null;
-  if(dogHome==null)continue; // no unambiguous DK moneyline favorite
+  const spread=market(e,'handicap')?.spread;
+  const dogHome=Number.isFinite(spread)&&spread!==0?spread>0:null;
+  if(dogHome==null)continue; // no unambiguous DK spread favorite
   const dog=dogHome?h:a,fav=dogHome?a:h;
   const dogSpread=spread==null?null:dogHome?spread:-spread;
   const lineOK=dogSpread!=null&&dogSpread>0;
