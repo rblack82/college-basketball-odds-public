@@ -1,0 +1,229 @@
+{
+  "date": "2026-12-03",
+  "generated_at_utc": "2026-12-03T11:40:11.661Z",
+  "torvik": [],
+  "torvik_retrieved_at_utc": null,
+  "torvik_source": null,
+  "torvik_collection_status": "unavailable",
+  "haslam": [
+    {
+      "date": "2026-12-03",
+      "away": "W. Illinois",
+      "home": "Indiana",
+      "neutral": false,
+      "away_score": 52.74,
+      "home_score": 90.92,
+      "home_margin": 38.18
+    },
+    {
+      "date": "2026-12-03",
+      "away": "Coppin State",
+      "home": "VCU",
+      "neutral": false,
+      "away_score": 58.87,
+      "home_score": 85.37,
+      "home_margin": 26.51
+    },
+    {
+      "date": "2026-12-03",
+      "away": "UCSB",
+      "home": "CSU Bakersfield",
+      "neutral": false,
+      "away_score": 84.81,
+      "home_score": 70.44,
+      "home_margin": -14.37
+    },
+    {
+      "date": "2026-12-03",
+      "away": "JMU",
+      "home": "Elon",
+      "neutral": false,
+      "away_score": 77.03,
+      "home_score": 73.16,
+      "home_margin": -3.87
+    },
+    {
+      "date": "2026-12-03",
+      "away": "Wright State",
+      "home": "Milwaukee",
+      "neutral": false,
+      "away_score": 77.78,
+      "home_score": 72.82,
+      "home_margin": -4.96
+    },
+    {
+      "date": "2026-12-03",
+      "away": "Washington St.",
+      "home": "S. Illinois",
+      "neutral": false,
+      "away_score": 80.87,
+      "home_score": 78.11,
+      "home_margin": -2.75
+    },
+    {
+      "date": "2026-12-03",
+      "away": "UC Riverside",
+      "home": "UC Irvine",
+      "neutral": false,
+      "away_score": 66.18,
+      "home_score": 78.05,
+      "home_margin": 11.87
+    },
+    {
+      "date": "2026-12-03",
+      "away": "Utah Valley",
+      "home": "Long Beach St.",
+      "neutral": false,
+      "away_score": 80.98,
+      "home_score": 73.78,
+      "home_margin": -7.2
+    },
+    {
+      "date": "2026-12-03",
+      "away": "Cal Baptist",
+      "home": "UC San Diego",
+      "neutral": false,
+      "away_score": 65.52,
+      "home_score": 80.68,
+      "home_margin": 15.16
+    },
+    {
+      "date": "2026-12-03",
+      "away": "Princeton",
+      "home": "Vermont",
+      "neutral": false,
+      "away_score": 72.57,
+      "home_score": 69.02,
+      "home_margin": -3.55
+    },
+    {
+      "date": "2026-12-03",
+      "away": "Sacramento St.",
+      "home": "CSU Fullerton",
+      "neutral": false,
+      "away_score": 79.19,
+      "home_score": 89.01,
+      "home_margin": 9.82
+    },
+    {
+      "date": "2026-12-03",
+      "away": "E. Washington",
+      "home": "Portland State",
+      "neutral": false,
+      "away_score": 70.78,
+      "home_score": 78.98,
+      "home_margin": 8.19
+    },
+    {
+      "date": "2026-12-03",
+      "away": "Cal Poly",
+      "home": "CSU Northridge",
+      "neutral": false,
+      "away_score": 83.54,
+      "home_score": 90.05,
+      "home_margin": 6.51
+    },
+    {
+      "date": "2026-12-03",
+      "away": "N. Illinois",
+      "home": "Green Bay",
+      "neutral": false,
+      "away_score": 73.12,
+      "home_score": 72.83,
+      "home_margin": -0.29
+    },
+    {
+      "date": "2026-12-03",
+      "away": "Grambling State",
+      "home": "Howard",
+      "neutral": false,
+      "away_score": 68.19,
+      "home_score": 76.83,
+      "home_margin": 8.64
+    },
+    {
+      "date": "2026-12-03",
+      "away": "Missouri State",
+      "home": "Arkansas State",
+      "neutral": false,
+      "away_score": 76.28,
+      "home_score": 83.01,
+      "home_margin": 6.72
+    },
+    {
+      "date": "2026-12-03",
+      "away": "Weber State",
+      "home": "Utah Tech",
+      "neutral": false,
+      "away_score": 74.09,
+      "home_score": 82.17,
+      "home_margin": 8.08
+    },
+    {
+      "date": "2026-12-03",
+      "away": "UC Davis",
+      "home": "North Dakota St.",
+      "neutral": false,
+      "away_score": 71.47,
+      "home_score": 76.41,
+      "home_margin": 4.93
+    },
+    {
+      "date": "2026-12-03",
+      "away": "Montana",
+      "home": "N. Arizona",
+      "neutral": false,
+      "away_score": 71.36,
+      "home_score": 74.37,
+      "home_margin": 3.01
+    },
+    {
+      "date": "2026-12-03",
+      "away": "Idaho State",
+      "home": "Southern Utah",
+      "neutral": false,
+      "away_score": 75.68,
+      "home_score": 76.24,
+      "home_margin": 0.57
+    },
+    {
+      "date": "2026-12-03",
+      "away": "UTRGV",
+      "home": "Nicholls",
+      "neutral": false,
+      "away_score": 72.72,
+      "home_score": 70.38,
+      "home_margin": -2.34
+    },
+    {
+      "date": "2026-12-03",
+      "away": "Idaho",
+      "home": "N. Colorado",
+      "neutral": false,
+      "away_score": 74.47,
+      "home_score": 74.11,
+      "home_margin": -0.36
+    },
+    {
+      "date": "2026-12-03",
+      "away": "South Dakota",
+      "home": "North Florida",
+      "neutral": false,
+      "away_score": 81.71,
+      "home_score": 84.32,
+      "home_margin": 2.61
+    },
+    {
+      "date": "2026-12-03",
+      "away": "Binghamton",
+      "home": "Le Moyne",
+      "neutral": false,
+      "away_score": 74.77,
+      "home_score": 74.62,
+      "home_margin": -0.16
+    }
+  ],
+  "haslam_retrieved_at_utc": "2026-12-03T11:40:05.251Z",
+  "haslam_source": "automated",
+  "haslam_collection_status": "fresh"
+}
