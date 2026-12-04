@@ -1,0 +1,380 @@
+{
+  "collected_at_central": "2026-12-04T07:28:49.295286-06:00",
+  "source": "https://dknetwork.draftkings.com/draftkings-sportsbook-betting-splits/",
+  "sport_id": "92483",
+  "moneyline_games": 17,
+  "spread_games": 18,
+  "games": [
+    {
+      "away": "Bradley",
+      "home": "North Texas",
+      "moneyline": {
+        "away": "Bradley",
+        "home": "North Texas",
+        "line": "-425",
+        "handle_pct": 99,
+        "bets_pct": 99,
+        "difference": 0
+      },
+      "spread": {
+        "away": "Bradley",
+        "home": "North Texas",
+        "line": "-8.5",
+        "handle_pct": 0,
+        "bets_pct": 0,
+        "difference": 0
+      },
+      "status": "PASS"
+    },
+    {
+      "away": "Brown",
+      "home": "Bryant",
+      "moneyline": {
+        "away": "Brown",
+        "home": "Bryant",
+        "line": "-142",
+        "handle_pct": 11,
+        "bets_pct": 69,
+        "difference": -58
+      },
+      "spread": {
+        "away": "Brown",
+        "home": "Bryant",
+        "line": "-2.5",
+        "handle_pct": 100,
+        "bets_pct": 57,
+        "difference": 43
+      },
+      "status": "FAIL"
+    },
+    {
+      "away": "Columbia",
+      "home": "New Haven",
+      "moneyline": {
+        "away": "Columbia",
+        "home": "New Haven",
+        "line": "+320",
+        "handle_pct": 61,
+        "bets_pct": 16,
+        "difference": 45
+      },
+      "spread": {
+        "away": "Columbia",
+        "home": "New Haven",
+        "line": "+8.5",
+        "handle_pct": 31,
+        "bets_pct": 50,
+        "difference": -19
+      },
+      "status": "FAIL"
+    },
+    {
+      "away": "Florida A&M",
+      "home": "Norfolk State",
+      "moneyline": {
+        "away": "Florida A&M",
+        "home": "Norfolk State",
+        "line": "-290",
+        "handle_pct": 100,
+        "bets_pct": 100,
+        "difference": 0
+      },
+      "spread": {
+        "away": "Florida A&M",
+        "home": "Norfolk State",
+        "line": "-6.5",
+        "handle_pct": 100,
+        "bets_pct": 100,
+        "difference": 0
+      },
+      "status": "PASS"
+    },
+    {
+      "away": "Grambling",
+      "home": "Tennessee State",
+      "moneyline": {
+        "away": "Grambling",
+        "home": "Tennessee State",
+        "line": "-278",
+        "handle_pct": 100,
+        "bets_pct": 93,
+        "difference": 7
+      },
+      "spread": {
+        "away": "Grambling",
+        "home": "Tennessee State",
+        "line": "-6.5",
+        "handle_pct": 100,
+        "bets_pct": 100,
+        "difference": 0
+      },
+      "status": "PASS"
+    },
+    {
+      "away": "Harvard",
+      "home": "Duke",
+      "moneyline": null,
+      "spread": {
+        "away": "Harvard",
+        "home": "Duke",
+        "line": "-32.5",
+        "handle_pct": 98,
+        "bets_pct": 90,
+        "difference": 8
+      },
+      "status": "PENDING"
+    },
+    {
+      "away": "Hawaii",
+      "home": "Loyola Marymount",
+      "moneyline": {
+        "away": "Hawaii",
+        "home": "Loyola Marymount",
+        "line": "-175",
+        "handle_pct": 75,
+        "bets_pct": 98,
+        "difference": -23
+      },
+      "spread": {
+        "away": "Hawaii",
+        "home": "Loyola Marymount",
+        "line": "-3.5",
+        "handle_pct": 95,
+        "bets_pct": 60,
+        "difference": 35
+      },
+      "status": "FAIL"
+    },
+    {
+      "away": "Kansas State",
+      "home": "Seton Hall",
+      "moneyline": {
+        "away": "Kansas State",
+        "home": "Seton Hall",
+        "line": "-395",
+        "handle_pct": 96,
+        "bets_pct": 98,
+        "difference": -2
+      },
+      "spread": {
+        "away": "Kansas State",
+        "home": "Seton Hall",
+        "line": "-8.5",
+        "handle_pct": 100,
+        "bets_pct": 100,
+        "difference": 0
+      },
+      "status": "FAIL"
+    },
+    {
+      "away": "Lafayette",
+      "home": "Fairleigh Dickinson",
+      "moneyline": {
+        "away": "Lafayette",
+        "home": "Fairleigh Dickinson",
+        "line": "-105",
+        "handle_pct": 91,
+        "bets_pct": 33,
+        "difference": 58
+      },
+      "spread": {
+        "away": "Lafayette",
+        "home": "Fairleigh Dickinson",
+        "line": "+1.5",
+        "handle_pct": 100,
+        "bets_pct": 100,
+        "difference": 0
+      },
+      "status": "PASS"
+    },
+    {
+      "away": "Manhattan",
+      "home": "Fairfield",
+      "moneyline": {
+        "away": "Manhattan",
+        "home": "Fairfield",
+        "line": "-360",
+        "handle_pct": 37,
+        "bets_pct": 53,
+        "difference": -16
+      },
+      "spread": {
+        "away": "Manhattan",
+        "home": "Fairfield",
+        "line": "-7.5",
+        "handle_pct": 91,
+        "bets_pct": 50,
+        "difference": 41
+      },
+      "status": "FAIL"
+    },
+    {
+      "away": "Merrimack",
+      "home": "Siena",
+      "moneyline": {
+        "away": "Merrimack",
+        "home": "Siena",
+        "line": "-192",
+        "handle_pct": 99,
+        "bets_pct": 80,
+        "difference": 19
+      },
+      "spread": {
+        "away": "Merrimack",
+        "home": "Siena",
+        "line": "-4.5",
+        "handle_pct": 100,
+        "bets_pct": 56,
+        "difference": 44
+      },
+      "status": "PASS"
+    },
+    {
+      "away": "Mount Saint Marys",
+      "home": "Niagara",
+      "moneyline": {
+        "away": "Mount Saint Marys",
+        "home": "Niagara",
+        "line": "-135",
+        "handle_pct": 30,
+        "bets_pct": 67,
+        "difference": -37
+      },
+      "spread": {
+        "away": "Mount Saint Marys",
+        "home": "Niagara",
+        "line": "-2.5",
+        "handle_pct": 0,
+        "bets_pct": 0,
+        "difference": 0
+      },
+      "status": "FAIL"
+    },
+    {
+      "away": "Quinnipiac",
+      "home": "Iona",
+      "moneyline": {
+        "away": "Quinnipiac",
+        "home": "Iona",
+        "line": "-175",
+        "handle_pct": 25,
+        "bets_pct": 69,
+        "difference": -44
+      },
+      "spread": {
+        "away": "Quinnipiac",
+        "home": "Iona",
+        "line": "-3.5",
+        "handle_pct": 97,
+        "bets_pct": 50,
+        "difference": 47
+      },
+      "status": "FAIL"
+    },
+    {
+      "away": "Rider",
+      "home": "Canisius",
+      "moneyline": {
+        "away": "Rider",
+        "home": "Canisius",
+        "line": "-162",
+        "handle_pct": 100,
+        "bets_pct": 100,
+        "difference": 0
+      },
+      "spread": {
+        "away": "Rider",
+        "home": "Canisius",
+        "line": "-2.5",
+        "handle_pct": 100,
+        "bets_pct": 67,
+        "difference": 33
+      },
+      "status": "PASS"
+    },
+    {
+      "away": "Sacred Heart",
+      "home": "Marist",
+      "moneyline": {
+        "away": "Sacred Heart",
+        "home": "Marist",
+        "line": "-175",
+        "handle_pct": 97,
+        "bets_pct": 75,
+        "difference": 22
+      },
+      "spread": {
+        "away": "Sacred Heart",
+        "home": "Marist",
+        "line": "-3.5",
+        "handle_pct": 97,
+        "bets_pct": 50,
+        "difference": 47
+      },
+      "status": "PASS"
+    },
+    {
+      "away": "Sam Houston",
+      "home": "Rice",
+      "moneyline": {
+        "away": "Sam Houston",
+        "home": "Rice",
+        "line": "+105",
+        "handle_pct": 8,
+        "bets_pct": 50,
+        "difference": -42
+      },
+      "spread": {
+        "away": "Sam Houston",
+        "home": "Rice",
+        "line": "+1.5",
+        "handle_pct": 100,
+        "bets_pct": 100,
+        "difference": 0
+      },
+      "status": "FAIL"
+    },
+    {
+      "away": "UConn",
+      "home": "Illinois",
+      "moneyline": {
+        "away": "UConn",
+        "home": "Illinois",
+        "line": "-238",
+        "handle_pct": 32,
+        "bets_pct": 59,
+        "difference": -27
+      },
+      "spread": {
+        "away": "UConn",
+        "home": "Illinois",
+        "line": "-5.5",
+        "handle_pct": 46,
+        "bets_pct": 55,
+        "difference": -9
+      },
+      "status": "FAIL"
+    },
+    {
+      "away": "Wagner",
+      "home": "High Point",
+      "moneyline": {
+        "away": "Wagner",
+        "home": "High Point",
+        "line": "-20000",
+        "handle_pct": 0,
+        "bets_pct": 83,
+        "difference": -83
+      },
+      "spread": {
+        "away": "Wagner",
+        "home": "High Point",
+        "line": "-27.5",
+        "handle_pct": 0,
+        "bets_pct": 29,
+        "difference": -29
+      },
+      "status": "FAIL"
+    }
+  ]
+}
