@@ -179,6 +179,48 @@ const divisionOneNames="Boston College|California|Clemson|Duke|Florida State|Geo
 function divisionOneKey(name){return wrongTeamKey(name)}
 function events(x){const allowed=new Set(divisionOneNames.map(divisionOneKey));return(x.results||[]).flatMap(z=>z.response?.events||[]).filter(e=>!/^cancel(?:l)?ed$/i.test(String(e.score?.event_status_detail??'').trim())&&e.teams?.length===2&&e.teams.every(t=>allowed.has(divisionOneKey(t.name))))}
 function market(e,type){const h=e.teams?.find(t=>t.is_home),m=e.markets?.find(z=>z.name===type&&z.period_id===0),p=m?.participants?.find(z=>z.id===h?.team_id),l=p?.lines?.find(z=>z.prices?.['19']?.is_main_line)||p?.lines?.find(z=>z.prices?.['19']);return l?{price:l.prices['19'].price,spread:Number(l.value)}:null}
+function directSpread(e){
+ const m=e?.markets?.find(z=>z.name==='handicap'&&z.period_id===0);
+ const h=e?.teams?.find(t=>t.is_home),a=e?.teams?.find(t=>t.is_away);
+ for(const [team,sign] of [[h,1],[a,-1]]){
+  if(!team)continue;
+  const p=m?.participants?.find(z=>String(z.id)===String(team.team_id));
+  const l=p?.lines?.find(z=>z.prices?.['19']?.is_main_line===true);
+  if(l&&l.value!=null&&String(l.value).trim()!==''&&Number.isFinite(Number(l.value)))return {spread:sign*Number(l.value),source:'current'};
+ }
+ return null;
+}
+function networkSpread(e,data,day){
+ if(!data?.collected_at_central||centralDate(new Date(data.collected_at_central))!==day)return null;
+ const h=teamKey(e.teams?.find(t=>t.is_home)?.name),a=teamKey(e.teams?.find(t=>t.is_away)?.name);
+ if(!h||!a||h===a)return null;
+ const matches=(data.games||[]).filter(g=>(teamKey(g.home)===h&&teamKey(g.away)===a)||(teamKey(g.home)===a&&teamKey(g.away)===h));
+ if(matches.length!==1)return null;
+ const g=matches[0],s=g.spread;
+ if(!s||teamKey(s.home)!==teamKey(g.home)||teamKey(s.away)!==teamKey(g.away)||! /^[+-]\\d+(?:\\.\\d+)?$/.test(String(s.line)))return null;
+ return {spread:Number(s.line)*(teamKey(g.home)===h?1:-1),source:'network',time:data.collected_at_central};
+}
+async function resolveSpreads(latest,baseline,files,splitData,day){
+ const out=new Map(),missing=new Set();
+ for(const e of events(latest)){
+  if(centralDate(new Date(e.event_date))!==day)continue;
+  const id=String(e.event_id),v=directSpread(e)||networkSpread(e,splitData,day);
+  if(v)out.set(id,v);else missing.add(id);
+ }
+ for(const f of files.slice(0,-1).reverse()){
+  if(!missing.size)break;
+  let shot;try{shot=f.path===files[0].path?baseline:JSON.parse(await raw(f.path));}catch{continue;}
+  const time=shot.retrieved_at_central||shot.retrieved_at_utc;
+  if(!time||centralDate(new Date(time))!==day)continue;
+  for(const e of events(shot)){
+   const id=String(e.event_id);
+   if(!missing.has(id)||centralDate(new Date(e.event_date))!==day)continue;
+   const v=directSpread(e);if(v){out.set(id,{...v,source:'retained',time});missing.delete(id);}
+  }
+ }
+ return out;
+}
+function spreadNote(v){return !v||v.source==='current'?'':'<br><small>'+esc((v.source==='network'?'DK Network':'Retained')+' · '+centralTime(v.time))+'</small>'}
 function imp(p){return p<0?-p/(100-p):100/(100+p)}
 function teamMoneyline(e,team){
  const m=e?.markets?.find(z=>z.name==='moneyline'&&z.period_id===0);
@@ -245,7 +287,7 @@ function renderWrongRows(){
  const projectedLine=(x,value,status)=>value==null?'—':handicapLine(value>0?x.dog:value<0?x.fav:'Pick’em',value===0?0:-Math.abs(value).toFixed(2),status);
  $('wrongRows').innerHTML=gameRows.length?gameRows.map(x=>'<tr'+(x.result==='PLAY'?' class="model-play-row"':'')+'><td><b>'+
   esc(x.h)+'</b><br><small>vs '+esc(x.a)+'</small><br><small>'+esc(gameStartTime(x.time))+'</small></td><td>'+
-  '<b>'+esc(x.fav)+'</b> '+(x.dogSpread==null?'—':fmt(-x.dogSpread))+
+  '<b>'+esc(x.fav)+'</b> '+(x.dogSpread==null?'—':fmt(-x.dogSpread))+spreadNote(x.spreadInfo)+
   '</td><td>'+(x.greg?handicapLine(x.greg,x.gregLine,x.gregResult):'—')+'</td><td>'+projectedLine(x,x.tm,x.torvikResult)+'</td><td>'+projectedLine(x,x.hm,x.haslamResult)+'</td><td>'+badge(x.result)+'</td></tr>').join(''):
   '<tr><td colspan="6">No games with an unambiguous DK spread favorite for this date.</td></tr>';
 
@@ -265,18 +307,18 @@ function updateWrongAlert(count){
  badge.textContent=active?String(count):'';
  tab.setAttribute('aria-label',active?'Wrong Team Favored: '+count+' qualifying games':'Wrong Team Favored');
 }
-function renderWrongTeam(latest,day,gm,projections){
+function renderWrongTeam(latest,day,gm,projections,spreads){
  const gameRows=[],torvik=projections?.torvik||[],haslam=projections?.haslam||[];
  for(const e of events(latest)){
   if(centralDate(new Date(e.event_date))!==day)continue;
   const h=e.teams?.find(t=>t.is_home),a=e.teams?.find(t=>t.is_away);
   if(!h||!a)continue;
-  const spread=market(e,'handicap')?.spread;
+  const spreadInfo=spreads.get(String(e.event_id)),spread=spreadInfo?.spread;
   const dogHome=Number.isFinite(spread)&&spread!==0?spread>0:null;
   if(dogHome==null)continue; // no unambiguous DK spread favorite
   const dog=dogHome?h:a,fav=dogHome?a:h;
   const dogSpread=spread==null?null:dogHome?spread:-spread;
-  const lineOK=dogSpread!=null&&dogSpread>0;
+  const lineOK=dogSpread!=null&&dogSpread>0&&spreadInfo?.source!=='retained';
   const gp=gm.get(teamKey(dog.name)),otherGreg=gm.get(teamKey(fav.name));
   const gregResult=gp!=null?'PASS':otherGreg!=null?'FAIL':'PENDING';
   const t=findProjection(torvik,h.name,a.name),hs=findProjection(haslam,h.name,a.name);
@@ -292,7 +334,7 @@ function renderWrongTeam(latest,day,gm,projections){
   const checks=[gregResult,torvikResult,haslamResult];
   const qualifies=lineOK&&checks.every(x=>x==='PASS');
   const result=!lineOK?'PENDING':checks.includes('FAIL')?'FAIL':checks.includes('PENDING')?'PENDING':started?'STARTED':'PLAY';
-  gameRows.push({h:h.name,a:a.name,fav:fav.name,dog:dog.name,dogSpread,greg:gp!=null?dog.name:otherGreg!=null?fav.name:null,
+  gameRows.push({h:h.name,a:a.name,fav:fav.name,dog:dog.name,dogSpread,spreadInfo,greg:gp!=null?dog.name:otherGreg!=null?fav.name:null,
     gregLine:gp??otherGreg??null,gregResult,torvikResult,haslamResult,tm,hm,result,qualifies,started,time:e.event_date});
  }
  wrongGameRows=gameRows;
@@ -377,7 +419,7 @@ function allGamesConsensus(x){
  return supportsSide(x.ml)&&supportsSide(x.ss);
 }
 function renderRows(rows){
- $('rows').innerHTML=rows.length?rows.map(x=>`<tr${activeView==='all'?(allGamesConsensus(x)?' class="consensus-row"':''):(x.final==='PLAY'?' class="model-play-row"':'')}><td><b>${esc(x.h)}</b><br><small>vs ${esc(x.away)}</small><br><small class="tipoff-time">${esc(gameStartTime(x.startTime))}</small></td><td>${fmt(x.a)}</td><td>${fmt(x.b)}</td><td><span class="${mlDelta(x.a,x.b)==null?'':mlDelta(x.a,x.b)<0?'pass':mlDelta(x.a,x.b)>0?'fail':''}">${mlDelta(x.a,x.b)==null?"—":String(Math.abs(mlDelta(x.a,x.b)))}</span>${x.dogToFav?' <span class="dog-to-fav" title="Home spread moved from positive at baseline to negative currently">DOG → FAV</span>':''}</td><td class="hide-all ${x.stage1.toLowerCase()}">${x.stage1}</td><td><span class="${splitResult(x.ml).toLowerCase()}">${splitResult(x.ml)}</span><br><small>${x.ml?`${x.ml.bets_pct??'—'}% / ${x.ml.handle_pct??'—'}%`:'—'}</small></td><td><span class="${splitResult(x.ss).toLowerCase()}">${splitResult(x.ss)}</span><br><small>${x.ss?`${x.ss.bets_pct??'—'}% / ${x.ss.handle_pct??'—'}%`:'—'}</small></td><td>${activeView==='all'?allGamesDKSpread(x.h,x.away,x.sp):fmt(x.sp)}</td><td>${activeView==='all'?allGamesGreg(x.h,x.away,x.gregFavorite,x.gregMaxLine):fmt(x.gl)} <small class="greg-result ${x.gregStatus==='DK Spread Unavailable'?'pending':x.gregStatus.toLowerCase()}">${x.gregStatus}</small></td><td class="all-only">${allGamesProjection(x.h,x.away,x.torvikHomeMargin)}</td><td class="all-only">${allGamesProjection(x.h,x.away,x.haslamHomeMargin)}</td><td class="hide-all"><span class="${x.sp==null||x.gl==null?'':x.sp-x.gl>0?'pass':x.sp-x.gl<0?'fail':''}">${x.sp==null||x.gl==null?"—":String(Math.abs(x.sp-x.gl))}</span></td><td class="${activeView==='all'?'':x.final==='PLAY'?'pass':x.final==='FAIL'?'fail':'pending'}">${activeView==='all'?(allGamesConsensus(x)?esc(teamKey(x.gregFavorite)===teamKey(x.h)?x.h:x.away):'?'):x.final}</td></tr>`).join(''):'<tr><td colspan="'+11+'">No games in this view for the selected date.</td></tr>';
+ $('rows').innerHTML=rows.length?rows.map(x=>`<tr${activeView==='all'?(allGamesConsensus(x)?' class="consensus-row"':''):(x.final==='PLAY'?' class="model-play-row"':'')}><td><b>${esc(x.h)}</b><br><small>vs ${esc(x.away)}</small><br><small class="tipoff-time">${esc(gameStartTime(x.startTime))}</small></td><td>${fmt(x.a)}</td><td>${fmt(x.b)}</td><td><span class="${mlDelta(x.a,x.b)==null?'':mlDelta(x.a,x.b)<0?'pass':mlDelta(x.a,x.b)>0?'fail':''}">${mlDelta(x.a,x.b)==null?"—":String(Math.abs(mlDelta(x.a,x.b)))}</span>${x.dogToFav?' <span class="dog-to-fav" title="Home spread moved from positive at baseline to negative currently">DOG → FAV</span>':''}</td><td class="hide-all ${x.stage1.toLowerCase()}">${x.stage1}</td><td><span class="${splitResult(x.ml).toLowerCase()}">${splitResult(x.ml)}</span><br><small>${x.ml?`${x.ml.bets_pct??'—'}% / ${x.ml.handle_pct??'—'}%`:'—'}</small></td><td><span class="${splitResult(x.ss).toLowerCase()}">${splitResult(x.ss)}</span><br><small>${x.ss?`${x.ss.bets_pct??'—'}% / ${x.ss.handle_pct??'—'}%`:'—'}</small></td><td>${activeView==='all'?allGamesDKSpread(x.h,x.away,x.sp):fmt(x.sp)}${spreadNote(x.spreadInfo)}</td><td>${activeView==='all'?allGamesGreg(x.h,x.away,x.gregFavorite,x.gregMaxLine):fmt(x.gl)} <small class="greg-result ${x.gregStatus==='DK Spread Unavailable'?'pending':x.gregStatus.toLowerCase()}">${x.gregStatus}</small></td><td class="all-only">${allGamesProjection(x.h,x.away,x.torvikHomeMargin)}</td><td class="all-only">${allGamesProjection(x.h,x.away,x.haslamHomeMargin)}</td><td class="hide-all"><span class="${x.sp==null||x.gl==null?'':x.sp-x.gl>0?'pass':x.sp-x.gl<0?'fail':''}">${x.sp==null||x.gl==null?"—":String(Math.abs(x.sp-x.gl))}</span></td><td class="${activeView==='all'?'':x.final==='PLAY'?'pass':x.final==='FAIL'?'fail':'pending'}">${activeView==='all'?(allGamesConsensus(x)?esc(teamKey(x.gregFavorite)===teamKey(x.h)?x.h:x.away):'?'):x.final}</td></tr>`).join(''):'<tr><td colspan="'+11+'">No games in this view for the selected date.</td></tr>';
 }
 let rankedWatchRequest=0;
 function updateRankedAlert(count){
@@ -388,7 +430,7 @@ function updateRankedAlert(count){
  badge.textContent=active?String(count):'';
  tab.setAttribute('aria-label',active?'Unranked Home Favorites vs. Ranked Opponent: '+count+' qualifying games':'Unranked Home Favorites vs. Ranked Opponent');
 }
-async function loadRankedWatch(latest,day){
+async function loadRankedWatch(latest,day,spreads){
  const request=++rankedWatchRequest;
  updateRankedAlert(null);
  const status=$('rankedStatus'),body=$('rankedRows');
@@ -420,12 +462,12 @@ async function loadRankedWatch(latest,day){
    const sourceHomeRank=Number(home.ranking);
    // A positive Top 25 rank in the odds feed is a conservative veto, not proof of AP rank.
    if(sourceHomeRank>=1&&sourceHomeRank<=25)continue;
-   if(ar&&!hr)matches.push({home:home.name,away:away.name,rank:ar,ml:ml.price,spread:market(e,'handicap')?.spread,time:e.event_date});
+   if(ar&&!hr)matches.push({home:home.name,away:away.name,rank:ar,ml:ml.price,spread:spreads.get(String(e.event_id))?.spread,spreadInfo:spreads.get(String(e.event_id)),time:e.event_date});
   }
   if(request!==rankedWatchRequest||$('date').value!==day)return;
   updateRankedAlert(matches.length);
   matches.sort((a,b)=>a.rank-b.rank||Date.parse(a.time)-Date.parse(b.time));
-  body.innerHTML=matches.length?matches.map(g=>'<tr><td><b>'+esc(g.home)+'</b></td><td>'+esc(g.away)+'</td><td>#'+g.rank+'</td><td>'+fmt(g.ml)+'</td><td>'+fmt(g.spread)+'</td><td>'+esc(gameStartTime(g.time))+'</td></tr>').join(''):'<tr><td colspan="6">No qualifying games in the latest odds snapshot.</td></tr>';
+  body.innerHTML=matches.length?matches.map(g=>'<tr><td><b>'+esc(g.home)+'</b></td><td>'+esc(g.away)+'</td><td>#'+g.rank+'</td><td>'+fmt(g.ml)+'</td><td>'+fmt(g.spread)+spreadNote(g.spreadInfo)+'</td><td>'+esc(gameStartTime(g.time))+'</td></tr>').join(''):'<tr><td colspan="6">No qualifying games in the latest odds snapshot.</td></tr>';
   status.textContent=matches.length+' qualifying game(s) · ESPN AP Top 25 · Latest published odds for '+day+'. Rankings reflect the currently available poll, not necessarily the historical poll for past dates.';
  }catch(err){
   if(request!==rankedWatchRequest||$('date').value!==day)return;
@@ -451,10 +493,11 @@ async function load(){
   }
   const sf=splitFiles.filter(f=>f.name.endsWith('.json')).sort((a,b)=>a.name.localeCompare(b.name)),gf=gregFiles.find(f=>f.name==='lines.csv'),pf=projectionFiles.find(f=>f.name==='projections.json');
   const [baseline,latest,splitText,gregText,projectionText]=await Promise.all([raw(s[0].path).then(JSON.parse),raw(s.at(-1).path).then(JSON.parse),sf.length?raw(sf.at(-1).path):Promise.resolve(null),gf?raw(gf.path):Promise.resolve(null),pf?raw(pf.path):Promise.resolve(null)]);
-  loadRankedWatch(latest,day);
   const splitData=splitText?JSON.parse(splitText):null,gm=gregMap(gregText),prior=new Map(events(baseline).map(e=>[String(e.event_id),e]));
   const projectionData=projectionText?JSON.parse(projectionText):null;
-  renderWrongTeam(latest,day,gm,projectionData);
+  const spreads=await resolveSpreads(latest,baseline,s,splitData,day);
+  loadRankedWatch(latest,day,spreads);
+  renderWrongTeam(latest,day,gm,projectionData,spreads);
   $('gregStatus').textContent=gf?`Greg’s spreadsheet loaded for ${day} (${gm.size} projected favorites indexed). Team-name mismatches remain PENDING.`:`Greg’s spreadsheet is not yet available for ${day}. Run Full Model will request it; refresh the report after the jobs finish.`;
   $('gregStatus').className=gf?'foot pass':'foot pending';
   let total=0,comparable=0,passing=0,plays=0,moves=0;const rows=[];
@@ -462,7 +505,7 @@ async function load(){
    if(centralDate(new Date(e.event_date))!==day)continue;
    total++;
    const h=e.teams?.find(t=>t.is_home),away=e.teams?.find(t=>t.is_away);if(!h||!away)continue;
-   const old=prior.get(String(e.event_id)),a=old&&market(old,'moneyline'),b=market(e,'moneyline'),sp=market(e,'handicap');
+   const old=prior.get(String(e.event_id)),a=old&&market(old,'moneyline'),b=market(e,'moneyline'),sp=spreads.get(String(e.event_id));
    const homePrice=teamMoneyline(e,h),awayPrice=teamMoneyline(e,away);
    const dkFavHome=homePrice<0&&awayPrice>0?true:homePrice>0&&awayPrice<0?false:null;
    const sourceMargin=source=>{
@@ -486,13 +529,13 @@ async function load(){
    // into the home-team perspective, even when Greg favors the visitor.
    const gregHome=gm.get(teamKey(h.name)),gregAway=gm.get(teamKey(away.name));
    const gl=gregHome!=null?gregHome:gregAway!=null?-gregAway:null;
-   const gregStatus=sp?.spread==null?'DK Spread Unavailable':gl==null?'PENDING':gl<=sp.spread?'PASS':'FAIL';
+   const gregStatus=sp?.spread==null?'DK Spread Unavailable':sp.source==='retained'||gl==null?'PENDING':gl<=sp.spread?'PASS':'FAIL';
    const started=Date.parse(e.event_date)<=Date.now();
    const final=started?'STARTED':[stage1,splitStatus,gregStatus].includes('FAIL')?'FAIL':[stage1,splitStatus,gregStatus].every(v=>v==='PASS')?'PLAY':'PENDING';
    if(final==='PLAY')plays++;
    const dogGregStatus=gregHome!=null?gregStatus:gl==null?'PENDING':'FAIL';
    const dogFinal=started?'STARTED':[dogStage1,splitStatus,dogGregStatus].includes('FAIL')?'FAIL':[dogStage1,splitStatus,dogGregStatus].every(v=>v==='PASS')?'PLAY':'PENDING';
-   rows.push({homeDog,dogStage1,dogGregStatus,dogFinal,dogToFav:old!=null&&market(old,'handicap')?.spread>0&&sp?.spread<0,h:h.name,away:away.name,startTime:e.event_date,a:a?.price??null,b:b?.price??null,sp:sp?.spread??null,torvikHomeMargin,haslamHomeMargin,dkFavHome,ml,ss,stage1,splitStatus,gl,gregFavorite:gregHome!=null?h.name:gregAway!=null?away.name:null,gregMaxLine:gregHome??gregAway??null,gregStatus,final,delta:a&&b?imp(b.price)-imp(a.price):Number.NEGATIVE_INFINITY});
+   rows.push({homeDog,dogStage1,dogGregStatus,dogFinal,dogToFav:old!=null&&directSpread(old)?.spread>0&&sp?.spread<0,h:h.name,away:away.name,startTime:e.event_date,a:a?.price??null,b:b?.price??null,sp:sp?.spread??null,spreadInfo:sp,torvikHomeMargin,haslamHomeMargin,dkFavHome,ml,ss,stage1,splitStatus,gl,gregFavorite:gregHome!=null?h.name:gregAway!=null?away.name:null,gregMaxLine:gregHome??gregAway??null,gregStatus,final,delta:a&&b?imp(b.price)-imp(a.price):Number.NEGATIVE_INFINITY});
   }
   allRows=rows;setView(activeView);
   $('games').textContent=total;$('moves').textContent=moves;$('splits').textContent=passing;$('plays').textContent=plays;
