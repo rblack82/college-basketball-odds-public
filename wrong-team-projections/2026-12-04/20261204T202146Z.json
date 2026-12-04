@@ -1,0 +1,338 @@
+{
+  "date": "2026-12-04",
+  "generated_at_utc": "2026-12-04T20:21:46.775Z",
+  "torvik": [
+    {
+      "date": "2026-12-04",
+      "away": "Rider",
+      "home": "Canisius",
+      "neutral": false,
+      "projected_favorite": "Canisius",
+      "home_margin": 6.4,
+      "win_probability": 0.74
+    },
+    {
+      "date": "2026-12-04",
+      "away": "Wagner",
+      "home": "High Point",
+      "neutral": false,
+      "projected_favorite": "High Point",
+      "home_margin": 28.2,
+      "win_probability": 0.99
+    },
+    {
+      "date": "2026-12-04",
+      "away": "Connecticut",
+      "home": "Illinois",
+      "neutral": true,
+      "projected_favorite": "Illinois",
+      "home_margin": 6,
+      "win_probability": 0.7
+    },
+    {
+      "date": "2026-12-04",
+      "away": "Brown",
+      "home": "Bryant",
+      "neutral": false,
+      "projected_favorite": "Bryant",
+      "home_margin": 1.8,
+      "win_probability": 0.58
+    },
+    {
+      "date": "2026-12-04",
+      "away": "Florida A&M",
+      "home": "Norfolk St.",
+      "neutral": true,
+      "projected_favorite": "Norfolk St.",
+      "home_margin": 1.8,
+      "win_probability": 0.57
+    },
+    {
+      "date": "2026-12-04",
+      "away": "Bradley",
+      "home": "North Texas",
+      "neutral": false,
+      "projected_favorite": "North Texas",
+      "home_margin": 9.6,
+      "win_probability": 0.85
+    },
+    {
+      "date": "2026-12-04",
+      "away": "Columbia",
+      "home": "New Haven",
+      "neutral": false,
+      "projected_favorite": "Columbia",
+      "home_margin": -5.8,
+      "win_probability": 0.74
+    },
+    {
+      "date": "2026-12-04",
+      "away": "Manhattan",
+      "home": "Fairfield",
+      "neutral": false,
+      "projected_favorite": "Fairfield",
+      "home_margin": 8.2,
+      "win_probability": 0.79
+    },
+    {
+      "date": "2026-12-04",
+      "away": "Kansas St.",
+      "home": "Seton Hall",
+      "neutral": false,
+      "projected_favorite": "Seton Hall",
+      "home_margin": 10.4,
+      "win_probability": 0.84
+    },
+    {
+      "date": "2026-12-04",
+      "away": "Mount St. Mary's",
+      "home": "Niagara",
+      "neutral": false,
+      "projected_favorite": "Niagara",
+      "home_margin": 3.4,
+      "win_probability": 0.63
+    },
+    {
+      "date": "2026-12-04",
+      "away": "Quinnipiac",
+      "home": "Iona",
+      "neutral": false,
+      "projected_favorite": "Iona",
+      "home_margin": 2.1,
+      "win_probability": 0.59
+    },
+    {
+      "date": "2026-12-04",
+      "away": "Merrimack",
+      "home": "Siena",
+      "neutral": false,
+      "projected_favorite": "Siena",
+      "home_margin": 4.6,
+      "win_probability": 0.67
+    },
+    {
+      "date": "2026-12-04",
+      "away": "Sacred Heart",
+      "home": "Marist",
+      "neutral": false,
+      "projected_favorite": "Marist",
+      "home_margin": 6.1,
+      "win_probability": 0.72
+    },
+    {
+      "date": "2026-12-04",
+      "away": "Hawaii",
+      "home": "Loyola Marymount",
+      "neutral": false,
+      "projected_favorite": "Loyola Marymount",
+      "home_margin": 6.8,
+      "win_probability": 0.74
+    },
+    {
+      "date": "2026-12-04",
+      "away": "Harvard",
+      "home": "Duke",
+      "neutral": false,
+      "projected_favorite": "Duke",
+      "home_margin": 26.4,
+      "win_probability": 0.98
+    },
+    {
+      "date": "2026-12-04",
+      "away": "Lafayette",
+      "home": "Fairleigh Dickinson",
+      "neutral": false,
+      "projected_favorite": "Fairleigh Dickinson",
+      "home_margin": 0.1,
+      "win_probability": 0.5
+    },
+    {
+      "date": "2026-12-04",
+      "away": "Sam Houston St.",
+      "home": "Rice",
+      "neutral": false,
+      "projected_favorite": "Sam Houston St.",
+      "home_margin": -2.4,
+      "win_probability": 0.59
+    },
+    {
+      "date": "2026-12-04",
+      "away": "Grambling St.",
+      "home": "Tennessee St.",
+      "neutral": true,
+      "projected_favorite": "Tennessee St.",
+      "home_margin": 9.2,
+      "win_probability": 0.8
+    }
+  ],
+  "torvik_retrieved_at_utc": "2026-12-04T17:26:20.428Z",
+  "torvik_source": "automated",
+  "torvik_collection_status": "retained",
+  "haslam": [
+    {
+      "date": "2026-12-04",
+      "away": "UConn",
+      "home": "Illinois",
+      "neutral": true,
+      "away_score": 79.03,
+      "home_score": 85.25,
+      "home_margin": 6.22
+    },
+    {
+      "date": "2026-12-04",
+      "away": "Harvard",
+      "home": "Duke",
+      "neutral": false,
+      "away_score": 54.44,
+      "home_score": 83.52,
+      "home_margin": 29.08
+    },
+    {
+      "date": "2026-12-04",
+      "away": "Wagner",
+      "home": "High Point",
+      "neutral": false,
+      "away_score": 55.84,
+      "home_score": 84.59,
+      "home_margin": 28.75
+    },
+    {
+      "date": "2026-12-04",
+      "away": "Kansas State",
+      "home": "Seton Hall",
+      "neutral": false,
+      "away_score": 67.06,
+      "home_score": 77.83,
+      "home_margin": 10.77
+    },
+    {
+      "date": "2026-12-04",
+      "away": "Sam Houston",
+      "home": "Rice",
+      "neutral": false,
+      "away_score": 79.01,
+      "home_score": 74.68,
+      "home_margin": -4.33
+    },
+    {
+      "date": "2026-12-04",
+      "away": "Columbia",
+      "home": "New Haven",
+      "neutral": false,
+      "away_score": 70.3,
+      "home_score": 61.35,
+      "home_margin": -8.95
+    },
+    {
+      "date": "2026-12-04",
+      "away": "Bradley",
+      "home": "North Texas",
+      "neutral": false,
+      "away_score": 60.94,
+      "home_score": 69.58,
+      "home_margin": 8.64
+    },
+    {
+      "date": "2026-12-04",
+      "away": "Grambling State",
+      "home": "Tennessee St.",
+      "neutral": true,
+      "away_score": 74.16,
+      "home_score": 82.74,
+      "home_margin": 8.58
+    },
+    {
+      "date": "2026-12-04",
+      "away": "Hawaii",
+      "home": "Loyola Marymount",
+      "neutral": false,
+      "away_score": 73.06,
+      "home_score": 75.24,
+      "home_margin": 2.18
+    },
+    {
+      "date": "2026-12-04",
+      "away": "Merrimack",
+      "home": "Siena",
+      "neutral": false,
+      "away_score": 74.29,
+      "home_score": 77.6,
+      "home_margin": 3.31
+    },
+    {
+      "date": "2026-12-04",
+      "away": "Manhattan",
+      "home": "Fairfield",
+      "neutral": false,
+      "away_score": 66.17,
+      "home_score": 76.83,
+      "home_margin": 10.66
+    },
+    {
+      "date": "2026-12-04",
+      "away": "Lafayette",
+      "home": "Fair. Dickinson",
+      "neutral": false,
+      "away_score": 72.26,
+      "home_score": 69.94,
+      "home_margin": -2.32
+    },
+    {
+      "date": "2026-12-04",
+      "away": "Sacred Heart",
+      "home": "Marist",
+      "neutral": false,
+      "away_score": 75.93,
+      "home_score": 80.59,
+      "home_margin": 4.66
+    },
+    {
+      "date": "2026-12-04",
+      "away": "Quinnipiac",
+      "home": "Iona",
+      "neutral": false,
+      "away_score": 66.73,
+      "home_score": 70.06,
+      "home_margin": 3.33
+    },
+    {
+      "date": "2026-12-04",
+      "away": "Brown",
+      "home": "Bryant",
+      "neutral": false,
+      "away_score": 66.76,
+      "home_score": 70.45,
+      "home_margin": 3.7
+    },
+    {
+      "date": "2026-12-04",
+      "away": "Mt. St. Mary's",
+      "home": "Niagara",
+      "neutral": false,
+      "away_score": 71.9,
+      "home_score": 76.39,
+      "home_margin": 4.49
+    },
+    {
+      "date": "2026-12-04",
+      "away": "Florida A&M",
+      "home": "Norfolk State",
+      "neutral": true,
+      "away_score": 63.01,
+      "home_score": 72.09,
+      "home_margin": 9.08
+    },
+    {
+      "date": "2026-12-04",
+      "away": "Rider",
+      "home": "Canisius",
+      "neutral": false,
+      "away_score": 69.91,
+      "home_score": 74.16,
+      "home_margin": 4.25
+    }
+  ],
+  "haslam_retrieved_at_utc": "2026-12-04T20:21:40.928Z",
+  "haslam_source": "automated",
+  "haslam_collection_status": "fresh"
+}
