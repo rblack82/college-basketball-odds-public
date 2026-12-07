@@ -1,0 +1,296 @@
+{
+  "collected_at_central": "2026-12-07T05:53:52.202464-06:00",
+  "source": "https://dknetwork.draftkings.com/draftkings-sportsbook-betting-splits/",
+  "sport_id": "92483",
+  "moneyline_games": 13,
+  "spread_games": 14,
+  "games": [
+    {
+      "away": "A&M-Corpus Christi",
+      "home": "New Orleans",
+      "moneyline": {
+        "away": "A&M-Corpus Christi",
+        "home": "New Orleans",
+        "line": "+140",
+        "handle_pct": 5,
+        "bets_pct": 40,
+        "difference": -35
+      },
+      "spread": {
+        "away": "A&M-Corpus Christi",
+        "home": "New Orleans",
+        "line": "+3.5",
+        "handle_pct": 50,
+        "bets_pct": 50,
+        "difference": 0
+      },
+      "status": "FAIL"
+    },
+    {
+      "away": "Alabama A&M",
+      "home": "Mississippi State",
+      "moneyline": {
+        "away": "Alabama A&M",
+        "home": "Mississippi State",
+        "line": "-10000",
+        "handle_pct": 100,
+        "bets_pct": 100,
+        "difference": 0
+      },
+      "spread": {
+        "away": "Alabama A&M",
+        "home": "Mississippi State",
+        "line": "-26.5",
+        "handle_pct": 14,
+        "bets_pct": 50,
+        "difference": -36
+      },
+      "status": "FAIL"
+    },
+    {
+      "away": "Alabama State",
+      "home": "Oklahoma",
+      "moneyline": {
+        "away": "Alabama State",
+        "home": "Oklahoma",
+        "line": "-10000",
+        "handle_pct": 100,
+        "bets_pct": 100,
+        "difference": 0
+      },
+      "spread": {
+        "away": "Alabama State",
+        "home": "Oklahoma",
+        "line": "-25.5",
+        "handle_pct": 85,
+        "bets_pct": 50,
+        "difference": 35
+      },
+      "status": "PASS"
+    },
+    {
+      "away": "East Texas A&M",
+      "home": "Lamar",
+      "moneyline": {
+        "away": "East Texas A&M",
+        "home": "Lamar",
+        "line": "-900",
+        "handle_pct": 34,
+        "bets_pct": 67,
+        "difference": -33
+      },
+      "spread": {
+        "away": "East Texas A&M",
+        "home": "Lamar",
+        "line": "-11.5",
+        "handle_pct": 0,
+        "bets_pct": 33,
+        "difference": -33
+      },
+      "status": "FAIL"
+    },
+    {
+      "away": "Fairleigh Dickinson",
+      "home": "Fordham",
+      "moneyline": {
+        "away": "Fairleigh Dickinson",
+        "home": "Fordham",
+        "line": "-1800",
+        "handle_pct": 100,
+        "bets_pct": 100,
+        "difference": 0
+      },
+      "spread": {
+        "away": "Fairleigh Dickinson",
+        "home": "Fordham",
+        "line": "-15.5",
+        "handle_pct": 88,
+        "bets_pct": 50,
+        "difference": 38
+      },
+      "status": "PASS"
+    },
+    {
+      "away": "Florida Gulf Coast",
+      "home": "Loyola Marymount",
+      "moneyline": {
+        "away": "Florida Gulf Coast",
+        "home": "Loyola Marymount",
+        "line": "-410",
+        "handle_pct": 34,
+        "bets_pct": 75,
+        "difference": -41
+      },
+      "spread": {
+        "away": "Florida Gulf Coast",
+        "home": "Loyola Marymount",
+        "line": "-7.5",
+        "handle_pct": 100,
+        "bets_pct": 100,
+        "difference": 0
+      },
+      "status": "FAIL"
+    },
+    {
+      "away": "Houston Christian",
+      "home": "SE Louisiana",
+      "moneyline": {
+        "away": "Houston Christian",
+        "home": "SE Louisiana",
+        "line": "+114",
+        "handle_pct": 9,
+        "bets_pct": 33,
+        "difference": -24
+      },
+      "spread": {
+        "away": "Houston Christian",
+        "home": "SE Louisiana",
+        "line": "+2.5",
+        "handle_pct": 100,
+        "bets_pct": 100,
+        "difference": 0
+      },
+      "status": "FAIL"
+    },
+    {
+      "away": "Incarnate Word",
+      "home": "McNeese",
+      "moneyline": {
+        "away": "Incarnate Word",
+        "home": "McNeese",
+        "line": "-2800",
+        "handle_pct": 100,
+        "bets_pct": 100,
+        "difference": 0
+      },
+      "spread": {
+        "away": "Incarnate Word",
+        "home": "McNeese",
+        "line": "-18.5",
+        "handle_pct": 0,
+        "bets_pct": 44,
+        "difference": -44
+      },
+      "status": "FAIL"
+    },
+    {
+      "away": "Indiana",
+      "home": "Iowa",
+      "moneyline": {
+        "away": "Indiana",
+        "home": "Iowa",
+        "line": "-142",
+        "handle_pct": 38,
+        "bets_pct": 26,
+        "difference": 12
+      },
+      "spread": {
+        "away": "Indiana",
+        "home": "Iowa",
+        "line": "-2.5",
+        "handle_pct": 31,
+        "bets_pct": 20,
+        "difference": 11
+      },
+      "status": "PASS"
+    },
+    {
+      "away": "Mercyhurst",
+      "home": "Coppin State",
+      "moneyline": {
+        "away": "Mercyhurst",
+        "home": "Coppin State",
+        "line": "+105",
+        "handle_pct": 28,
+        "bets_pct": 36,
+        "difference": -8
+      },
+      "spread": {
+        "away": "Mercyhurst",
+        "home": "Coppin State",
+        "line": "+1.5",
+        "handle_pct": 100,
+        "bets_pct": 100,
+        "difference": 0
+      },
+      "status": "FAIL"
+    },
+    {
+      "away": "NC Central",
+      "home": "VCU",
+      "moneyline": null,
+      "spread": {
+        "away": "NC Central",
+        "home": "VCU",
+        "line": "-31.5",
+        "handle_pct": 0,
+        "bets_pct": 43,
+        "difference": -43
+      },
+      "status": "PENDING"
+    },
+    {
+      "away": "NJIT",
+      "home": "Seton Hall",
+      "moneyline": {
+        "away": "NJIT",
+        "home": "Seton Hall",
+        "line": "-50000",
+        "handle_pct": 3,
+        "bets_pct": 75,
+        "difference": -72
+      },
+      "spread": {
+        "away": "NJIT",
+        "home": "Seton Hall",
+        "line": "-26.5",
+        "handle_pct": 1,
+        "bets_pct": 38,
+        "difference": -37
+      },
+      "status": "FAIL"
+    },
+    {
+      "away": "Pennsylvania",
+      "home": "Lafayette",
+      "moneyline": {
+        "away": "Pennsylvania",
+        "home": "Lafayette",
+        "line": "+150",
+        "handle_pct": 0,
+        "bets_pct": 8,
+        "difference": -8
+      },
+      "spread": {
+        "away": "Pennsylvania",
+        "home": "Lafayette",
+        "line": "+4.5",
+        "handle_pct": 0,
+        "bets_pct": 33,
+        "difference": -33
+      },
+      "status": "FAIL"
+    },
+    {
+      "away": "William & Mary",
+      "home": "Ole Miss",
+      "moneyline": {
+        "away": "William & Mary",
+        "home": "Ole Miss",
+        "line": "-5000",
+        "handle_pct": 100,
+        "bets_pct": 100,
+        "difference": 0
+      },
+      "spread": {
+        "away": "William & Mary",
+        "home": "Ole Miss",
+        "line": "-21.5",
+        "handle_pct": 94,
+        "bets_pct": 67,
+        "difference": 27
+      },
+      "status": "PASS"
+    }
+  ]
+}
