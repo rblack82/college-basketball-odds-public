@@ -1,0 +1,788 @@
+{
+  "date": "2026-12-08",
+  "generated_at_utc": "2026-12-08T13:47:50.952Z",
+  "torvik": [
+    {
+      "date": "2026-12-08",
+      "away": "Illinois",
+      "home": "Minnesota",
+      "neutral": false,
+      "projected_favorite": "Illinois",
+      "home_margin": -8.3,
+      "win_probability": 0.77
+    },
+    {
+      "date": "2026-12-08",
+      "away": "Purdue",
+      "home": "Wisconsin",
+      "neutral": false,
+      "projected_favorite": "Wisconsin",
+      "home_margin": 0.4,
+      "win_probability": 0.52
+    },
+    {
+      "date": "2026-12-08",
+      "away": "Alabama",
+      "home": "Houston",
+      "neutral": true,
+      "projected_favorite": "Houston",
+      "home_margin": 13.1,
+      "win_probability": 0.87
+    },
+    {
+      "date": "2026-12-08",
+      "away": "Duke",
+      "home": "Georgia",
+      "neutral": true,
+      "projected_favorite": "Duke",
+      "home_margin": -10.4,
+      "win_probability": 0.82
+    },
+    {
+      "date": "2026-12-08",
+      "away": "Nebraska",
+      "home": "Penn State",
+      "neutral": false,
+      "projected_favorite": "Nebraska",
+      "home_margin": -6.2,
+      "win_probability": 0.72
+    },
+    {
+      "date": "2026-12-08",
+      "away": "USC",
+      "home": "San Diego",
+      "neutral": false,
+      "projected_favorite": "USC",
+      "home_margin": -8.2,
+      "win_probability": 0.78
+    },
+    {
+      "date": "2026-12-08",
+      "away": "La Salle",
+      "home": "Monmouth",
+      "neutral": false,
+      "projected_favorite": "La Salle",
+      "home_margin": -0.5,
+      "win_probability": 0.52
+    },
+    {
+      "date": "2026-12-08",
+      "away": "Belmont",
+      "home": "UAB",
+      "neutral": false,
+      "projected_favorite": "UAB",
+      "home_margin": 4.5,
+      "win_probability": 0.67
+    },
+    {
+      "date": "2026-12-08",
+      "away": "Bethune Cookman",
+      "home": "Virginia",
+      "neutral": false,
+      "projected_favorite": "Virginia",
+      "home_margin": 27.8,
+      "win_probability": 0.98
+    },
+    {
+      "date": "2026-12-08",
+      "away": "Green Bay",
+      "home": "Bradley",
+      "neutral": false,
+      "projected_favorite": "Bradley",
+      "home_margin": 1.5,
+      "win_probability": 0.56
+    },
+    {
+      "date": "2026-12-08",
+      "away": "Evansville",
+      "home": "Ball State",
+      "neutral": false,
+      "projected_favorite": "Evansville",
+      "home_margin": -0.3,
+      "win_probability": 0.51
+    },
+    {
+      "date": "2026-12-08",
+      "away": "Colgate",
+      "home": "Syracuse",
+      "neutral": false,
+      "projected_favorite": "Syracuse",
+      "home_margin": 10.8,
+      "win_probability": 0.85
+    },
+    {
+      "date": "2026-12-08",
+      "away": "North Dakota State",
+      "home": "Idaho",
+      "neutral": false,
+      "projected_favorite": "Idaho",
+      "home_margin": 3.6,
+      "win_probability": 0.64
+    },
+    {
+      "date": "2026-12-08",
+      "away": "Queens",
+      "home": "Colorado State",
+      "neutral": false,
+      "projected_favorite": "Colorado State",
+      "home_margin": 12.9,
+      "win_probability": 0.86
+    },
+    {
+      "date": "2026-12-08",
+      "away": "Hofstra",
+      "home": "Columbia",
+      "neutral": false,
+      "projected_favorite": "Columbia",
+      "home_margin": 4.2,
+      "win_probability": 0.68
+    },
+    {
+      "date": "2026-12-08",
+      "away": "Jackson State",
+      "home": "Texas",
+      "neutral": false,
+      "projected_favorite": "Texas",
+      "home_margin": 32.6,
+      "win_probability": 0.99
+    },
+    {
+      "date": "2026-12-08",
+      "away": "Denver",
+      "home": "UMKC",
+      "neutral": false,
+      "projected_favorite": "UMKC",
+      "home_margin": 3.4,
+      "win_probability": 0.63
+    },
+    {
+      "date": "2026-12-08",
+      "away": "UTSA",
+      "home": "SMU",
+      "neutral": false,
+      "projected_favorite": "SMU",
+      "home_margin": 21.1,
+      "win_probability": 0.95
+    },
+    {
+      "date": "2026-12-08",
+      "away": "Long Beach State",
+      "home": "San Jose State",
+      "neutral": false,
+      "projected_favorite": "San Jose State",
+      "home_margin": 7.9,
+      "win_probability": 0.77
+    },
+    {
+      "date": "2026-12-08",
+      "away": "Boston University",
+      "home": "Saint Joseph's",
+      "neutral": false,
+      "projected_favorite": "Saint Joseph's",
+      "home_margin": 10.5,
+      "win_probability": 0.84
+    },
+    {
+      "date": "2026-12-08",
+      "away": "Binghamton",
+      "home": "Delaware State",
+      "neutral": false,
+      "projected_favorite": "Binghamton",
+      "home_margin": -0.7,
+      "win_probability": 0.53
+    },
+    {
+      "date": "2026-12-08",
+      "away": "Mercer",
+      "home": "Arizona State",
+      "neutral": false,
+      "projected_favorite": "Arizona State",
+      "home_margin": 17.9,
+      "win_probability": 0.94
+    },
+    {
+      "date": "2026-12-08",
+      "away": "Nebraska Omaha",
+      "home": "Texas Tech",
+      "neutral": false,
+      "projected_favorite": "Texas Tech",
+      "home_margin": 29.5,
+      "win_probability": 0.99
+    },
+    {
+      "date": "2026-12-08",
+      "away": "Milwaukee",
+      "home": "South Dakota State",
+      "neutral": false,
+      "projected_favorite": "South Dakota State",
+      "home_margin": 7,
+      "win_probability": 0.75
+    },
+    {
+      "date": "2026-12-08",
+      "away": "Bucknell",
+      "home": "UMBC",
+      "neutral": false,
+      "projected_favorite": "UMBC",
+      "home_margin": 3.2,
+      "win_probability": 0.63
+    },
+    {
+      "date": "2026-12-08",
+      "away": "Wagner",
+      "home": "St. John's",
+      "neutral": false,
+      "projected_favorite": "St. John's",
+      "home_margin": 35.4,
+      "win_probability": 0.99
+    },
+    {
+      "date": "2026-12-08",
+      "away": "Oakland",
+      "home": "Arkansas",
+      "neutral": false,
+      "projected_favorite": "Arkansas",
+      "home_margin": 24.8,
+      "win_probability": 0.97
+    },
+    {
+      "date": "2026-12-08",
+      "away": "IU Indy",
+      "home": "Kansas State",
+      "neutral": false,
+      "projected_favorite": "Kansas State",
+      "home_margin": 16.1,
+      "win_probability": 0.91
+    },
+    {
+      "date": "2026-12-08",
+      "away": "Presbyterian",
+      "home": "East Tennessee State",
+      "neutral": false,
+      "projected_favorite": "East Tennessee State",
+      "home_margin": 5.4,
+      "win_probability": 0.72
+    },
+    {
+      "date": "2026-12-08",
+      "away": "Northwestern State",
+      "home": "Grand Canyon",
+      "neutral": false,
+      "projected_favorite": "Grand Canyon",
+      "home_margin": 22.1,
+      "win_probability": 0.96
+    },
+    {
+      "date": "2026-12-08",
+      "away": "LIU",
+      "home": "Notre Dame",
+      "neutral": false,
+      "projected_favorite": "Notre Dame",
+      "home_margin": 23.3,
+      "win_probability": 0.97
+    },
+    {
+      "date": "2026-12-08",
+      "away": "UT Rio Grande Valley",
+      "home": "Texas State",
+      "neutral": false,
+      "projected_favorite": "Texas State",
+      "home_margin": 15.2,
+      "win_probability": 0.92
+    },
+    {
+      "date": "2026-12-08",
+      "away": "Fairfield",
+      "home": "Providence",
+      "neutral": false,
+      "projected_favorite": "Providence",
+      "home_margin": 19.2,
+      "win_probability": 0.96
+    },
+    {
+      "date": "2026-12-08",
+      "away": "Mississippi Valley State",
+      "home": "Connecticut",
+      "neutral": false,
+      "projected_favorite": "Connecticut",
+      "home_margin": 31.9,
+      "win_probability": 0.99
+    },
+    {
+      "date": "2026-12-08",
+      "away": "Alabama State",
+      "home": "TCU",
+      "neutral": false,
+      "projected_favorite": "TCU",
+      "home_margin": 28.6,
+      "win_probability": 0.98
+    },
+    {
+      "date": "2026-12-08",
+      "away": "South Dakota",
+      "home": "Montana",
+      "neutral": false,
+      "projected_favorite": "Montana",
+      "home_margin": 6.9,
+      "win_probability": 0.76
+    },
+    {
+      "date": "2026-12-08",
+      "away": "Hampton",
+      "home": "Wake Forest",
+      "neutral": false,
+      "projected_favorite": "Wake Forest",
+      "home_margin": 22.5,
+      "win_probability": 0.97
+    },
+    {
+      "date": "2026-12-08",
+      "away": "Bryant",
+      "home": "Kentucky",
+      "neutral": false,
+      "projected_favorite": "Kentucky",
+      "home_margin": 24.5,
+      "win_probability": 0.98
+    },
+    {
+      "date": "2026-12-08",
+      "away": "Southern Utah",
+      "home": "Washington",
+      "neutral": false,
+      "projected_favorite": "Washington",
+      "home_margin": 19.8,
+      "win_probability": 0.95
+    },
+    {
+      "date": "2026-12-08",
+      "away": "Maine",
+      "home": "DePaul",
+      "neutral": false,
+      "projected_favorite": "DePaul",
+      "home_margin": 24.5,
+      "win_probability": 0.98
+    },
+    {
+      "date": "2026-12-08",
+      "away": "Albany",
+      "home": "Cornell",
+      "neutral": false,
+      "projected_favorite": "Cornell",
+      "home_margin": 14.5,
+      "win_probability": 0.89
+    },
+    {
+      "date": "2026-12-08",
+      "away": "Morgan State",
+      "home": "George Mason",
+      "neutral": false,
+      "projected_favorite": "George Mason",
+      "home_margin": 25.7,
+      "win_probability": 0.98
+    },
+    {
+      "date": "2026-12-08",
+      "away": "Loyola MD",
+      "home": "Manhattan",
+      "neutral": false,
+      "projected_favorite": "Manhattan",
+      "home_margin": 6.4,
+      "win_probability": 0.74
+    }
+  ],
+  "torvik_retrieved_at_utc": "2026-12-08T11:57:00Z",
+  "torvik_source": "manual",
+  "torvik_collection_status": "retained",
+  "haslam": [
+    {
+      "date": "2026-12-08",
+      "away": "Illinois",
+      "home": "Minnesota",
+      "neutral": false,
+      "away_score": 88.24,
+      "home_score": 74.03,
+      "home_margin": -14.21
+    },
+    {
+      "date": "2026-12-08",
+      "away": "Alabama",
+      "home": "Houston",
+      "neutral": true,
+      "away_score": 72.04,
+      "home_score": 86.14,
+      "home_margin": 14.1
+    },
+    {
+      "date": "2026-12-08",
+      "away": "Wagner",
+      "home": "St. John's",
+      "neutral": false,
+      "away_score": 49.82,
+      "home_score": 92.42,
+      "home_margin": 42.61
+    },
+    {
+      "date": "2026-12-08",
+      "away": "Miss. Valley St.",
+      "home": "UConn",
+      "neutral": false,
+      "away_score": 51.52,
+      "home_score": 88.14,
+      "home_margin": 36.61
+    },
+    {
+      "date": "2026-12-08",
+      "away": "Jackson State",
+      "home": "Texas",
+      "neutral": false,
+      "away_score": 55.53,
+      "home_score": 94.6,
+      "home_margin": 39.07
+    },
+    {
+      "date": "2026-12-08",
+      "away": "Georgia",
+      "home": "Duke",
+      "neutral": true,
+      "away_score": 67.93,
+      "home_score": 81.01,
+      "home_margin": 13.08
+    },
+    {
+      "date": "2026-12-08",
+      "away": "USC",
+      "home": "San Diego",
+      "neutral": false,
+      "away_score": 84.71,
+      "home_score": 69.82,
+      "home_margin": -14.89
+    },
+    {
+      "date": "2026-12-08",
+      "away": "Omaha",
+      "home": "Texas Tech",
+      "neutral": false,
+      "away_score": 53.99,
+      "home_score": 82.08,
+      "home_margin": 28.09
+    },
+    {
+      "date": "2026-12-08",
+      "away": "Bethune-Cookman",
+      "home": "Virginia",
+      "neutral": false,
+      "away_score": 66.91,
+      "home_score": 93.67,
+      "home_margin": 26.77
+    },
+    {
+      "date": "2026-12-08",
+      "away": "Nebraska",
+      "home": "Penn State",
+      "neutral": false,
+      "away_score": 80.79,
+      "home_score": 70.51,
+      "home_margin": -10.28
+    },
+    {
+      "date": "2026-12-08",
+      "away": "Alabama State",
+      "home": "TCU",
+      "neutral": false,
+      "away_score": 60.79,
+      "home_score": 90.81,
+      "home_margin": 30.03
+    },
+    {
+      "date": "2026-12-08",
+      "away": "Hampton",
+      "home": "Wake Forest",
+      "neutral": false,
+      "away_score": 53.69,
+      "home_score": 83.04,
+      "home_margin": 29.35
+    },
+    {
+      "date": "2026-12-08",
+      "away": "Bryant",
+      "home": "Kentucky",
+      "neutral": false,
+      "away_score": 59.18,
+      "home_score": 85.92,
+      "home_margin": 26.75
+    },
+    {
+      "date": "2026-12-08",
+      "away": "UTSA",
+      "home": "SMU",
+      "neutral": false,
+      "away_score": 65.01,
+      "home_score": 90.25,
+      "home_margin": 25.24
+    },
+    {
+      "date": "2026-12-08",
+      "away": "Long Island",
+      "home": "Notre Dame",
+      "neutral": false,
+      "away_score": 62.7,
+      "home_score": 87.36,
+      "home_margin": 24.66
+    },
+    {
+      "date": "2026-12-08",
+      "away": "Oakland",
+      "home": "Arkansas",
+      "neutral": false,
+      "away_score": 64.23,
+      "home_score": 87.63,
+      "home_margin": 23.39
+    },
+    {
+      "date": "2026-12-08",
+      "away": "UTRGV",
+      "home": "Texas State",
+      "neutral": false,
+      "away_score": 62.54,
+      "home_score": 82.62,
+      "home_margin": 20.08
+    },
+    {
+      "date": "2026-12-08",
+      "away": "Maine",
+      "home": "DePaul",
+      "neutral": false,
+      "away_score": 52.32,
+      "home_score": 76.41,
+      "home_margin": 24.09
+    },
+    {
+      "date": "2026-12-08",
+      "away": "Mercer",
+      "home": "Arizona State",
+      "neutral": false,
+      "away_score": 65.86,
+      "home_score": 82.06,
+      "home_margin": 16.21
+    },
+    {
+      "date": "2026-12-08",
+      "away": "Colgate",
+      "home": "Syracuse",
+      "neutral": false,
+      "away_score": 65.2,
+      "home_score": 77.16,
+      "home_margin": 11.96
+    },
+    {
+      "date": "2026-12-08",
+      "away": "Northwestern St.",
+      "home": "Grand Canyon",
+      "neutral": false,
+      "away_score": 63.26,
+      "home_score": 82.53,
+      "home_margin": 19.27
+    },
+    {
+      "date": "2026-12-08",
+      "away": "Purdue",
+      "home": "Wisconsin",
+      "neutral": false,
+      "away_score": 68.15,
+      "home_score": 70.11,
+      "home_margin": 1.96
+    },
+    {
+      "date": "2026-12-08",
+      "away": "Fairfield",
+      "home": "Providence",
+      "neutral": false,
+      "away_score": 57.74,
+      "home_score": 74.12,
+      "home_margin": 16.38
+    },
+    {
+      "date": "2026-12-08",
+      "away": "Morgan State",
+      "home": "George Mason",
+      "neutral": false,
+      "away_score": 55.12,
+      "home_score": 83.54,
+      "home_margin": 28.42
+    },
+    {
+      "date": "2026-12-08",
+      "away": "Queens",
+      "home": "Colorado State",
+      "neutral": false,
+      "away_score": 76.78,
+      "home_score": 88.55,
+      "home_margin": 11.77
+    },
+    {
+      "date": "2026-12-08",
+      "away": "Southern Utah",
+      "home": "Washington",
+      "neutral": false,
+      "away_score": 65.83,
+      "home_score": 83.67,
+      "home_margin": 17.85
+    },
+    {
+      "date": "2026-12-08",
+      "away": "Hofstra",
+      "home": "Columbia",
+      "neutral": false,
+      "away_score": 62.02,
+      "home_score": 72.79,
+      "home_margin": 10.77
+    },
+    {
+      "date": "2026-12-08",
+      "away": "IU Indianapolis",
+      "home": "Kansas State",
+      "neutral": false,
+      "away_score": 74.73,
+      "home_score": 86.28,
+      "home_margin": 11.55
+    },
+    {
+      "date": "2026-12-08",
+      "away": "Boston U",
+      "home": "Saint Joe's",
+      "neutral": false,
+      "away_score": 69.94,
+      "home_score": 75.98,
+      "home_margin": 6.04
+    },
+    {
+      "date": "2026-12-08",
+      "away": "Milwaukee",
+      "home": "South Dakota St.",
+      "neutral": false,
+      "away_score": 71.19,
+      "home_score": 79.79,
+      "home_margin": 8.6
+    },
+    {
+      "date": "2026-12-08",
+      "away": "Green Bay",
+      "home": "Bradley",
+      "neutral": false,
+      "away_score": 67.13,
+      "home_score": 62.85,
+      "home_margin": -4.28
+    },
+    {
+      "date": "2026-12-08",
+      "away": "Belmont",
+      "home": "UAB",
+      "neutral": false,
+      "away_score": 75.02,
+      "home_score": 77.35,
+      "home_margin": 2.34
+    },
+    {
+      "date": "2026-12-08",
+      "away": "Albany",
+      "home": "Cornell",
+      "neutral": false,
+      "away_score": 70.68,
+      "home_score": 89.02,
+      "home_margin": 18.34
+    },
+    {
+      "date": "2026-12-08",
+      "away": "Long Beach St.",
+      "home": "San Jose State",
+      "neutral": false,
+      "away_score": 74.03,
+      "home_score": 79.17,
+      "home_margin": 5.14
+    },
+    {
+      "date": "2026-12-08",
+      "away": "Denver",
+      "home": "Kansas City",
+      "neutral": false,
+      "away_score": 70.41,
+      "home_score": 74.99,
+      "home_margin": 4.58
+    },
+    {
+      "date": "2026-12-08",
+      "away": "South Dakota",
+      "home": "Montana",
+      "neutral": false,
+      "away_score": 67.81,
+      "home_score": 76.81,
+      "home_margin": 9
+    },
+    {
+      "date": "2026-12-08",
+      "away": "La Salle",
+      "home": "Monmouth",
+      "neutral": false,
+      "away_score": 70.85,
+      "home_score": 72.3,
+      "home_margin": 1.45
+    },
+    {
+      "date": "2026-12-08",
+      "away": "Presbyterian",
+      "home": "ETSU",
+      "neutral": false,
+      "away_score": 65.66,
+      "home_score": 71.43,
+      "home_margin": 5.78
+    },
+    {
+      "date": "2026-12-08",
+      "away": "Evansville",
+      "home": "Ball State",
+      "neutral": false,
+      "away_score": 71.09,
+      "home_score": 67.44,
+      "home_margin": -3.65
+    },
+    {
+      "date": "2026-12-08",
+      "away": "North Dakota St.",
+      "home": "Idaho",
+      "neutral": false,
+      "away_score": 77.46,
+      "home_score": 78.7,
+      "home_margin": 1.24
+    },
+    {
+      "date": "2026-12-08",
+      "away": "Binghamton",
+      "home": "Delaware State",
+      "neutral": false,
+      "away_score": 70.71,
+      "home_score": 66.9,
+      "home_margin": -3.81
+    },
+    {
+      "date": "2026-12-08",
+      "away": "Bucknell",
+      "home": "UMBC",
+      "neutral": false,
+      "away_score": 69.63,
+      "home_score": 72.1,
+      "home_margin": 2.47
+    },
+    {
+      "date": "2026-12-08",
+      "away": "Loyola (MD)",
+      "home": "Manhattan",
+      "neutral": false,
+      "away_score": 67.68,
+      "home_score": 75.88,
+      "home_margin": 8.2
+    }
+  ],
+  "haslam_retrieved_at_utc": "2026-12-08T13:47:44.747Z",
+  "haslam_source": "automated",
+  "haslam_collection_status": "fresh"
+}
