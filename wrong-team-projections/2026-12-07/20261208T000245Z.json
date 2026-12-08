@@ -1,0 +1,139 @@
+{
+  "date": "2026-12-07",
+  "generated_at_utc": "2026-12-08T00:02:45.487Z",
+  "torvik": [],
+  "torvik_retrieved_at_utc": null,
+  "torvik_source": null,
+  "torvik_collection_status": "unavailable",
+  "haslam": [
+    {
+      "date": "2026-12-07",
+      "away": "Indiana",
+      "home": "Iowa",
+      "neutral": false,
+      "away_score": 68.88,
+      "home_score": 69.05,
+      "home_margin": 0.17
+    },
+    {
+      "date": "2026-12-07",
+      "away": "William & Mary",
+      "home": "Ole Miss",
+      "neutral": false,
+      "away_score": 64.74,
+      "home_score": 90.34,
+      "home_margin": 25.6
+    },
+    {
+      "date": "2026-12-07",
+      "away": "NC Central",
+      "home": "VCU",
+      "neutral": false,
+      "away_score": 58.46,
+      "home_score": 86.87,
+      "home_margin": 28.42
+    },
+    {
+      "date": "2026-12-07",
+      "away": "Alabama A&M",
+      "home": "Mississippi St.",
+      "neutral": false,
+      "away_score": 63.62,
+      "home_score": 82.91,
+      "home_margin": 19.3
+    },
+    {
+      "date": "2026-12-07",
+      "away": "NJIT",
+      "home": "Seton Hall",
+      "neutral": false,
+      "away_score": 53.96,
+      "home_score": 79.25,
+      "home_margin": 25.29
+    },
+    {
+      "date": "2026-12-07",
+      "away": "Alabama State",
+      "home": "Oklahoma",
+      "neutral": false,
+      "away_score": 60.25,
+      "home_score": 79.52,
+      "home_margin": 19.27
+    },
+    {
+      "date": "2026-12-07",
+      "away": "Incarnate Word",
+      "home": "McNeese",
+      "neutral": false,
+      "away_score": 61.56,
+      "home_score": 83.71,
+      "home_margin": 22.15
+    },
+    {
+      "date": "2026-12-07",
+      "away": "Fair. Dickinson",
+      "home": "Fordham",
+      "neutral": false,
+      "away_score": 61.65,
+      "home_score": 75.79,
+      "home_margin": 14.15
+    },
+    {
+      "date": "2026-12-07",
+      "away": "Penn",
+      "home": "Lafayette",
+      "neutral": false,
+      "away_score": 79.31,
+      "home_score": 75.09,
+      "home_margin": -4.22
+    },
+    {
+      "date": "2026-12-07",
+      "away": "Texas A&M-CC",
+      "home": "New Orleans",
+      "neutral": false,
+      "away_score": 80.04,
+      "home_score": 70.86,
+      "home_margin": -9.18
+    },
+    {
+      "date": "2026-12-07",
+      "away": "East Texas A&M",
+      "home": "Lamar",
+      "neutral": false,
+      "away_score": 72.06,
+      "home_score": 84.06,
+      "home_margin": 11.99
+    },
+    {
+      "date": "2026-12-07",
+      "away": "FGCU",
+      "home": "Loyola Marymount",
+      "neutral": false,
+      "away_score": 73.62,
+      "home_score": 76.24,
+      "home_margin": 2.62
+    },
+    {
+      "date": "2026-12-07",
+      "away": "Houston Christian",
+      "home": "SE Louisiana",
+      "neutral": false,
+      "away_score": 72.62,
+      "home_score": 72.03,
+      "home_margin": -0.58
+    },
+    {
+      "date": "2026-12-07",
+      "away": "Mercyhurst",
+      "home": "Coppin State",
+      "neutral": false,
+      "away_score": 62.6,
+      "home_score": 65.9,
+      "home_margin": 3.29
+    }
+  ],
+  "haslam_retrieved_at_utc": "2026-12-08T00:02:39.554Z",
+  "haslam_source": "automated",
+  "haslam_collection_status": "fresh"
+}
