@@ -1,10 +1,146 @@
 {
   "date": "2026-12-10",
   "generated_at_utc": "2026-12-10T16:12:01.059Z",
-  "torvik": [],
-  "torvik_retrieved_at_utc": null,
-  "torvik_source": null,
-  "torvik_collection_status": "unavailable",
+  "torvik": [
+    {
+      "date": "2026-12-10",
+      "away": "Iowa State",
+      "home": "Iowa",
+      "neutral": false,
+      "projected_favorite": "Iowa State",
+      "home_margin": -0.6,
+      "win_probability": 0.53
+    },
+    {
+      "date": "2026-12-10",
+      "away": "William & Mary",
+      "home": "Delaware",
+      "neutral": false,
+      "projected_favorite": "Delaware",
+      "home_margin": 1.2,
+      "win_probability": 0.55
+    },
+    {
+      "date": "2026-12-10",
+      "away": "Cal State Fullerton",
+      "home": "Idaho State",
+      "neutral": false,
+      "projected_favorite": "Cal State Fullerton",
+      "home_margin": -0.4,
+      "win_probability": 0.51
+    },
+    {
+      "date": "2026-12-10",
+      "away": "Loyola Chicago",
+      "home": "Howard",
+      "neutral": false,
+      "projected_favorite": "Howard",
+      "home_margin": 2.6,
+      "win_probability": 0.61
+    },
+    {
+      "date": "2026-12-10",
+      "away": "Lamar",
+      "home": "Portland",
+      "neutral": false,
+      "projected_favorite": "Portland",
+      "home_margin": 2.4,
+      "win_probability": 0.59
+    },
+    {
+      "date": "2026-12-10",
+      "away": "Southern Miss",
+      "home": "McNeese State",
+      "neutral": false,
+      "projected_favorite": "McNeese State",
+      "home_margin": 13.4,
+      "win_probability": 0.88
+    },
+    {
+      "date": "2026-12-10",
+      "away": "Air Force",
+      "home": "Austin Peay",
+      "neutral": false,
+      "projected_favorite": "Austin Peay",
+      "home_margin": 11,
+      "win_probability": 0.82
+    },
+    {
+      "date": "2026-12-10",
+      "away": "Mount St. Mary's",
+      "home": "Coppin State",
+      "neutral": false,
+      "projected_favorite": "Coppin State",
+      "home_margin": 1.3,
+      "win_probability": 0.56
+    },
+    {
+      "date": "2026-12-10",
+      "away": "Southeastern Louisiana",
+      "home": "California",
+      "neutral": false,
+      "projected_favorite": "California",
+      "home_margin": 18,
+      "win_probability": 0.94
+    },
+    {
+      "date": "2026-12-10",
+      "away": "Vermont",
+      "home": "Merrimack",
+      "neutral": false,
+      "projected_favorite": "Merrimack",
+      "home_margin": 5.4,
+      "win_probability": 0.73
+    },
+    {
+      "date": "2026-12-10",
+      "away": "Long Beach State",
+      "home": "Illinois State",
+      "neutral": false,
+      "projected_favorite": "Illinois State",
+      "home_margin": 13.6,
+      "win_probability": 0.9
+    },
+    {
+      "date": "2026-12-10",
+      "away": "UNC Asheville",
+      "home": "St. Thomas",
+      "neutral": false,
+      "projected_favorite": "St. Thomas",
+      "home_margin": 11.5,
+      "win_probability": 0.86
+    },
+    {
+      "date": "2026-12-10",
+      "away": "Nicholls State",
+      "home": "Rice",
+      "neutral": false,
+      "projected_favorite": "Rice",
+      "home_margin": 11.9,
+      "win_probability": 0.87
+    },
+    {
+      "date": "2026-12-10",
+      "away": "Bryant",
+      "home": "Fordham",
+      "neutral": false,
+      "projected_favorite": "Fordham",
+      "home_margin": 13.4,
+      "win_probability": 0.9
+    },
+    {
+      "date": "2026-12-10",
+      "away": "Maryland Eastern Shore",
+      "home": "Virginia Tech",
+      "neutral": false,
+      "projected_favorite": "Virginia Tech",
+      "home_margin": 34.9,
+      "win_probability": 1
+    }
+  ],
+  "torvik_retrieved_at_utc": "2026-12-10T16:14:00Z",
+  "torvik_source": "manual",
+  "torvik_collection_status": "fresh",
   "haslam": [
     {
       "date": "2026-12-10",
