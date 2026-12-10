@@ -1,0 +1,296 @@
+{
+  "collected_at_central": "2026-12-10T15:45:26.212444-06:00",
+  "source": "https://dknetwork.draftkings.com/draftkings-sportsbook-betting-splits/",
+  "sport_id": "92483",
+  "moneyline_games": 13,
+  "spread_games": 14,
+  "games": [
+    {
+      "away": "Air Force",
+      "home": "Austin Peay",
+      "moneyline": {
+        "away": "Air Force",
+        "home": "Austin Peay",
+        "line": "-340",
+        "handle_pct": 74,
+        "bets_pct": 83,
+        "difference": -9
+      },
+      "spread": {
+        "away": "Air Force",
+        "home": "Austin Peay",
+        "line": "-7.5",
+        "handle_pct": 85,
+        "bets_pct": 74,
+        "difference": 11
+      },
+      "status": "FAIL"
+    },
+    {
+      "away": "Bryant",
+      "home": "Fordham",
+      "moneyline": {
+        "away": "Bryant",
+        "home": "Fordham",
+        "line": "-1000",
+        "handle_pct": 77,
+        "bets_pct": 81,
+        "difference": -4
+      },
+      "spread": {
+        "away": "Bryant",
+        "home": "Fordham",
+        "line": "-13.5",
+        "handle_pct": 43,
+        "bets_pct": 49,
+        "difference": -6
+      },
+      "status": "FAIL"
+    },
+    {
+      "away": "Cal State Fullerton",
+      "home": "Idaho State",
+      "moneyline": {
+        "away": "Cal State Fullerton",
+        "home": "Idaho State",
+        "line": "-112",
+        "handle_pct": 61,
+        "bets_pct": 25,
+        "difference": 36
+      },
+      "spread": {
+        "away": "Cal State Fullerton",
+        "home": "Idaho State",
+        "line": "-1.5",
+        "handle_pct": 84,
+        "bets_pct": 74,
+        "difference": 10
+      },
+      "status": "PASS"
+    },
+    {
+      "away": "Iowa State",
+      "home": "Iowa",
+      "moneyline": {
+        "away": "Iowa State",
+        "home": "Iowa",
+        "line": "+102",
+        "handle_pct": 53,
+        "bets_pct": 55,
+        "difference": -2
+      },
+      "spread": {
+        "away": "Iowa State",
+        "home": "Iowa",
+        "line": "+1.5",
+        "handle_pct": 38,
+        "bets_pct": 51,
+        "difference": -13
+      },
+      "status": "FAIL"
+    },
+    {
+      "away": "Long Beach State",
+      "home": "Illinois State",
+      "moneyline": {
+        "away": "Long Beach State",
+        "home": "Illinois State",
+        "line": "-1160",
+        "handle_pct": 61,
+        "bets_pct": 87,
+        "difference": -26
+      },
+      "spread": {
+        "away": "Long Beach State",
+        "home": "Illinois State",
+        "line": "-13.5",
+        "handle_pct": 64,
+        "bets_pct": 65,
+        "difference": -1
+      },
+      "status": "FAIL"
+    },
+    {
+      "away": "Loyola Chicago",
+      "home": "Howard",
+      "moneyline": {
+        "away": "Loyola Chicago",
+        "home": "Howard",
+        "line": "+109",
+        "handle_pct": 83,
+        "bets_pct": 63,
+        "difference": 20
+      },
+      "spread": {
+        "away": "Loyola Chicago",
+        "home": "Howard",
+        "line": "+1.5",
+        "handle_pct": 38,
+        "bets_pct": 55,
+        "difference": -17
+      },
+      "status": "FAIL"
+    },
+    {
+      "away": "MD Eastern Shore",
+      "home": "Virginia Tech",
+      "moneyline": null,
+      "spread": {
+        "away": "MD Eastern Shore",
+        "home": "Virginia Tech",
+        "line": "-33.5",
+        "handle_pct": 41,
+        "bets_pct": 63,
+        "difference": -22
+      },
+      "status": "PENDING"
+    },
+    {
+      "away": "Mount Saint Marys",
+      "home": "Coppin State",
+      "moneyline": {
+        "away": "Mount Saint Marys",
+        "home": "Coppin State",
+        "line": "-107",
+        "handle_pct": 33,
+        "bets_pct": 31,
+        "difference": 2
+      },
+      "spread": {
+        "away": "Mount Saint Marys",
+        "home": "Coppin State",
+        "line": "+1.5",
+        "handle_pct": 98,
+        "bets_pct": 68,
+        "difference": 30
+      },
+      "status": "PASS"
+    },
+    {
+      "away": "Nicholls State",
+      "home": "Rice",
+      "moneyline": {
+        "away": "Nicholls State",
+        "home": "Rice",
+        "line": "-760",
+        "handle_pct": 99,
+        "bets_pct": 92,
+        "difference": 7
+      },
+      "spread": {
+        "away": "Nicholls State",
+        "home": "Rice",
+        "line": "-11.5",
+        "handle_pct": 74,
+        "bets_pct": 68,
+        "difference": 6
+      },
+      "status": "PASS"
+    },
+    {
+      "away": "SE Louisiana",
+      "home": "California",
+      "moneyline": {
+        "away": "SE Louisiana",
+        "home": "California",
+        "line": "-2900",
+        "handle_pct": 42,
+        "bets_pct": 88,
+        "difference": -46
+      },
+      "spread": {
+        "away": "SE Louisiana",
+        "home": "California",
+        "line": "-19.5",
+        "handle_pct": 98,
+        "bets_pct": 79,
+        "difference": 19
+      },
+      "status": "FAIL"
+    },
+    {
+      "away": "Southern Miss",
+      "home": "McNeese",
+      "moneyline": {
+        "away": "Southern Miss",
+        "home": "McNeese",
+        "line": "-740",
+        "handle_pct": 63,
+        "bets_pct": 89,
+        "difference": -26
+      },
+      "spread": {
+        "away": "Southern Miss",
+        "home": "McNeese",
+        "line": "-12.5",
+        "handle_pct": 89,
+        "bets_pct": 63,
+        "difference": 26
+      },
+      "status": "FAIL"
+    },
+    {
+      "away": "UNC Asheville",
+      "home": "Saint Thomas MN",
+      "moneyline": {
+        "away": "UNC Asheville",
+        "home": "Saint Thomas MN",
+        "line": "-650",
+        "handle_pct": 66,
+        "bets_pct": 83,
+        "difference": -17
+      },
+      "spread": {
+        "away": "UNC Asheville",
+        "home": "Saint Thomas MN",
+        "line": "-10.5",
+        "handle_pct": 31,
+        "bets_pct": 51,
+        "difference": -20
+      },
+      "status": "FAIL"
+    },
+    {
+      "away": "Vermont",
+      "home": "Merrimack",
+      "moneyline": {
+        "away": "Vermont",
+        "home": "Merrimack",
+        "line": "-199",
+        "handle_pct": 71,
+        "bets_pct": 78,
+        "difference": -7
+      },
+      "spread": {
+        "away": "Vermont",
+        "home": "Merrimack",
+        "line": "-4.5",
+        "handle_pct": 93,
+        "bets_pct": 62,
+        "difference": 31
+      },
+      "status": "FAIL"
+    },
+    {
+      "away": "William & Mary",
+      "home": "Delaware",
+      "moneyline": {
+        "away": "William & Mary",
+        "home": "Delaware",
+        "line": "+115",
+        "handle_pct": 33,
+        "bets_pct": 48,
+        "difference": -15
+      },
+      "spread": {
+        "away": "William & Mary",
+        "home": "Delaware",
+        "line": "+1.5",
+        "handle_pct": 62,
+        "bets_pct": 58,
+        "difference": 4
+      },
+      "status": "FAIL"
+    }
+  ]
+}
