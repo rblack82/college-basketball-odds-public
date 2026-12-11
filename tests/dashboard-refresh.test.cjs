@@ -5,7 +5,7 @@ assert.ok(script);
 function element(tag){
   return {tag,children:[],style:{},hidden:false,disabled:false,textContent:"",value:"",
     append(...items){this.children.push(...items)},appendChild(item){this.children.push(item)},
-    replaceChildren(...items){this.children=items},setAttribute(){},addEventListener(name,fn){this[name]=fn}};
+    replaceChildren(...items){this.children=items},setAttribute(){},addEventListener(name,fn){this[name==="close"?"closeEvent":name]=fn},focus(){this.focused=true},blur(){this.focused=false},showModal(){this.open=true},close(){this.open=false;this["closeEvent"]?.()}};
 }
 async function simulate({mode="all",torvik=true,partial=false}={}){
   const body=element("body"),splits=element("button"),date=element("input"),loads=[],calls=[];
@@ -26,8 +26,13 @@ async function simulate({mode="all",torvik=true,partial=false}={}){
       return {ok:status||!partial,json:async()=>status?{results}:{tracking:"test-token",date:"2026-12-11",started,results}};
     }};
   vm.runInNewContext(script,context);
-  const [full,panel]=body.children;
-  if(mode==="all")full.onclick();else splits.click();
+  const [full,panel,dialog]=body.children;
+  const form=dialog.children[0],pin=form.children[1];
+  if(mode==="all"){
+    full.onclick();assert.equal(dialog.open,true);assert.equal(pin.type,"password");assert.equal(pin.inputMode,"numeric");assert.equal(pin.focused,true);
+    pin.value="0123";form.children[2].children[0].onclick();assert.equal(dialog.open,false);assert.equal(pin.value,"");assert.equal(calls.length,0);
+    full.onclick();pin.value="0123";form.submit({preventDefault(){}});assert.equal(pin.value,"");assert.equal(dialog.open,false);
+  }else splits.click();
   for(let i=0;i<30&&full.disabled;i++)await new Promise(resolve=>setImmediate(resolve));
   assert.equal(full.disabled,false,"refresh must finish");
   assert.equal(splits.disabled,false);
@@ -36,6 +41,7 @@ async function simulate({mode="all",torvik=true,partial=false}={}){
   assert.equal(calls.filter(c=>!c.url.endsWith("/refresh-status")).length,1,"only one dispatch");
   assert.equal(calls[0].url.endsWith(mode==="all"?"/refresh":"/refresh-splits"),true);
   assert.equal(Object.hasOwn(calls[0].body,"pin"),mode==="all");
+  if(mode==="all")assert.equal(calls[0].body.pin,"0123","leading zero must be preserved");
   assert.equal(calls.filter(c=>c.url.endsWith("/refresh-status")).length,1);
   return panel;
 }

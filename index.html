@@ -699,7 +699,41 @@ $('date').value=centralDate();$('refresh').addEventListener('click',load);$('dat
       busy=false;button.disabled=false;splitsButton.disabled=false;button.textContent="🔒 Run Full Model";splitsButton.textContent="🔄 Update Bet Splits";close.hidden=false;
     }
   }
-  button.onclick=()=>{if(busy)return;const pin=prompt("Enter your administrator PIN or individual 4-digit user PIN:");if(pin===null)return;if(!pin){alert("Passcode required.");return}run("all",pin)};
+  // A native password input with numeric input mode opens the phone's number
+  // pad without changing server-side PIN validation or administrator access.
+  const pinDialog=document.createElement("dialog");
+  pinDialog.className="install-dialog";
+  pinDialog.setAttribute("aria-label","Enter PIN");
+  const pinForm=document.createElement("form");
+  const pinTitle=document.createElement("h2");pinTitle.textContent="Enter PIN";
+  const pinInput=document.createElement("input");
+  pinInput.type="password";pinInput.inputMode="numeric";pinInput.autocomplete="off";
+  pinInput.required=true;pinInput.placeholder="PIN";
+  pinInput.setAttribute("aria-label","Administrator or individual PIN");
+  pinInput.style.cssText="box-sizing:border-box;width:100%;font-size:24px;padding:12px;letter-spacing:0.2em;margin:8px 0 16px";
+  const pinActions=document.createElement("div");pinActions.style.cssText="display:flex;gap:10px;justify-content:flex-end";
+  const cancelPin=document.createElement("button");cancelPin.type="button";cancelPin.textContent="Cancel";
+  const submitPin=document.createElement("button");submitPin.type="submit";submitPin.textContent="Run Full Model";
+  submitPin.style.cssText="background:#2563eb;color:white";
+  const keyboardSwitch=document.createElement("button");keyboardSwitch.type="button";
+  keyboardSwitch.textContent="Use full keyboard";keyboardSwitch.style.cssText="font-size:12px;margin-top:12px;background:transparent;border:0;padding:4px;text-decoration:underline";
+  keyboardSwitch.onclick=()=>{pinInput.blur();pinInput.inputMode=pinInput.inputMode==="numeric"?"text":"numeric";keyboardSwitch.textContent=pinInput.inputMode==="numeric"?"Use full keyboard":"Use number pad";pinInput.focus()};
+  pinActions.append(cancelPin,submitPin);pinForm.append(pinTitle,pinInput,pinActions,keyboardSwitch);pinDialog.append(pinForm);document.body.appendChild(pinDialog);
+  cancelPin.onclick=()=>{pinInput.value="";pinDialog.close()};
+  pinDialog.addEventListener("close",()=>{pinInput.value="";pinInput.inputMode="numeric";keyboardSwitch.textContent="Use full keyboard"});
+  pinForm.addEventListener("submit",event=>{
+    event.preventDefault();
+    const pin=pinInput.value;
+    if(busy||!pin)return;
+    pinInput.value="";pinDialog.close();run("all",pin);
+  });
+  button.onclick=()=>{
+    if(busy||pinDialog.open)return;
+    pinInput.value="";pinInput.inputMode="numeric";keyboardSwitch.textContent="Use full keyboard";
+    pinDialog.showModal();
+    // Focus in the original tap handler so iOS can open its keyboard immediately.
+    pinInput.focus();
+  };
   splitsButton.addEventListener("click",()=>run("splits"));
 })();
 </script>
