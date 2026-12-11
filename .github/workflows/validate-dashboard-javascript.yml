@@ -4,6 +4,7 @@ on:
   push:
     paths:
       - index.html
+      - tests/dashboard-refresh.test.cjs
       - .github/workflows/validate-dashboard-javascript.yml
   workflow_dispatch:
 
@@ -27,8 +28,13 @@ jobs:
           assert 'id="gregStatus"' in html
           assert "greg-lines/${day}" in html
           assert "Greg’s spreadsheet loaded" in html
-          assert "basketball-model-refresh.rblack82.workers.dev/refresh" in html
+          assert 'const WORKER = "https://basketball-model-refresh.rblack82.workers.dev"' in html
+          assert 'post("/refresh-status"' in html
+          assert 'post(mode==="all"?"/refresh":"/refresh-splits"' in html
+          assert "await load(true)" in html
           print('PASS: Greg availability and correct production Worker URL are wired to dashboard.')
           PY
           for script in /tmp/ricks-dashboard-script-*.js; do node --check "$script"; done
           echo "PASS: all dashboard JavaScript blocks parse successfully."
+      - name: Test refresh tracking with simulated collectors
+        run: node --test tests/dashboard-refresh.test.cjs

@@ -634,7 +634,7 @@ $('date').value=centralDate();$('refresh').addEventListener('click',load);$('dat
     progress.max=sources.length;progress.value=complete;
   }
   async function post(path,body) {
-    const r=await fetch(WORKER+path,{method:"POST",mode:"cors",headers:{"Content-Type":"text/plain"},body:JSON.stringify(body)});
+    const r=await fetch(WORKER+path,{method:"POST",mode:"cors",headers:{"Content-Type":"text/plain"},body:JSON.stringify(body),signal:AbortSignal.timeout(20000)});
     return {response:r,result:await r.json()};
   }
   let busy=false;
@@ -667,7 +667,7 @@ $('date').value=centralDate();$('refresh').addEventListener('click',load);$('dat
           try {
             const status=await post("/refresh-status",{token:result.tracking});
             if(status.response.ok&&Array.isArray(status.result.results))
-              for(const r of status.result.results)if(states[r.collector]!=="failed")states[r.collector]=r.state;
+              for(const r of status.result.results)if(!terminal(states[r.collector]))states[r.collector]=r.state;
           }catch{/* Transient tracking errors do not dispatch another job. */}
           paint(sources,states);
           if(sources.every(s=>terminal(states[s[1]]))){finished=true;break}
