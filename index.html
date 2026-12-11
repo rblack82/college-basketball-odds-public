@@ -32,8 +32,8 @@ function snapshotTime(data,file){
 }
 function gameStartTime(d){if(!d)return 'Tip-off TBD';const date=new Date(d);return Number.isNaN(date.getTime())?'Tip-off TBD':new Intl.DateTimeFormat('en-US',{timeZone:'America/Chicago',hour:'numeric',minute:'2-digit'}).format(date)+' CT'}
 function esc(x){return String(x??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
-async function list(path){
-  const url='https://basketball-model-refresh.rblack82.workers.dev/public-files?path='+encodeURIComponent(path);
+async function list(path,fresh=false){
+  const url='https://basketball-model-refresh.rblack82.workers.dev/public-files?path='+encodeURIComponent(path)+(fresh?'&v='+Date.now():'');
   try{
     const r=await fetch(url,{cache:'no-store'});
     if(r.status===404)return [];
@@ -47,7 +47,7 @@ async function list(path){
     return r.json();
   }
 }
-async function raw(path){const r=await fetch(`https://raw.githubusercontent.com/${owner}/${repo}/main/${path}`,{cache:'no-store'});if(!r.ok)throw Error(`Cannot load ${path}`);return r.text()}
+async function raw(path,fresh=false){const r=await fetch(`https://raw.githubusercontent.com/${owner}/${repo}/main/${path}`+(fresh?'?v='+Date.now():''),{cache:'no-store'});if(!r.ok)throw Error(`Cannot load ${path}`);return r.text()}
 const alias={'liu':'longisland','longislanduniversity':'longisland','longisland':'longisland','liusharks':'longisland','stthomasminnesota':'stthomas','westmichigan':'westernmichigan','westkentucky':'westernkentucky','nodakotast':'northdakotast','kansascity':'umkc','tarleton':'tarletonst','tarletonstate':'tarletonst','californiabaptist':'californiabaptist','ut arlington':'utarlington','oregonstate':'oregonst','sanfrancisco':'sanfrancisco','wrightstate':'wrightst','westvirginia':'westvirginia','georgemason':'georgemason','southernillinois':'southernillinois','louisiana':'louisiana','presbyteriancollege':'presbyterian','presbyterian':'presbyterian'};
 // Cross-source NCAA school aliases: only confirmed equivalents; never fuzzy-match unrelated schools.
 const teamAliases={
@@ -477,28 +477,33 @@ async function loadRankedWatch(latest,day,spreads){
  }
 }
 
-async function load(){
+let reportRequest=0;
+async function load(fresh=false){
+ const requestId=++reportRequest;
  const day=$('date').value;
+ fresh=fresh===true;
  ++rankedWatchRequest;updateRankedAlert(null);
  $('message').textContent='Loading latest published data…';$('gregStatus').textContent='Checking Greg’s spreadsheet for '+day+'…';
  $('rows').innerHTML='<tr><td colspan="10">Loading…</td></tr>';
  try{
-  const [shots,splitFiles,gregFiles,projectionFiles]=await Promise.all([list(`snapshots/${day}`),list(`dk-splits/${day}`),list(`greg-lines/${day}`),list(`wrong-team-projections/${day}`)]);
+  const [shots,splitFiles,gregFiles,projectionFiles]=await Promise.all([list(`snapshots/${day}`,fresh),list(`dk-splits/${day}`,fresh),list(`greg-lines/${day}`,fresh),list(`wrong-team-projections/${day}`,fresh)]);
+  if(requestId!==reportRequest)return false;
   const s=shots.filter(f=>f.name.endsWith('.json')).sort((a,b)=>a.name.localeCompare(b.name));
   if(!s.length){
    $('rankedStatus').textContent='No published odds for this date.';$('rankedRows').innerHTML='<tr><td colspan="6">No published odds yet.</td></tr>';
    $('gregStatus').textContent='No odds snapshots published for this date.';$('message').textContent='No odds snapshots published for this date.';
    $('wrongStatus').textContent='No odds snapshots published for this date.';$('wrongSources').textContent='Torvik: awaiting update · Haslametrics: awaiting update';$('wrongRows').innerHTML='<tr><td colspan="6">No published odds yet.</td></tr>';updateWrongAlert(0);
-   allRows=[];setView(activeView);['games','moves','splits','plays'].forEach(id=>$(id).textContent='0');$('times').textContent='';return;
+   allRows=[];setView(activeView);['games','moves','splits','plays'].forEach(id=>$(id).textContent='0');$('times').textContent='';return false;
   }
   const sf=splitFiles.filter(f=>f.name.endsWith('.json')).sort((a,b)=>a.name.localeCompare(b.name)),gf=gregFiles.find(f=>f.name==='lines.csv'),pf=projectionFiles.find(f=>f.name==='projections.json');
-  const [baseline,latest,splitText,gregText,projectionText]=await Promise.all([raw(s[0].path).then(JSON.parse),raw(s.at(-1).path).then(JSON.parse),sf.length?raw(sf.at(-1).path):Promise.resolve(null),gf?raw(gf.path):Promise.resolve(null),pf?raw(pf.path):Promise.resolve(null)]);
+  const [baseline,latest,splitText,gregText,projectionText]=await Promise.all([raw(s[0].path,fresh).then(JSON.parse),raw(s.at(-1).path,fresh).then(JSON.parse),sf.length?raw(sf.at(-1).path,fresh):Promise.resolve(null),gf?raw(gf.path,fresh):Promise.resolve(null),pf?raw(pf.path,fresh):Promise.resolve(null)]);
   const splitData=splitText?JSON.parse(splitText):null,gm=gregMap(gregText),prior=new Map(events(baseline).map(e=>[String(e.event_id),e]));
   const projectionData=projectionText?JSON.parse(projectionText):null;
   const spreads=await resolveSpreads(latest,baseline,s,splitData,day);
+  if(requestId!==reportRequest)return false;
   loadRankedWatch(latest,day,spreads);
   renderWrongTeam(latest,day,gm,projectionData,spreads);
-  $('gregStatus').textContent=gf?`Greg’s spreadsheet loaded for ${day} (${gm.size} projected favorites indexed). Team-name mismatches remain PENDING.`:`Greg’s spreadsheet is not yet available for ${day}. Run Full Model will request it; refresh the report after the jobs finish.`;
+  $('gregStatus').textContent=gf?`Greg’s spreadsheet loaded for ${day} (${gm.size} projected favorites indexed). Team-name mismatches remain PENDING.`:`Greg’s spreadsheet is not yet available for ${day}. Run Full Model will request it and automatically reload the report.`;
   $('gregStatus').className=gf?'foot pass':'foot pending';
   let total=0,comparable=0,passing=0,plays=0,moves=0;const rows=[];
   for(const e of events(latest)){
@@ -541,85 +546,161 @@ async function load(){
   $('games').textContent=total;$('moves').textContent=moves;$('splits').textContent=passing;$('plays').textContent=plays;
   $('times').textContent=`Baseline odds: ${snapshotTime(baseline,s[0])} · Current odds: ${snapshotTime(latest,s.at(-1))} · Splits: ${splitData?.collected_at_central?centralTime(splitData.collected_at_central):'unavailable'} · Greg: ${gf?'sheet available':'unavailable'} · ${comparable} games with comparable odds.`;
   $('message').textContent=`Showing ${day} · ${rows.length} games evaluated · Last refreshed ${centralTime(new Date())}`;
- }catch(err){updateWrongAlert(0);$('wrongStatus').textContent='Wrong Team Favored data unavailable; refresh the report.';$('wrongSources').textContent='Projection retrieval time unavailable';$('message').innerHTML=`<span class="error">Unable to load report: ${esc(err.message)}. Try refreshing in a minute.</span>`;$('rows').innerHTML='<tr><td colspan="10">Data temporarily unavailable.</td></tr>'}
+  return true;
+ }catch(err){if(requestId!==reportRequest)return false;updateWrongAlert(0);$('wrongStatus').textContent='Wrong Team Favored data unavailable; refresh the report.';$('wrongSources').textContent='Projection retrieval time unavailable';$('message').innerHTML=`<span class="error">Unable to load report: ${esc(err.message)}. Try refreshing in a minute.</span>`;$('rows').innerHTML='<tr><td colspan="10">Data temporarily unavailable.</td></tr>';return false}
 }
 
 $('date').value=centralDate();$('refresh').addEventListener('click',load);$('date').addEventListener('change',load);load();
 </script>
 <script>
 (() => {
-  const WORKER = "https://basketball-model-refresh.rblack82.workers.dev/refresh";
-
+  const WORKER = "https://basketball-model-refresh.rblack82.workers.dev";
   const button = document.createElement("button");
   button.textContent = "🔒 Run Full Model";
-  button.style.cssText =
-    "position:fixed;bottom:calc(20px + env(safe-area-inset-bottom, 0px));right:16px;z-index:9999;" +
-    "padding:14px 18px;border:0;border-radius:12px;" +
-    "background:#2563eb;color:white;font-weight:bold;" +
-    "box-shadow:0 4px 16px #0005;cursor:pointer";
-
-  button.onclick = async () => {
-    const passcode = prompt("Enter your administrator PIN or individual 4-digit user PIN:");
-    if (passcode === null) return;
-    if (!passcode) {
-      alert("Passcode required.");
-      return;
-    }
-
-    button.disabled = true;
-    button.textContent = "Starting collectors...";
-
-    try {
-      const response = await fetch(WORKER, {
-        method: "POST",
-        mode: "cors",
-        headers: {"Content-Type": "text/plain"},
-        body: JSON.stringify({pin: passcode})
-      });
-
-      const result = await response.json();
-
-      if (!response.ok) {
-        throw new Error(result.message || result.error ||
-                        "Refresh request failed.");
-      }
-
-      const quotaMessage = result.remaining === null
-        ? "Administrator: unlimited daily refreshes."
-        : Number.isInteger(result.remaining) && Number.isInteger(result.limit)
-          ? result.remaining + " of " + result.limit + " refreshes remaining today (Central)."
-          : "";
-      alert("Let’s Cook!");
-    } catch (error) {
-      alert("Refresh failed: " + error.message);
-    } finally {
-      button.disabled = false;
-      button.textContent = "🔒 Run Full Model";
-    }
-  };
-
+  button.style.cssText = "position:fixed;bottom:calc(20px + env(safe-area-inset-bottom, 0px));right:16px;z-index:9999;padding:14px 18px;border:0;border-radius:12px;background:#2563eb;color:white;font-weight:bold;box-shadow:0 4px 16px #0005;cursor:pointer";
   document.body.appendChild(button);
   const splitsButton = document.getElementById("refreshSplits");
-  splitsButton.addEventListener("click", async () => {
-    splitsButton.disabled = true;
-    splitsButton.textContent = "Starting splits collector…";
-    try {
-      const response = await fetch("https://basketball-model-refresh.rblack82.workers.dev/refresh-splits", {
-        method: "POST",
-        mode: "cors",
-        headers: {"Content-Type": "text/plain"},
-        body: "{}"
+  const panel = document.createElement("section");
+  panel.hidden=true;
+  panel.setAttribute("aria-label","Model update progress");
+  panel.style.cssText="position:fixed;bottom:calc(82px + env(safe-area-inset-bottom, 0px));right:16px;width:min(350px,calc(100vw - 32px));max-height:65vh;overflow:auto;z-index:9998;box-sizing:border-box;background:#152238;color:#eaf1fa;border:1px solid #43536b;border-radius:14px;padding:14px;box-shadow:0 8px 25px #0007";
+  const heading=document.createElement("strong"), summary=document.createElement("div"), details=document.createElement("div"), progress=document.createElement("progress"), close=document.createElement("button");
+  summary.setAttribute("role","status");summary.setAttribute("aria-live","polite");summary.style.cssText="font-size:13px;margin:8px 0";
+  details.style.cssText="display:grid;gap:5px;font-size:13px";progress.style.cssText="width:100%;margin:8px 0";close.textContent="Dismiss";close.hidden=true;close.style.marginTop="8px";close.onclick=()=>{panel.hidden=true};
+  panel.append(heading,summary,progress,details,close);document.body.appendChild(panel);
+  const SOURCES=[
+    ["DraftKings odds","collect-odds.yml","odds"],
+    ["DraftKings bet splits","collect-dk-splits.yml","splits"],
+    ["Greg Peterson","test-greg-sheet.yml","greg"],
+    ["Torvik","collect-wrong-team-projections.yml","torvik"],
+    ["Haslametrics","collect-wrong-team-projections.yml","haslam"]
+  ];
+  const sleep=ms=>new Promise(resolve=>setTimeout(resolve,ms));
+  const terminal=s=>s==="success"||s==="failed";
+  const latest=files=>files.filter(f=>f.name.endsWith(".json")).sort((a,b)=>a.name.localeCompare(b.name)).at(-1);
+  function snapshotMillis(name) {
+    const m=String(name).match(/^(\d{4})(\d{2})(\d{2})T(\d{2})(\d{2})(\d{2})Z\.json$/);
+    return m?Date.parse(m[1]+"-"+m[2]+"-"+m[3]+"T"+m[4]+":"+m[5]+":"+m[6]+"Z"):NaN;
+  }
+  const fresh=(time,started)=>Number.isFinite(time)&&time>=started-2000;
+  const state=(ok,label)=>({ok,label});
+  async function published(day,started,mode) {
+    const output={};
+    const tasks=[];
+    const check=(keys,fn)=>tasks.push((async()=>{try{Object.assign(output,await fn())}catch{for(const key of keys)output[key]=state(false,"Verification unavailable")}})());
+    if(mode==="all"){
+      check(["odds"],async()=>{
+        const f=latest(await list("snapshots/"+day,true));
+        return {odds:!f?state(false,"Missing"):fresh(snapshotMillis(f.name),started)?state(true,"Updated"):state(false,"Earlier data retained")};
       });
-      const result = await response.json();
-      if (!response.ok) throw new Error(result.message || result.error || "Splits refresh failed.");
-      alert("Collecting Current Bet Splits");
-    } catch (error) {
-      alert("Betting splits update failed: " + error.message);
-    } finally {
-      splitsButton.disabled = false;
-      splitsButton.textContent = "🔄 Update Bet Splits";
+      check(["greg"],async()=>{
+        const fs=await list("greg-lines/"+day,true);
+        return {greg:fs.some(f=>f.name==="lines.csv")?state(true,"Daily sheet available"):state(false,"Daily sheet missing")};
+      });
+      check(["torvik","haslam"],async()=>{
+        const fs=await list("wrong-team-projections/"+day,true);
+        const file=fs.find(f=>f.name==="projections.json");
+        const j=file?JSON.parse(await raw(file.path,true)):null;
+        const out={};
+        for(const key of ["torvik","haslam"]){
+          const available=j?.date===day&&Array.isArray(j[key])&&j[key].length>0;
+          out[key]=!available?state(false,"Missing"):fresh(Date.parse(j[key+"_retrieved_at_utc"]),started)?state(true,"Updated"):state(false,j[key+"_source"]==="manual"?"Manual data available":"Earlier data retained");
+        }
+        return out;
+      });
     }
-  });
+    check(["splits"],async()=>{
+      const f=latest(await list("dk-splits/"+day,true));
+      if(!f)return {splits:state(false,"Missing")};
+      const j=JSON.parse(await raw(f.path,true));
+      return {splits:fresh(Date.parse(j.collected_at_central),started)?state(true,"Updated"):state(false,"Earlier data retained")};
+    });
+    await Promise.all(tasks);return output;
+  }
+  function paint(sources,states,data=null) {
+    details.replaceChildren();
+    let complete=0;
+    for(const [name,file,key] of sources){
+      const row=document.createElement("div"), left=document.createElement("span"), right=document.createElement("span");
+      row.style.cssText="display:flex;justify-content:space-between;gap:10px";left.textContent=name;
+      const job=states[file]||"unknown", d=data?.[key];
+      const ok=d?d.ok&&job!=="failed":false;
+      const label=d?(job==="failed"?d.label+" · job failed":d.label):job==="success"?"Checking data…":job==="failed"?"Collector failed":job==="running"?"Collecting…":job==="queued"?"Queued…":"Checking status…";
+      right.textContent=(ok?"✓ ":d||job==="failed"?"⚠ ":"")+label;
+      right.style.cssText="text-align:right;color:"+(ok?"#83e1a8":d||job==="failed"?"#f9c66c":"#b7c6db");
+      if(ok||(!data&&terminal(job)))complete++;
+      row.append(left,right);details.append(row);
+    }
+    progress.max=sources.length;progress.value=complete;
+  }
+  async function post(path,body) {
+    const r=await fetch(WORKER+path,{method:"POST",mode:"cors",headers:{"Content-Type":"text/plain"},body:JSON.stringify(body)});
+    return {response:r,result:await r.json()};
+  }
+  let busy=false;
+  async function run(mode,pin) {
+    if(busy)return;
+    busy=true;button.disabled=true;splitsButton.disabled=true;
+    const target=mode==="all"?button:splitsButton;
+    const sources=mode==="all"?SOURCES:SOURCES.filter(s=>s[2]==="splits");
+    const states=Object.fromEntries(sources.map(s=>[s[1],"queued"]));
+    const fallbackStart=Date.now();
+    let accepted=false;
+    panel.hidden=false;close.hidden=true;heading.textContent=mode==="all"?"🔥 Let’s Cook!":"Collecting Current Bet Splits";
+    summary.textContent="Starting collectors…";target.textContent="Starting…";paint(sources,states);
+    try {
+      const {response,result}=await post(mode==="all"?"/refresh":"/refresh-splits",mode==="all"?{pin}:{});
+      const dispatches=Array.isArray(result.results)?result.results:[];
+      accepted=response.ok||dispatches.some(r=>r.accepted);
+      if(!accepted)throw Error(result.message||result.error||"Refresh request failed");
+      for(const r of dispatches)if(r.accepted===false)states[r.collector]="failed";
+      const started=Number.isFinite(result.started)?result.started:fallbackStart, day=result.date||centralDate(new Date(started));
+      const quota=Number.isInteger(result.remaining)?" · "+result.remaining+" PIN refreshes remaining today":"";
+      summary.textContent="Waiting for collection and publishing"+quota;
+      target.textContent=mode==="all"?"🔥 Running model…":"Updating splits…";
+      // Track the exact dispatched runs. A legacy Worker can still auto-refresh
+      // from file evidence, but never claims a collector finished without proof.
+      const deadline=Date.now()+(result.tracking?8*60*1000:2*60*1000);
+      let data=null, finished=false;
+      while(Date.now()<deadline){
+        if(result.tracking){
+          try {
+            const status=await post("/refresh-status",{token:result.tracking});
+            if(status.response.ok&&Array.isArray(status.result.results))
+              for(const r of status.result.results)if(states[r.collector]!=="failed")states[r.collector]=r.state;
+          }catch{/* Transient tracking errors do not dispatch another job. */}
+          paint(sources,states);
+          if(sources.every(s=>terminal(states[s[1]]))){finished=true;break}
+        }else{
+          data=await published(day,started,mode);
+          paint(sources,states,data);
+          if(sources.every(s=>data[s[2]]?.ok)){break}
+        }
+        await sleep(10000);
+      }
+      summary.textContent="Checking published data and refreshing report…";
+      // Allow brief propagation delays before loading; don't re-dispatch.
+      for(let i=0;i<3;i++){
+        data=await published(day,started,mode);
+        paint(sources,states,data);
+        if(sources.every(s=>data[s[2]]?.ok||states[s[1]]==="failed")||i===2)break;
+        await sleep(10000);
+      }
+      document.getElementById("date").value=day;
+      const rendered=await load(true);
+      const allGood=rendered&&finished&&sources.every(s=>states[s[1]]==="success"&&data[s[2]]?.ok);
+      heading.textContent=allGood?"✓ Model Updated Successfully":rendered?"Report refreshed — review source status":"Report refresh incomplete";
+      summary.textContent=!rendered?"Unable to display the latest report. Use Refresh report to retry.":allGood?"Latest published data loaded"+quota:!finished?"Collection status not fully confirmed; latest available data loaded"+quota:"Latest available data loaded; one or more sources did not update"+quota;
+    }catch(error){
+      heading.textContent=accepted?"Refresh status unavailable":"Refresh request failed";
+      summary.textContent=accepted?"The collectors may still be running. "+error.message:error.message;
+      if(accepted){try{await load(true)}catch{}}
+    }finally{
+      busy=false;button.disabled=false;splitsButton.disabled=false;button.textContent="🔒 Run Full Model";splitsButton.textContent="🔄 Update Bet Splits";close.hidden=false;
+    }
+  }
+  button.onclick=()=>{if(busy)return;const pin=prompt("Enter your administrator PIN or individual 4-digit user PIN:");if(pin===null)return;if(!pin){alert("Passcode required.");return}run("all",pin)};
+  splitsButton.addEventListener("click",()=>run("splits"));
 })();
 </script>
 <dialog id="installInstructions" class="install-dialog" aria-labelledby="installTitle">
