@@ -1,7 +1,15 @@
 name: Collect Wrong Team Favored Projections
 
+run-name: ${{ inputs.refresh_id && format('Rick refresh {0}', inputs.refresh_id) || github.workflow }}
+
 on:
   workflow_dispatch:
+    inputs:
+      refresh_id:
+        description: 'Optional dashboard tracking ID'
+        required: false
+        type: string
+        default: ''
   schedule:
     # 6:30, 11:30, and 2:30 Central in either standard or daylight time.
     - cron: '30 11,12,16,17,19,20 * * *'

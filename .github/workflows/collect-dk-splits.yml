@@ -1,7 +1,15 @@
 name: Collect DraftKings Betting Splits
 
+run-name: ${{ inputs.refresh_id && format('Rick refresh {0}', inputs.refresh_id) || github.workflow }}
+
 on:
   workflow_dispatch:
+    inputs:
+      refresh_id:
+        description: 'Optional dashboard tracking ID'
+        required: false
+        type: string
+        default: ''
 permissions:
   contents: write
 
