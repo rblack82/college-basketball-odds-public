@@ -1,6 +1,6 @@
 {
   "date": "2026-12-11",
-  "generated_at_utc": "2026-12-11T19:17:03.078Z",
+  "generated_at_utc": "2026-12-11T21:06:15.600Z",
   "torvik": [
     {
       "date": "2026-12-11",
@@ -260,7 +260,7 @@
       "home_margin": 9.47
     }
   ],
-  "haslam_retrieved_at_utc": "2026-12-11T19:16:56.959Z",
+  "haslam_retrieved_at_utc": "2026-12-11T21:06:09.905Z",
   "haslam_source": "automated",
   "haslam_collection_status": "fresh"
 }
