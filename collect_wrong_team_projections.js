@@ -28,14 +28,22 @@ function haslamScores(html,xml,day) {
   const start=html.indexOf('function refreshThisUpcomingGame(');
   const end=html.indexOf('function calcGameRating(',start);
   if(start<0||end<start)throw new Error('Haslametrics projection function not found');
-  const source=html.slice(start,end).trim();
-  if(!/\b(?:var|let|const)\s+av_u\s*=/.test(source)||!/\b(?:var|let|const)\s+ScoreDiff\s*=/.test(source)){
-    console.warn('Haslametrics formula markers:', JSON.stringify({length:source.length,av_u:source.includes('av_u'),ScoreDiff:source.includes('ScoreDiff'),ts:source.includes('ts'),os:source.includes('os')}));
-    throw new Error('Haslametrics formula structure changed');
+  const wrapper=html.slice(start,end).trim();
+  const splitFormula=wrapper.includes('calculateUpcomingGame(');
+  let body;
+  if(splitFormula){
+    const formulaStart=html.indexOf('function calculateUpcomingGame(');
+    if(formulaStart<0)throw new Error('Haslametrics calculation function missing');
+    const after=html.slice(formulaStart+1);
+    const boundary=after.search(/\n[ \t]*function\s+[A-Za-z_$][\w$]*\s*\(/);
+    if(boundary<0)throw new Error('Cannot locate Haslametrics calculation boundary');
+    body=html.slice(formulaStart,formulaStart+1+boundary).trim();
+    if(!/\breturn\b/.test(body)||!/\bts\b/.test(body)||!/\bos\b/.test(body)||!body.endsWith('}'))throw new Error('Unexpected Haslametrics calculation structure');
+    console.log('Haslametrics: using separated calculation function');
+  }else{
+    if(!/\b(?:var|let|const)\s+av_u\s*=/.test(wrapper)||!/\b(?:var|let|const)\s+ScoreDiff\s*=/.test(wrapper))throw new Error('Haslametrics formula structure changed');
+    body=wrapper.replace(/}\s*$/,'return {ts,os};\n}');
   }
-  // Isolate the numerical part of the site's original score calculation.
-  // The DOM shims capture writes; the returned ts/os are the actual formula results.
-  const body=source.replace(/}\s*$/,'return {ts,os};\n}');
   const xmlDoc={getElementsByTagName:k=>data[k]||[]};
   const dom=new Map();
   const document={getElementById:k=>{if(!dom.has(k))dom.set(k,{innerHTML:'',style:{}});return dom.get(k);}};
@@ -50,12 +58,16 @@ function haslamScores(html,xml,day) {
     if(awayId<0||homeId<0){console.warn('Unresolved Haslametrics team:',g.t,g.o);continue;}
     const home=data.mr[homeId],away=data.mr[awayId];
     const avgAP=(Number(away.ap)+Number(home.ap))/2;
-    const result=context.refreshThisUpcomingGame(g.o,homeId,g.t,awayId,1,g.s==='A'?1:0,Number(g.pc),Number(g.sht),avgAP,'Winner');
+    const result=splitFormula
+      ? context.calculateUpcomingGame(homeId,awayId,g.s==='A'?1:0,Number(g.pc),Number(g.sht),avgAP)
+      : context.refreshThisUpcomingGame(g.o,homeId,g.t,awayId,1,g.s==='A'?1:0,Number(g.pc),Number(g.sht),avgAP,'Winner');
     if(!Number.isFinite(result?.ts)||!Number.isFinite(result?.os)){console.warn('Invalid Haslametrics scores:',g.t,g.o);continue;}
     rows.push({date:day,away:g.t,home:g.o,neutral:g.s!=='A',away_score:+result.os.toFixed(2),home_score:+result.ts.toFixed(2),
       home_margin:+(result.ts-result.os).toFixed(2)});
   }
   if(rows.length===0)throw new Error('Too few Haslametrics games for '+day);
+  if(rows.some(r=>r.home_score<30||r.home_score>160||r.away_score<30||r.away_score>160))throw new Error('Implausible Haslametrics scores; refusing to publish');
+  console.log('Haslametrics:',rows.length,'games; sample:',JSON.stringify(rows.slice(0,3)));
   return rows;
 }
 function parseTorvikCsv(text) {

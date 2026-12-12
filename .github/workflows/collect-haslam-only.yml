@@ -23,18 +23,7 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
-      - name: Inspect current public Haslametrics function
-        run: |
-          curl --compressed --fail --silent --show-error --location --max-time 30 https://haslametrics.com/ratings.php -o /tmp/haslam.html
-          python3 - <<'PY'
-          import pathlib,re
-          h=pathlib.Path('/tmp/haslam.html').read_text()
-          start=h.index('function refreshThisUpcomingGame(')
-          end=h.index('function calcGameRating(',start)
-          print(h[start:end][:12000])
-          print('Script references:',re.findall(r'<script[^>]+src=["\']([^"\']+)',h,re.I))
-          PY
-      - name: Collect Haslametrics without touching Torvik
+      - name: Collect Haslametrics using updated calculation function without touching Torvik
         run: |
           set -euo pipefail
           node --check collect_wrong_team_projections.js
