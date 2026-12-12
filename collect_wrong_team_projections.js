@@ -29,7 +29,10 @@ function haslamScores(html,xml,day) {
   const end=html.indexOf('function calcGameRating(',start);
   if(start<0||end<start)throw new Error('Haslametrics projection function not found');
   const source=html.slice(start,end).trim();
-  if(!source.includes('var av_u =')||!source.includes('var ScoreDiff='))throw new Error('Haslametrics formula structure changed');
+  if(!/\b(?:var|let|const)\s+av_u\s*=/.test(source)||!/\b(?:var|let|const)\s+ScoreDiff\s*=/.test(source)){
+    console.warn('Haslametrics formula markers:', JSON.stringify({length:source.length,av_u:source.includes('av_u'),ScoreDiff:source.includes('ScoreDiff'),ts:source.includes('ts'),os:source.includes('os')}));
+    throw new Error('Haslametrics formula structure changed');
+  }
   // Isolate the numerical part of the site's original score calculation.
   // The DOM shims capture writes; the returned ts/os are the actual formula results.
   const body=source.replace(/}\s*$/,'return {ts,os};\n}');
@@ -94,7 +97,8 @@ function torvikScores(raw,day) {
   return rows;
 }
 async function main(){
-  const day=process.argv[2]||centralDay();
+  const haslamOnly=process.argv.includes('--haslam-only');
+  const day=process.argv.slice(2).find(arg=>arg!=='--haslam-only')||centralDay();
   if(!/^\d{4}-\d{2}-\d{2}$/.test(day))throw new Error('Expected YYYY-MM-DD date');
   const season=Number(day.slice(0,4))+(Number(day.slice(5,7))>=7?1:0);
   const timedFetch=url=>fetchText(url).then(body=>({body,retrieved_at_utc:new Date().toISOString()}));
@@ -108,7 +112,7 @@ async function main(){
     throw error;
   }
   const results=await Promise.allSettled([
-    retry(async()=>{
+    haslamOnly?Promise.resolve(null):retry(async()=>{
       const errors=[];
       for(const format of ['json','csv']){
         try{
@@ -123,8 +127,9 @@ async function main(){
     retry(async()=>{const [h,x]=await Promise.all([timedFetch('https://haslametrics.com/ratings.php'),timedFetch('https://haslametrics.com/ratings.xml')]);return {rows:haslamScores(h.body,x.body,day),time:x.retrieved_at_utc};})
   ]);
   const generated=new Date();
-  const output={date:day,generated_at_utc:generated.toISOString()};
+  const output={...previous,date:day,generated_at_utc:generated.toISOString()};
   for(const [i,key] of ['torvik','haslam'].entries()){
+    if(haslamOnly&&key==='torvik')continue;
     const result=results[i], timeKey=key+'_retrieved_at_utc';
     if(result.status==='fulfilled'){
       output[key]=result.value.rows;output[timeKey]=result.value.time;
@@ -136,7 +141,9 @@ async function main(){
       output[key+'_collection_status']=output[key].length?'retained':'unavailable';
     }
   }
+  if(haslamOnly&&results[1].status==='rejected')throw new Error('Haslametrics-only collection failed; existing snapshot preserved');
   if(results.every(r=>r.status==='rejected'))throw new Error('Both projection sources failed; existing snapshot preserved');
+  if(haslamOnly&&!Array.isArray(output.torvik)){output.torvik=[];output.torvik_retrieved_at_utc=null;output.torvik_source=null;output.torvik_collection_status='unavailable';}
   const {torvik,haslam}=output;
   fs.mkdirSync(path.dirname(filename),{recursive:true});
   const body=JSON.stringify(output,null,2)+'\n';

@@ -1,0 +1,57 @@
+name: Collect Haslametrics Only
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/collect-haslam-only.yml']
+
+permissions:
+  contents: write
+
+concurrency:
+  group: collect-wrong-team-projections
+  cancel-in-progress: false
+
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Collect Haslametrics without touching Torvik
+        run: |
+          set -euo pipefail
+          node --check collect_wrong_team_projections.js
+          day=$(TZ=America/Chicago date +%F)
+          file="wrong-team-projections/$day/projections.json"
+          if [ -f "$file" ]; then
+            node -e 'const j=require("./"+process.argv[1]); console.log(JSON.stringify([j.torvik,j.torvik_retrieved_at_utc,j.torvik_source,j.torvik_collection_status]))' "$file" > /tmp/torvik-before
+          fi
+          node collect_wrong_team_projections.js "$day" --haslam-only
+          if [ -f /tmp/torvik-before ]; then
+            node -e 'const j=require("./"+process.argv[1]); console.log(JSON.stringify([j.torvik,j.torvik_retrieved_at_utc,j.torvik_source,j.torvik_collection_status]))' "$file" > /tmp/torvik-after
+            cmp /tmp/torvik-before /tmp/torvik-after
+          fi
+      - name: Publish safely
+        run: |
+          set -euo pipefail
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add wrong-team-projections/
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -m 'Collect Haslametrics only, preserving Torvik'
+          for attempt in 1 2 3 4 5; do
+            if ! git pull --rebase origin main; then
+              git rebase --abort || true
+              echo "::error::Concurrent data change; refusing to overwrite it"
+              exit 1
+            fi
+            if git push origin HEAD:main; then exit 0; fi
+            sleep 3
+          done
+          exit 1
