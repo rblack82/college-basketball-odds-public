@@ -1,0 +1,1059 @@
+{
+  "collected_at_central": "2026-12-12T09:13:11.181084-06:00",
+  "source": "https://dknetwork.draftkings.com/draftkings-sportsbook-betting-splits/",
+  "sport_id": "92483",
+  "moneyline_games": 50,
+  "spread_games": 50,
+  "games": [
+    {
+      "away": "Boston University",
+      "home": "Maine",
+      "moneyline": {
+        "away": "Boston University",
+        "home": "Maine",
+        "line": "+184",
+        "handle_pct": 23,
+        "bets_pct": 14,
+        "difference": 9
+      },
+      "spread": {
+        "away": "Boston University",
+        "home": "Maine",
+        "line": "+5.5",
+        "handle_pct": 8,
+        "bets_pct": 28,
+        "difference": -20
+      },
+      "status": "FAIL"
+    },
+    {
+      "away": "Butler",
+      "home": "Providence",
+      "moneyline": {
+        "away": "Butler",
+        "home": "Providence",
+        "line": "-395",
+        "handle_pct": 98,
+        "bets_pct": 95,
+        "difference": 3
+      },
+      "spread": {
+        "away": "Butler",
+        "home": "Providence",
+        "line": "-8.5",
+        "handle_pct": 43,
+        "bets_pct": 54,
+        "difference": -11
+      },
+      "status": "FAIL"
+    },
+    {
+      "away": "Cal State Fullerton",
+      "home": "BYU",
+      "moneyline": {
+        "away": "Cal State Fullerton",
+        "home": "BYU",
+        "line": "-4000",
+        "handle_pct": 100,
+        "bets_pct": 100,
+        "difference": 0
+      },
+      "spread": {
+        "away": "Cal State Fullerton",
+        "home": "BYU",
+        "line": "-22.5",
+        "handle_pct": 28,
+        "bets_pct": 56,
+        "difference": -28
+      },
+      "status": "FAIL"
+    },
+    {
+      "away": "Campbell",
+      "home": "Gardner-Webb",
+      "moneyline": {
+        "away": "Campbell",
+        "home": "Gardner-Webb",
+        "line": "+264",
+        "handle_pct": 4,
+        "bets_pct": 2,
+        "difference": 2
+      },
+      "spread": {
+        "away": "Campbell",
+        "home": "Gardner-Webb",
+        "line": "+6.5",
+        "handle_pct": 68,
+        "bets_pct": 59,
+        "difference": 9
+      },
+      "status": "PASS"
+    },
+    {
+      "away": "Central Michigan",
+      "home": "Eastern Michigan",
+      "moneyline": {
+        "away": "Central Michigan",
+        "home": "Eastern Michigan",
+        "line": "-275",
+        "handle_pct": 100,
+        "bets_pct": 100,
+        "difference": 0
+      },
+      "spread": {
+        "away": "Central Michigan",
+        "home": "Eastern Michigan",
+        "line": "-6.5",
+        "handle_pct": 83,
+        "bets_pct": 78,
+        "difference": 5
+      },
+      "status": "PASS"
+    },
+    {
+      "away": "Clemson",
+      "home": "TCU",
+      "moneyline": {
+        "away": "Clemson",
+        "home": "TCU",
+        "line": "-457",
+        "handle_pct": 31,
+        "bets_pct": 97,
+        "difference": -66
+      },
+      "spread": {
+        "away": "Clemson",
+        "home": "TCU",
+        "line": "-9.5",
+        "handle_pct": 95,
+        "bets_pct": 82,
+        "difference": 13
+      },
+      "status": "FAIL"
+    },
+    {
+      "away": "Florida State",
+      "home": "Texas A&M",
+      "moneyline": {
+        "away": "Florida State",
+        "home": "Texas A&M",
+        "line": "-244",
+        "handle_pct": 100,
+        "bets_pct": 100,
+        "difference": 0
+      },
+      "spread": {
+        "away": "Florida State",
+        "home": "Texas A&M",
+        "line": "-5.5",
+        "handle_pct": 84,
+        "bets_pct": 86,
+        "difference": -2
+      },
+      "status": "FAIL"
+    },
+    {
+      "away": "George Washington",
+      "home": "Boston College",
+      "moneyline": {
+        "away": "George Washington",
+        "home": "Boston College",
+        "line": "-169",
+        "handle_pct": 93,
+        "bets_pct": 85,
+        "difference": 8
+      },
+      "spread": {
+        "away": "George Washington",
+        "home": "Boston College",
+        "line": "-3.5",
+        "handle_pct": 68,
+        "bets_pct": 77,
+        "difference": -9
+      },
+      "status": "FAIL"
+    },
+    {
+      "away": "Georgia Tech",
+      "home": "Florida",
+      "moneyline": {
+        "away": "Georgia Tech",
+        "home": "Florida",
+        "line": "-4600",
+        "handle_pct": 18,
+        "bets_pct": 84,
+        "difference": -66
+      },
+      "spread": {
+        "away": "Georgia Tech",
+        "home": "Florida",
+        "line": "-23.5",
+        "handle_pct": 90,
+        "bets_pct": 69,
+        "difference": 21
+      },
+      "status": "FAIL"
+    },
+    {
+      "away": "Gonzaga",
+      "home": "Creighton",
+      "moneyline": {
+        "away": "Gonzaga",
+        "home": "Creighton",
+        "line": "-119",
+        "handle_pct": 12,
+        "bets_pct": 26,
+        "difference": -14
+      },
+      "spread": {
+        "away": "Gonzaga",
+        "home": "Creighton",
+        "line": "-1.5",
+        "handle_pct": 38,
+        "bets_pct": 47,
+        "difference": -9
+      },
+      "status": "FAIL"
+    },
+    {
+      "away": "Hofstra",
+      "home": "Quinnipiac",
+      "moneyline": {
+        "away": "Hofstra",
+        "home": "Quinnipiac",
+        "line": "+115",
+        "handle_pct": 7,
+        "bets_pct": 40,
+        "difference": -33
+      },
+      "spread": {
+        "away": "Hofstra",
+        "home": "Quinnipiac",
+        "line": "+2.5",
+        "handle_pct": 4,
+        "bets_pct": 43,
+        "difference": -39
+      },
+      "status": "FAIL"
+    },
+    {
+      "away": "Indiana State",
+      "home": "Oregon",
+      "moneyline": {
+        "away": "Indiana State",
+        "home": "Oregon",
+        "line": "-3600",
+        "handle_pct": 7,
+        "bets_pct": 96,
+        "difference": -89
+      },
+      "spread": {
+        "away": "Indiana State",
+        "home": "Oregon",
+        "line": "-19.5",
+        "handle_pct": 31,
+        "bets_pct": 50,
+        "difference": -19
+      },
+      "status": "FAIL"
+    },
+    {
+      "away": "Kansas",
+      "home": "UConn",
+      "moneyline": {
+        "away": "Kansas",
+        "home": "UConn",
+        "line": "-182",
+        "handle_pct": 59,
+        "bets_pct": 37,
+        "difference": 22
+      },
+      "spread": {
+        "away": "Kansas",
+        "home": "UConn",
+        "line": "-3.5",
+        "handle_pct": 92,
+        "bets_pct": 61,
+        "difference": 31
+      },
+      "status": "PASS"
+    },
+    {
+      "away": "Louisiana",
+      "home": "Oral Roberts",
+      "moneyline": {
+        "away": "Louisiana",
+        "home": "Oral Roberts",
+        "line": "-262",
+        "handle_pct": 100,
+        "bets_pct": 100,
+        "difference": 0
+      },
+      "spread": {
+        "away": "Louisiana",
+        "home": "Oral Roberts",
+        "line": "-5.5",
+        "handle_pct": 100,
+        "bets_pct": 100,
+        "difference": 0
+      },
+      "status": "PASS"
+    },
+    {
+      "away": "Louisville",
+      "home": "Kentucky",
+      "moneyline": {
+        "away": "Louisville",
+        "home": "Kentucky",
+        "line": "+120",
+        "handle_pct": 37,
+        "bets_pct": 27,
+        "difference": 10
+      },
+      "spread": {
+        "away": "Louisville",
+        "home": "Kentucky",
+        "line": "+2.5",
+        "handle_pct": 34,
+        "bets_pct": 49,
+        "difference": -15
+      },
+      "status": "FAIL"
+    },
+    {
+      "away": "Mercyhurst",
+      "home": "Syracuse",
+      "moneyline": {
+        "away": "Mercyhurst",
+        "home": "Syracuse",
+        "line": "-7600",
+        "handle_pct": 100,
+        "bets_pct": 100,
+        "difference": 0
+      },
+      "spread": {
+        "away": "Mercyhurst",
+        "home": "Syracuse",
+        "line": "-23.5",
+        "handle_pct": 83,
+        "bets_pct": 60,
+        "difference": 23
+      },
+      "status": "PASS"
+    },
+    {
+      "away": "Merrimack",
+      "home": "Michigan State",
+      "moneyline": {
+        "away": "Merrimack",
+        "home": "Michigan State",
+        "line": "-7800",
+        "handle_pct": 54,
+        "bets_pct": 89,
+        "difference": -35
+      },
+      "spread": {
+        "away": "Merrimack",
+        "home": "Michigan State",
+        "line": "-27.5",
+        "handle_pct": 89,
+        "bets_pct": 67,
+        "difference": 22
+      },
+      "status": "FAIL"
+    },
+    {
+      "away": "Miami FL",
+      "home": "Texas",
+      "moneyline": {
+        "away": "Miami FL",
+        "home": "Texas",
+        "line": "-115",
+        "handle_pct": 84,
+        "bets_pct": 82,
+        "difference": 2
+      },
+      "spread": {
+        "away": "Miami FL",
+        "home": "Texas",
+        "line": "-1.5",
+        "handle_pct": 39,
+        "bets_pct": 70,
+        "difference": -31
+      },
+      "status": "FAIL"
+    },
+    {
+      "away": "Miami OH",
+      "home": "High Point",
+      "moneyline": {
+        "away": "Miami OH",
+        "home": "High Point",
+        "line": "-424",
+        "handle_pct": 100,
+        "bets_pct": 99,
+        "difference": 1
+      },
+      "spread": {
+        "away": "Miami OH",
+        "home": "High Point",
+        "line": "-9.5",
+        "handle_pct": 78,
+        "bets_pct": 56,
+        "difference": 22
+      },
+      "status": "PASS"
+    },
+    {
+      "away": "Minnesota",
+      "home": "SMU",
+      "moneyline": {
+        "away": "Minnesota",
+        "home": "SMU",
+        "line": "+109",
+        "handle_pct": 38,
+        "bets_pct": 52,
+        "difference": -14
+      },
+      "spread": {
+        "away": "Minnesota",
+        "home": "SMU",
+        "line": "+2.5",
+        "handle_pct": 30,
+        "bets_pct": 53,
+        "difference": -23
+      },
+      "status": "FAIL"
+    },
+    {
+      "away": "Mississippi State",
+      "home": "Marquette",
+      "moneyline": {
+        "away": "Mississippi State",
+        "home": "Marquette",
+        "line": "-409",
+        "handle_pct": 35,
+        "bets_pct": 96,
+        "difference": -61
+      },
+      "spread": {
+        "away": "Mississippi State",
+        "home": "Marquette",
+        "line": "-8.5",
+        "handle_pct": 100,
+        "bets_pct": 100,
+        "difference": 0
+      },
+      "status": "FAIL"
+    },
+    {
+      "away": "Missouri State",
+      "home": "Tarleton State",
+      "moneyline": {
+        "away": "Missouri State",
+        "home": "Tarleton State",
+        "line": "-287",
+        "handle_pct": 99,
+        "bets_pct": 96,
+        "difference": 3
+      },
+      "spread": {
+        "away": "Missouri State",
+        "home": "Tarleton State",
+        "line": "-6.5",
+        "handle_pct": 86,
+        "bets_pct": 50,
+        "difference": 36
+      },
+      "status": "PASS"
+    },
+    {
+      "away": "Nebraska",
+      "home": "Missouri",
+      "moneyline": {
+        "away": "Nebraska",
+        "home": "Missouri",
+        "line": "+178",
+        "handle_pct": 29,
+        "bets_pct": 17,
+        "difference": 12
+      },
+      "spread": {
+        "away": "Nebraska",
+        "home": "Missouri",
+        "line": "+5.5",
+        "handle_pct": 10,
+        "bets_pct": 36,
+        "difference": -26
+      },
+      "status": "FAIL"
+    },
+    {
+      "away": "North Carolina",
+      "home": "Georgetown",
+      "moneyline": {
+        "away": "North Carolina",
+        "home": "Georgetown",
+        "line": "-136",
+        "handle_pct": 56,
+        "bets_pct": 48,
+        "difference": 8
+      },
+      "spread": {
+        "away": "North Carolina",
+        "home": "Georgetown",
+        "line": "-2.5",
+        "handle_pct": 53,
+        "bets_pct": 44,
+        "difference": 9
+      },
+      "status": "PASS"
+    },
+    {
+      "away": "North Carolina A&T",
+      "home": "Furman",
+      "moneyline": {
+        "away": "North Carolina A&T",
+        "home": "Furman",
+        "line": "-640",
+        "handle_pct": 100,
+        "bets_pct": 100,
+        "difference": 0
+      },
+      "spread": {
+        "away": "North Carolina A&T",
+        "home": "Furman",
+        "line": "-10.5",
+        "handle_pct": 100,
+        "bets_pct": 86,
+        "difference": 14
+      },
+      "status": "PASS"
+    },
+    {
+      "away": "North Florida",
+      "home": "South Dakota",
+      "moneyline": {
+        "away": "North Florida",
+        "home": "South Dakota",
+        "line": "-326",
+        "handle_pct": 100,
+        "bets_pct": 100,
+        "difference": 0
+      },
+      "spread": {
+        "away": "North Florida",
+        "home": "South Dakota",
+        "line": "-7.5",
+        "handle_pct": 100,
+        "bets_pct": 63,
+        "difference": 37
+      },
+      "status": "PASS"
+    },
+    {
+      "away": "Northern Illinois",
+      "home": "Lindenwood",
+      "moneyline": {
+        "away": "Northern Illinois",
+        "home": "Lindenwood",
+        "line": "+186",
+        "handle_pct": 0,
+        "bets_pct": 0,
+        "difference": 0
+      },
+      "spread": {
+        "away": "Northern Illinois",
+        "home": "Lindenwood",
+        "line": "+5.5",
+        "handle_pct": 0,
+        "bets_pct": 25,
+        "difference": -25
+      },
+      "status": "FAIL"
+    },
+    {
+      "away": "Northwestern",
+      "home": "Michigan",
+      "moneyline": {
+        "away": "Northwestern",
+        "home": "Michigan",
+        "line": "-2000",
+        "handle_pct": 9,
+        "bets_pct": 92,
+        "difference": -83
+      },
+      "spread": {
+        "away": "Northwestern",
+        "home": "Michigan",
+        "line": "-17.5",
+        "handle_pct": 45,
+        "bets_pct": 50,
+        "difference": -5
+      },
+      "status": "FAIL"
+    },
+    {
+      "away": "Ohio State",
+      "home": "Notre Dame",
+      "moneyline": {
+        "away": "Ohio State",
+        "home": "Notre Dame",
+        "line": "-108",
+        "handle_pct": 61,
+        "bets_pct": 67,
+        "difference": -6
+      },
+      "spread": {
+        "away": "Ohio State",
+        "home": "Notre Dame",
+        "line": "+1.5",
+        "handle_pct": 98,
+        "bets_pct": 83,
+        "difference": 15
+      },
+      "status": "FAIL"
+    },
+    {
+      "away": "Oklahoma State",
+      "home": "Oklahoma",
+      "moneyline": {
+        "away": "Oklahoma State",
+        "home": "Oklahoma",
+        "line": "+245",
+        "handle_pct": 83,
+        "bets_pct": 19,
+        "difference": 64
+      },
+      "spread": {
+        "away": "Oklahoma State",
+        "home": "Oklahoma",
+        "line": "+6.5",
+        "handle_pct": 59,
+        "bets_pct": 67,
+        "difference": -8
+      },
+      "status": "FAIL"
+    },
+    {
+      "away": "Old Dominion",
+      "home": "George Mason",
+      "moneyline": {
+        "away": "Old Dominion",
+        "home": "George Mason",
+        "line": "-670",
+        "handle_pct": 51,
+        "bets_pct": 97,
+        "difference": -46
+      },
+      "spread": {
+        "away": "Old Dominion",
+        "home": "George Mason",
+        "line": "-10.5",
+        "handle_pct": 59,
+        "bets_pct": 55,
+        "difference": 4
+      },
+      "status": "FAIL"
+    },
+    {
+      "away": "Penn State",
+      "home": "Illinois",
+      "moneyline": {
+        "away": "Penn State",
+        "home": "Illinois",
+        "line": "-10000",
+        "handle_pct": 6,
+        "bets_pct": 92,
+        "difference": -86
+      },
+      "spread": {
+        "away": "Penn State",
+        "home": "Illinois",
+        "line": "-29.5",
+        "handle_pct": 39,
+        "bets_pct": 70,
+        "difference": -31
+      },
+      "status": "FAIL"
+    },
+    {
+      "away": "Princeton",
+      "home": "LIU",
+      "moneyline": {
+        "away": "Princeton",
+        "home": "LIU",
+        "line": "+194",
+        "handle_pct": 3,
+        "bets_pct": 7,
+        "difference": -4
+      },
+      "spread": {
+        "away": "Princeton",
+        "home": "LIU",
+        "line": "+5.5",
+        "handle_pct": 0,
+        "bets_pct": 22,
+        "difference": -22
+      },
+      "status": "FAIL"
+    },
+    {
+      "away": "Purdue Fort Wayne",
+      "home": "Buffalo",
+      "moneyline": {
+        "away": "Purdue Fort Wayne",
+        "home": "Buffalo",
+        "line": "-324",
+        "handle_pct": 83,
+        "bets_pct": 95,
+        "difference": -12
+      },
+      "spread": {
+        "away": "Purdue Fort Wayne",
+        "home": "Buffalo",
+        "line": "-7.5",
+        "handle_pct": 77,
+        "bets_pct": 80,
+        "difference": -3
+      },
+      "status": "FAIL"
+    },
+    {
+      "away": "Rhode Island",
+      "home": "Tulane",
+      "moneyline": {
+        "away": "Rhode Island",
+        "home": "Tulane",
+        "line": "+145",
+        "handle_pct": 4,
+        "bets_pct": 11,
+        "difference": -7
+      },
+      "spread": {
+        "away": "Rhode Island",
+        "home": "Tulane",
+        "line": "+3.5",
+        "handle_pct": 1,
+        "bets_pct": 23,
+        "difference": -22
+      },
+      "status": "FAIL"
+    },
+    {
+      "away": "Saint Bonaventure",
+      "home": "Temple",
+      "moneyline": {
+        "away": "Saint Bonaventure",
+        "home": "Temple",
+        "line": "+123",
+        "handle_pct": 6,
+        "bets_pct": 19,
+        "difference": -13
+      },
+      "spread": {
+        "away": "Saint Bonaventure",
+        "home": "Temple",
+        "line": "+2.5",
+        "handle_pct": 23,
+        "bets_pct": 40,
+        "difference": -17
+      },
+      "status": "FAIL"
+    },
+    {
+      "away": "Seton Hall",
+      "home": "Rutgers",
+      "moneyline": {
+        "away": "Seton Hall",
+        "home": "Rutgers",
+        "line": "-155",
+        "handle_pct": 19,
+        "bets_pct": 32,
+        "difference": -13
+      },
+      "spread": {
+        "away": "Seton Hall",
+        "home": "Rutgers",
+        "line": "-2.5",
+        "handle_pct": 93,
+        "bets_pct": 67,
+        "difference": 26
+      },
+      "status": "FAIL"
+    },
+    {
+      "away": "St. Johns",
+      "home": "Alabama",
+      "moneyline": {
+        "away": "St. Johns",
+        "home": "Alabama",
+        "line": "+150",
+        "handle_pct": 7,
+        "bets_pct": 7,
+        "difference": 0
+      },
+      "spread": {
+        "away": "St. Johns",
+        "home": "Alabama",
+        "line": "+3.5",
+        "handle_pct": 47,
+        "bets_pct": 21,
+        "difference": 26
+      },
+      "status": "PASS"
+    },
+    {
+      "away": "Stonehill",
+      "home": "UMass Lowell",
+      "moneyline": {
+        "away": "Stonehill",
+        "home": "UMass Lowell",
+        "line": "-495",
+        "handle_pct": 100,
+        "bets_pct": 100,
+        "difference": 0
+      },
+      "spread": {
+        "away": "Stonehill",
+        "home": "UMass Lowell",
+        "line": "-9.5",
+        "handle_pct": 69,
+        "bets_pct": 75,
+        "difference": -6
+      },
+      "status": "FAIL"
+    },
+    {
+      "away": "Tennessee Tech",
+      "home": "Arizona",
+      "moneyline": {
+        "away": "Tennessee Tech",
+        "home": "Arizona",
+        "line": "-6200",
+        "handle_pct": 88,
+        "bets_pct": 97,
+        "difference": -9
+      },
+      "spread": {
+        "away": "Tennessee Tech",
+        "home": "Arizona",
+        "line": "-23.5",
+        "handle_pct": 81,
+        "bets_pct": 64,
+        "difference": 17
+      },
+      "status": "FAIL"
+    },
+    {
+      "away": "Toledo",
+      "home": "Western Michigan",
+      "moneyline": {
+        "away": "Toledo",
+        "home": "Western Michigan",
+        "line": "-160",
+        "handle_pct": 42,
+        "bets_pct": 61,
+        "difference": -19
+      },
+      "spread": {
+        "away": "Toledo",
+        "home": "Western Michigan",
+        "line": "-3.5",
+        "handle_pct": 58,
+        "bets_pct": 67,
+        "difference": -9
+      },
+      "status": "FAIL"
+    },
+    {
+      "away": "UC Riverside",
+      "home": "California",
+      "moneyline": {
+        "away": "UC Riverside",
+        "home": "California",
+        "line": "-1740",
+        "handle_pct": 100,
+        "bets_pct": 100,
+        "difference": 0
+      },
+      "spread": {
+        "away": "UC Riverside",
+        "home": "California",
+        "line": "-16.5",
+        "handle_pct": 93,
+        "bets_pct": 75,
+        "difference": 18
+      },
+      "status": "PASS"
+    },
+    {
+      "away": "UCF",
+      "home": "Indiana",
+      "moneyline": {
+        "away": "UCF",
+        "home": "Indiana",
+        "line": "-950",
+        "handle_pct": 88,
+        "bets_pct": 97,
+        "difference": -9
+      },
+      "spread": {
+        "away": "UCF",
+        "home": "Indiana",
+        "line": "-13.5",
+        "handle_pct": 91,
+        "bets_pct": 79,
+        "difference": 12
+      },
+      "status": "FAIL"
+    },
+    {
+      "away": "UMass",
+      "home": "Kent State",
+      "moneyline": {
+        "away": "UMass",
+        "home": "Kent State",
+        "line": "-249",
+        "handle_pct": 31,
+        "bets_pct": 89,
+        "difference": -58
+      },
+      "spread": {
+        "away": "UMass",
+        "home": "Kent State",
+        "line": "-5.5",
+        "handle_pct": 75,
+        "bets_pct": 47,
+        "difference": 28
+      },
+      "status": "FAIL"
+    },
+    {
+      "away": "UMBC",
+      "home": "Wagner",
+      "moneyline": {
+        "away": "UMBC",
+        "home": "Wagner",
+        "line": "-106",
+        "handle_pct": 27,
+        "bets_pct": 44,
+        "difference": -17
+      },
+      "spread": {
+        "away": "UMBC",
+        "home": "Wagner",
+        "line": "+1.5",
+        "handle_pct": 90,
+        "bets_pct": 68,
+        "difference": 22
+      },
+      "status": "FAIL"
+    },
+    {
+      "away": "VCU",
+      "home": "Florida Atlantic",
+      "moneyline": {
+        "away": "VCU",
+        "home": "Florida Atlantic",
+        "line": "+452",
+        "handle_pct": 0,
+        "bets_pct": 0,
+        "difference": 0
+      },
+      "spread": {
+        "away": "VCU",
+        "home": "Florida Atlantic",
+        "line": "+10.5",
+        "handle_pct": 77,
+        "bets_pct": 36,
+        "difference": 41
+      },
+      "status": "PASS"
+    },
+    {
+      "away": "Villanova",
+      "home": "Wisconsin",
+      "moneyline": {
+        "away": "Villanova",
+        "home": "Wisconsin",
+        "line": "+163",
+        "handle_pct": 24,
+        "bets_pct": 22,
+        "difference": 2
+      },
+      "spread": {
+        "away": "Villanova",
+        "home": "Wisconsin",
+        "line": "+4.5",
+        "handle_pct": 63,
+        "bets_pct": 41,
+        "difference": 22
+      },
+      "status": "PASS"
+    },
+    {
+      "away": "Washington State",
+      "home": "UNLV",
+      "moneyline": {
+        "away": "Washington State",
+        "home": "UNLV",
+        "line": "-208",
+        "handle_pct": 100,
+        "bets_pct": 100,
+        "difference": 0
+      },
+      "spread": {
+        "away": "Washington State",
+        "home": "UNLV",
+        "line": "-4.5",
+        "handle_pct": 100,
+        "bets_pct": 100,
+        "difference": 0
+      },
+      "status": "PASS"
+    },
+    {
+      "away": "Yale",
+      "home": "UC Santa Barbara",
+      "moneyline": {
+        "away": "Yale",
+        "home": "UC Santa Barbara",
+        "line": "-327",
+        "handle_pct": 100,
+        "bets_pct": 100,
+        "difference": 0
+      },
+      "spread": {
+        "away": "Yale",
+        "home": "UC Santa Barbara",
+        "line": "-7.5",
+        "handle_pct": 44,
+        "bets_pct": 29,
+        "difference": 15
+      },
+      "status": "PASS"
+    },
+    {
+      "away": "Youngstown State",
+      "home": "South Carolina",
+      "moneyline": {
+        "away": "Youngstown State",
+        "home": "South Carolina",
+        "line": "-2300",
+        "handle_pct": 100,
+        "bets_pct": 100,
+        "difference": 0
+      },
+      "spread": {
+        "away": "Youngstown State",
+        "home": "South Carolina",
+        "line": "-17.5",
+        "handle_pct": 100,
+        "bets_pct": 100,
+        "difference": 0
+      },
+      "status": "PASS"
+    }
+  ]
+}
