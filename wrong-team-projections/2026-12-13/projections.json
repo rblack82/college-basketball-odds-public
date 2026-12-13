@@ -1,0 +1,265 @@
+{
+  "date": "2026-12-13",
+  "generated_at_utc": "2026-12-13T12:30:42.016Z",
+  "torvik": [],
+  "torvik_retrieved_at_utc": null,
+  "torvik_source": null,
+  "torvik_collection_status": "unavailable",
+  "haslam": [
+    {
+      "date": "2026-12-13",
+      "away": "LSU",
+      "home": "Houston",
+      "neutral": true,
+      "away_score": 66.14,
+      "home_score": 78.07,
+      "home_margin": 11.94
+    },
+    {
+      "date": "2026-12-13",
+      "away": "W. Carolina",
+      "home": "Virginia",
+      "neutral": false,
+      "away_score": 59.5,
+      "home_score": 88.57,
+      "home_margin": 29.08
+    },
+    {
+      "date": "2026-12-13",
+      "away": "Coppin State",
+      "home": "West Virginia",
+      "neutral": false,
+      "away_score": 46.33,
+      "home_score": 81.56,
+      "home_margin": 35.23
+    },
+    {
+      "date": "2026-12-13",
+      "away": "UCLA",
+      "home": "Washington",
+      "neutral": false,
+      "away_score": 76.6,
+      "home_score": 65.23,
+      "home_margin": -11.37
+    },
+    {
+      "date": "2026-12-13",
+      "away": "USC",
+      "home": "Texas Tech",
+      "neutral": true,
+      "away_score": 67.36,
+      "home_score": 67.61,
+      "home_margin": 0.25
+    },
+    {
+      "date": "2026-12-13",
+      "away": "NC Central",
+      "home": "Iowa State",
+      "neutral": false,
+      "away_score": 44.65,
+      "home_score": 81.96,
+      "home_margin": 37.31
+    },
+    {
+      "date": "2026-12-13",
+      "away": "Alabama State",
+      "home": "Auburn",
+      "neutral": false,
+      "away_score": 55.63,
+      "home_score": 86.75,
+      "home_margin": 31.12
+    },
+    {
+      "date": "2026-12-13",
+      "away": "W. Illinois",
+      "home": "Iowa",
+      "neutral": false,
+      "away_score": 49.53,
+      "home_score": 78.8,
+      "home_margin": 29.28
+    },
+    {
+      "date": "2026-12-13",
+      "away": "Radford",
+      "home": "Virginia Tech",
+      "neutral": false,
+      "away_score": 63.37,
+      "home_score": 81.16,
+      "home_margin": 17.79
+    },
+    {
+      "date": "2026-12-13",
+      "away": "UT Arlington",
+      "home": "Arkansas",
+      "neutral": false,
+      "away_score": 70.41,
+      "home_score": 87.8,
+      "home_margin": 17.4
+    },
+    {
+      "date": "2026-12-13",
+      "away": "Texas State",
+      "home": "North Texas",
+      "neutral": true,
+      "away_score": 71.89,
+      "home_score": 62.15,
+      "home_margin": -9.74
+    },
+    {
+      "date": "2026-12-13",
+      "away": "Alabama A&M",
+      "home": "Georgia",
+      "neutral": false,
+      "away_score": 64.2,
+      "home_score": 82.27,
+      "home_margin": 18.08
+    },
+    {
+      "date": "2026-12-13",
+      "away": "North Dakota St.",
+      "home": "Illinois State",
+      "neutral": false,
+      "away_score": 68.65,
+      "home_score": 82.31,
+      "home_margin": 13.66
+    },
+    {
+      "date": "2026-12-13",
+      "away": "Loyola Marymount",
+      "home": "McNeese",
+      "neutral": true,
+      "away_score": 71.76,
+      "home_score": 75.92,
+      "home_margin": 4.16
+    },
+    {
+      "date": "2026-12-13",
+      "away": "ECU",
+      "home": "Appalachian St.",
+      "neutral": false,
+      "away_score": 62.98,
+      "home_score": 72.16,
+      "home_margin": 9.19
+    },
+    {
+      "date": "2026-12-13",
+      "away": "Pepperdine",
+      "home": "Sacramento St.",
+      "neutral": false,
+      "away_score": 78.76,
+      "home_score": 75.66,
+      "home_margin": -3.11
+    },
+    {
+      "date": "2026-12-13",
+      "away": "Abil. Christian",
+      "home": "Utah",
+      "neutral": false,
+      "away_score": 67.52,
+      "home_score": 75.03,
+      "home_margin": 7.51
+    },
+    {
+      "date": "2026-12-13",
+      "away": "Northeastern",
+      "home": "Vermont",
+      "neutral": false,
+      "away_score": 77.23,
+      "home_score": 75.72,
+      "home_margin": -1.51
+    },
+    {
+      "date": "2026-12-13",
+      "away": "Alcorn State",
+      "home": "FGCU",
+      "neutral": false,
+      "away_score": 67.53,
+      "home_score": 89.42,
+      "home_margin": 21.89
+    },
+    {
+      "date": "2026-12-13",
+      "away": "E. Washington",
+      "home": "Portland",
+      "neutral": false,
+      "away_score": 70.24,
+      "home_score": 77.87,
+      "home_margin": 7.62
+    },
+    {
+      "date": "2026-12-13",
+      "away": "American",
+      "home": "UMES",
+      "neutral": false,
+      "away_score": 69.03,
+      "home_score": 58.72,
+      "home_margin": -10.31
+    },
+    {
+      "date": "2026-12-13",
+      "away": "Drexel",
+      "home": "NJIT",
+      "neutral": false,
+      "away_score": 71.06,
+      "home_score": 66.57,
+      "home_margin": -4.49
+    },
+    {
+      "date": "2026-12-13",
+      "away": "Monmouth",
+      "home": "Robert Morris",
+      "neutral": false,
+      "away_score": 65.42,
+      "home_score": 59.99,
+      "home_margin": -5.43
+    },
+    {
+      "date": "2026-12-13",
+      "away": "Lipscomb",
+      "home": "E. Kentucky",
+      "neutral": false,
+      "away_score": 78.45,
+      "home_score": 82.18,
+      "home_margin": 3.73
+    },
+    {
+      "date": "2026-12-13",
+      "away": "New Orleans",
+      "home": "Grambling State",
+      "neutral": false,
+      "away_score": 70.06,
+      "home_score": 78,
+      "home_margin": 7.94
+    },
+    {
+      "date": "2026-12-13",
+      "away": "Navy",
+      "home": "West Florida",
+      "neutral": false,
+      "away_score": 60.96,
+      "home_score": 73.62,
+      "home_margin": 12.65
+    },
+    {
+      "date": "2026-12-13",
+      "away": "Le Moyne",
+      "home": "Fairfield",
+      "neutral": false,
+      "away_score": 62.5,
+      "home_score": 70.37,
+      "home_margin": 7.87
+    },
+    {
+      "date": "2026-12-13",
+      "away": "Cent. Conn. St.",
+      "home": "Loyola (MD)",
+      "neutral": false,
+      "away_score": 66.67,
+      "home_score": 61.75,
+      "home_margin": -4.92
+    }
+  ],
+  "haslam_retrieved_at_utc": "2026-12-13T12:30:35.775Z",
+  "haslam_source": "automated",
+  "haslam_collection_status": "fresh"
+}
