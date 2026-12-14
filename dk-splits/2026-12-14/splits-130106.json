@@ -1,0 +1,212 @@
+{
+  "collected_at_central": "2026-12-14T13:01:06.901732-06:00",
+  "source": "https://dknetwork.draftkings.com/draftkings-sportsbook-betting-splits/",
+  "sport_id": "92483",
+  "moneyline_games": 9,
+  "spread_games": 10,
+  "games": [
+    {
+      "away": "Arizona State",
+      "home": "Oregon State",
+      "moneyline": {
+        "away": "Arizona State",
+        "home": "Oregon State",
+        "line": "-112",
+        "handle_pct": 34,
+        "bets_pct": 52,
+        "difference": -18
+      },
+      "spread": {
+        "away": "Arizona State",
+        "home": "Oregon State",
+        "line": "-1.5",
+        "handle_pct": 0,
+        "bets_pct": 23,
+        "difference": -23
+      },
+      "status": "FAIL"
+    },
+    {
+      "away": "California Baptist",
+      "home": "UC Davis",
+      "moneyline": {
+        "away": "California Baptist",
+        "home": "UC Davis",
+        "line": "-155",
+        "handle_pct": 86,
+        "bets_pct": 76,
+        "difference": 10
+      },
+      "spread": {
+        "away": "California Baptist",
+        "home": "UC Davis",
+        "line": "-2.5",
+        "handle_pct": 53,
+        "bets_pct": 59,
+        "difference": -6
+      },
+      "status": "FAIL"
+    },
+    {
+      "away": "Charleston",
+      "home": "Belmont",
+      "moneyline": {
+        "away": "Charleston",
+        "home": "Belmont",
+        "line": "-105",
+        "handle_pct": 85,
+        "bets_pct": 69,
+        "difference": 16
+      },
+      "spread": {
+        "away": "Charleston",
+        "home": "Belmont",
+        "line": "+1.5",
+        "handle_pct": 95,
+        "bets_pct": 58,
+        "difference": 37
+      },
+      "status": "PASS"
+    },
+    {
+      "away": "Denver",
+      "home": "Utah Tech",
+      "moneyline": {
+        "away": "Denver",
+        "home": "Utah Tech",
+        "line": "-139",
+        "handle_pct": 72,
+        "bets_pct": 74,
+        "difference": -2
+      },
+      "spread": {
+        "away": "Denver",
+        "home": "Utah Tech",
+        "line": "-2.5",
+        "handle_pct": 69,
+        "bets_pct": 65,
+        "difference": 4
+      },
+      "status": "FAIL"
+    },
+    {
+      "away": "Northern Colorado",
+      "home": "Stanford",
+      "moneyline": {
+        "away": "Northern Colorado",
+        "home": "Stanford",
+        "line": "-4500",
+        "handle_pct": 85,
+        "bets_pct": 96,
+        "difference": -11
+      },
+      "spread": {
+        "away": "Northern Colorado",
+        "home": "Stanford",
+        "line": "-21.5",
+        "handle_pct": 46,
+        "bets_pct": 75,
+        "difference": -29
+      },
+      "status": "FAIL"
+    },
+    {
+      "away": "Northwestern State",
+      "home": "UT Martin",
+      "moneyline": {
+        "away": "Northwestern State",
+        "home": "UT Martin",
+        "line": "-452",
+        "handle_pct": 93,
+        "bets_pct": 86,
+        "difference": 7
+      },
+      "spread": {
+        "away": "Northwestern State",
+        "home": "UT Martin",
+        "line": "-8.5",
+        "handle_pct": 98,
+        "bets_pct": 75,
+        "difference": 23
+      },
+      "status": "PASS"
+    },
+    {
+      "away": "Santa Clara",
+      "home": "McNeese",
+      "moneyline": {
+        "away": "Santa Clara",
+        "home": "McNeese",
+        "line": "+151",
+        "handle_pct": 4,
+        "bets_pct": 24,
+        "difference": -20
+      },
+      "spread": {
+        "away": "Santa Clara",
+        "home": "McNeese",
+        "line": "+3.5",
+        "handle_pct": 18,
+        "bets_pct": 40,
+        "difference": -22
+      },
+      "status": "FAIL"
+    },
+    {
+      "away": "Stetson",
+      "home": "Cincinnati",
+      "moneyline": null,
+      "spread": {
+        "away": "Stetson",
+        "home": "Cincinnati",
+        "line": "-30.5",
+        "handle_pct": 28,
+        "bets_pct": 62,
+        "difference": -34
+      },
+      "status": "PENDING"
+    },
+    {
+      "away": "Towson",
+      "home": "Howard",
+      "moneyline": {
+        "away": "Towson",
+        "home": "Howard",
+        "line": "-101",
+        "handle_pct": 96,
+        "bets_pct": 66,
+        "difference": 30
+      },
+      "spread": {
+        "away": "Towson",
+        "home": "Howard",
+        "line": "+1.5",
+        "handle_pct": 80,
+        "bets_pct": 43,
+        "difference": 37
+      },
+      "status": "PASS"
+    },
+    {
+      "away": "Winthrop",
+      "home": "Wyoming",
+      "moneyline": {
+        "away": "Winthrop",
+        "home": "Wyoming",
+        "line": "-3800",
+        "handle_pct": 34,
+        "bets_pct": 83,
+        "difference": -49
+      },
+      "spread": {
+        "away": "Winthrop",
+        "home": "Wyoming",
+        "line": "-21.5",
+        "handle_pct": 71,
+        "bets_pct": 65,
+        "difference": 6
+      },
+      "status": "FAIL"
+    }
+  ]
+}
