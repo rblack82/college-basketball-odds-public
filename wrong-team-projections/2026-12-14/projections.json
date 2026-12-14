@@ -1,0 +1,112 @@
+{
+  "date": "2026-12-14",
+  "generated_at_utc": "2026-12-14T11:55:29.326Z",
+  "torvik": [],
+  "torvik_retrieved_at_utc": null,
+  "torvik_source": null,
+  "torvik_collection_status": "unavailable",
+  "haslam": [
+    {
+      "date": "2026-12-14",
+      "away": "Stetson",
+      "home": "Cincinnati",
+      "neutral": false,
+      "away_score": 60.14,
+      "home_score": 91.4,
+      "home_margin": 31.25
+    },
+    {
+      "date": "2026-12-14",
+      "away": "Winthrop",
+      "home": "Wyoming",
+      "neutral": false,
+      "away_score": 70.13,
+      "home_score": 94.41,
+      "home_margin": 24.28
+    },
+    {
+      "date": "2026-12-14",
+      "away": "Arizona State",
+      "home": "Oregon State",
+      "neutral": false,
+      "away_score": 76.8,
+      "home_score": 78.38,
+      "home_margin": 1.59
+    },
+    {
+      "date": "2026-12-14",
+      "away": "N. Colorado",
+      "home": "Stanford",
+      "neutral": false,
+      "away_score": 56.42,
+      "home_score": 77.38,
+      "home_margin": 20.96
+    },
+    {
+      "date": "2026-12-14",
+      "away": "Santa Clara",
+      "home": "McNeese",
+      "neutral": true,
+      "away_score": 79.82,
+      "home_score": 74.45,
+      "home_margin": -5.36
+    },
+    {
+      "date": "2026-12-14",
+      "away": "Northwestern St.",
+      "home": "UT Martin",
+      "neutral": false,
+      "away_score": 58.03,
+      "home_score": 69.38,
+      "home_margin": 11.35
+    },
+    {
+      "date": "2026-12-14",
+      "away": "Towson",
+      "home": "Howard",
+      "neutral": false,
+      "away_score": 68.4,
+      "home_score": 64.9,
+      "home_margin": -3.5
+    },
+    {
+      "date": "2026-12-14",
+      "away": "Charleston",
+      "home": "Belmont",
+      "neutral": false,
+      "away_score": 72.93,
+      "home_score": 78.01,
+      "home_margin": 5.08
+    },
+    {
+      "date": "2026-12-14",
+      "away": "Queens",
+      "home": "Sacred Heart",
+      "neutral": false,
+      "away_score": 92.19,
+      "home_score": 84.12,
+      "home_margin": -8.08
+    },
+    {
+      "date": "2026-12-14",
+      "away": "Denver",
+      "home": "Utah Tech",
+      "neutral": false,
+      "away_score": 69.44,
+      "home_score": 70.19,
+      "home_margin": 0.75
+    },
+    {
+      "date": "2026-12-14",
+      "away": "Cal Baptist",
+      "home": "UC Davis",
+      "neutral": false,
+      "away_score": 70.26,
+      "home_score": 74.08,
+      "home_margin": 3.82
+    }
+  ],
+  "haslam_retrieved_at_utc": "2026-12-14T11:55:23.098Z",
+  "haslam_source": "automated",
+  "haslam_collection_status": "fresh"
+}
