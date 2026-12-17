@@ -1,0 +1,282 @@
+{
+  "collected_at_central": "2026-12-17T12:51:06.195329-06:00",
+  "source": "https://dknetwork.draftkings.com/draftkings-sportsbook-betting-splits/",
+  "sport_id": "92483",
+  "moneyline_games": 11,
+  "spread_games": 14,
+  "games": [
+    {
+      "away": "Bethune-Cookman",
+      "home": "Iowa",
+      "moneyline": {
+        "away": "Bethune-Cookman",
+        "home": "Iowa",
+        "line": "-8000",
+        "handle_pct": 92,
+        "bets_pct": 94,
+        "difference": -2
+      },
+      "spread": {
+        "away": "Bethune-Cookman",
+        "home": "Iowa",
+        "line": "-24.5",
+        "handle_pct": 11,
+        "bets_pct": 54,
+        "difference": -43
+      },
+      "status": "FAIL"
+    },
+    {
+      "away": "Cleveland State",
+      "home": "Oregon State",
+      "moneyline": {
+        "away": "Cleveland State",
+        "home": "Oregon State",
+        "line": "-4500",
+        "handle_pct": 65,
+        "bets_pct": 90,
+        "difference": -25
+      },
+      "spread": {
+        "away": "Cleveland State",
+        "home": "Oregon State",
+        "line": "-22.5",
+        "handle_pct": 53,
+        "bets_pct": 71,
+        "difference": -18
+      },
+      "status": "FAIL"
+    },
+    {
+      "away": "Coppin State",
+      "home": "Liberty",
+      "moneyline": {
+        "away": "Coppin State",
+        "home": "Liberty",
+        "line": "-5200",
+        "handle_pct": 55,
+        "bets_pct": 90,
+        "difference": -35
+      },
+      "spread": {
+        "away": "Coppin State",
+        "home": "Liberty",
+        "line": "-20.5",
+        "handle_pct": 34,
+        "bets_pct": 45,
+        "difference": -11
+      },
+      "status": "FAIL"
+    },
+    {
+      "away": "Grambling",
+      "home": "Duke",
+      "moneyline": null,
+      "spread": {
+        "away": "Grambling",
+        "home": "Duke",
+        "line": "-35.5",
+        "handle_pct": 45,
+        "bets_pct": 71,
+        "difference": -26
+      },
+      "status": "PENDING"
+    },
+    {
+      "away": "Green Bay",
+      "home": "North Dakota",
+      "moneyline": {
+        "away": "Green Bay",
+        "home": "North Dakota",
+        "line": "-119",
+        "handle_pct": 96,
+        "bets_pct": 72,
+        "difference": 24
+      },
+      "spread": {
+        "away": "Green Bay",
+        "home": "North Dakota",
+        "line": "-1.5",
+        "handle_pct": 63,
+        "bets_pct": 64,
+        "difference": -1
+      },
+      "status": "FAIL"
+    },
+    {
+      "away": "Holy Cross",
+      "home": "Texas A&M",
+      "moneyline": null,
+      "spread": {
+        "away": "Holy Cross",
+        "home": "Texas A&M",
+        "line": "-43.5",
+        "handle_pct": 81,
+        "bets_pct": 50,
+        "difference": 31
+      },
+      "status": "PENDING"
+    },
+    {
+      "away": "Idaho State",
+      "home": "UC Davis",
+      "moneyline": {
+        "away": "Idaho State",
+        "home": "UC Davis",
+        "line": "-226",
+        "handle_pct": 99,
+        "bets_pct": 95,
+        "difference": 4
+      },
+      "spread": {
+        "away": "Idaho State",
+        "home": "UC Davis",
+        "line": "-5.5",
+        "handle_pct": 86,
+        "bets_pct": 40,
+        "difference": 46
+      },
+      "status": "PASS"
+    },
+    {
+      "away": "Illinois State",
+      "home": "Murray State",
+      "moneyline": {
+        "away": "Illinois State",
+        "home": "Murray State",
+        "line": "-426",
+        "handle_pct": 70,
+        "bets_pct": 79,
+        "difference": -9
+      },
+      "spread": {
+        "away": "Illinois State",
+        "home": "Murray State",
+        "line": "-8.5",
+        "handle_pct": 10,
+        "bets_pct": 55,
+        "difference": -45
+      },
+      "status": "FAIL"
+    },
+    {
+      "away": "Jackson State",
+      "home": "Oklahoma",
+      "moneyline": {
+        "away": "Jackson State",
+        "home": "Oklahoma",
+        "line": "-9000",
+        "handle_pct": 87,
+        "bets_pct": 90,
+        "difference": -3
+      },
+      "spread": {
+        "away": "Jackson State",
+        "home": "Oklahoma",
+        "line": "-24.5",
+        "handle_pct": 8,
+        "bets_pct": 50,
+        "difference": -42
+      },
+      "status": "FAIL"
+    },
+    {
+      "away": "Manhattan",
+      "home": "Wagner",
+      "moneyline": {
+        "away": "Manhattan",
+        "home": "Wagner",
+        "line": "-148",
+        "handle_pct": 97,
+        "bets_pct": 62,
+        "difference": 35
+      },
+      "spread": {
+        "away": "Manhattan",
+        "home": "Wagner",
+        "line": "-2.5",
+        "handle_pct": 100,
+        "bets_pct": 67,
+        "difference": 33
+      },
+      "status": "PASS"
+    },
+    {
+      "away": "Middle Tennessee",
+      "home": "UAB",
+      "moneyline": {
+        "away": "Middle Tennessee",
+        "home": "UAB",
+        "line": "-221",
+        "handle_pct": 99,
+        "bets_pct": 82,
+        "difference": 17
+      },
+      "spread": {
+        "away": "Middle Tennessee",
+        "home": "UAB",
+        "line": "-5.5",
+        "handle_pct": 91,
+        "bets_pct": 58,
+        "difference": 33
+      },
+      "status": "PASS"
+    },
+    {
+      "away": "Mount Saint Marys",
+      "home": "Nebraska",
+      "moneyline": null,
+      "spread": {
+        "away": "Mount Saint Marys",
+        "home": "Nebraska",
+        "line": "-33.5",
+        "handle_pct": 53,
+        "bets_pct": 57,
+        "difference": -4
+      },
+      "status": "PENDING"
+    },
+    {
+      "away": "Nicholls State",
+      "home": "Houston Christian",
+      "moneyline": {
+        "away": "Nicholls State",
+        "home": "Houston Christian",
+        "line": "-485",
+        "handle_pct": 99,
+        "bets_pct": 97,
+        "difference": 2
+      },
+      "spread": {
+        "away": "Nicholls State",
+        "home": "Houston Christian",
+        "line": "-9.5",
+        "handle_pct": 100,
+        "bets_pct": 64,
+        "difference": 36
+      },
+      "status": "PASS"
+    },
+    {
+      "away": "North Carolina A&T",
+      "home": "Howard",
+      "moneyline": {
+        "away": "North Carolina A&T",
+        "home": "Howard",
+        "line": "-295",
+        "handle_pct": 99,
+        "bets_pct": 93,
+        "difference": 6
+      },
+      "spread": {
+        "away": "North Carolina A&T",
+        "home": "Howard",
+        "line": "-6.5",
+        "handle_pct": 91,
+        "bets_pct": 64,
+        "difference": 27
+      },
+      "status": "PASS"
+    }
+  ]
+}
