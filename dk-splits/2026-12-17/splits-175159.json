@@ -1,0 +1,261 @@
+{
+  "collected_at_central": "2026-12-17T17:51:59.159214-06:00",
+  "source": "https://dknetwork.draftkings.com/draftkings-sportsbook-betting-splits/",
+  "sport_id": "92483",
+  "moneyline_games": 10,
+  "spread_games": 13,
+  "games": [
+    {
+      "away": "Bethune-Cookman",
+      "home": "Iowa",
+      "moneyline": {
+        "away": "Bethune-Cookman",
+        "home": "Iowa",
+        "line": "-8000",
+        "handle_pct": 85,
+        "bets_pct": 89,
+        "difference": -4
+      },
+      "spread": {
+        "away": "Bethune-Cookman",
+        "home": "Iowa",
+        "line": "-24.5",
+        "handle_pct": 33,
+        "bets_pct": 67,
+        "difference": -34
+      },
+      "status": "FAIL"
+    },
+    {
+      "away": "Cleveland State",
+      "home": "Oregon State",
+      "moneyline": {
+        "away": "Cleveland State",
+        "home": "Oregon State",
+        "line": "-4500",
+        "handle_pct": 49,
+        "bets_pct": 84,
+        "difference": -35
+      },
+      "spread": {
+        "away": "Cleveland State",
+        "home": "Oregon State",
+        "line": "-22.5",
+        "handle_pct": 93,
+        "bets_pct": 68,
+        "difference": 25
+      },
+      "status": "FAIL"
+    },
+    {
+      "away": "Coppin State",
+      "home": "Liberty",
+      "moneyline": {
+        "away": "Coppin State",
+        "home": "Liberty",
+        "line": "-5200",
+        "handle_pct": 28,
+        "bets_pct": 87,
+        "difference": -59
+      },
+      "spread": {
+        "away": "Coppin State",
+        "home": "Liberty",
+        "line": "-20.5",
+        "handle_pct": 69,
+        "bets_pct": 55,
+        "difference": 14
+      },
+      "status": "FAIL"
+    },
+    {
+      "away": "Grambling",
+      "home": "Duke",
+      "moneyline": null,
+      "spread": {
+        "away": "Grambling",
+        "home": "Duke",
+        "line": "-35.5",
+        "handle_pct": 75,
+        "bets_pct": 65,
+        "difference": 10
+      },
+      "status": "PENDING"
+    },
+    {
+      "away": "Green Bay",
+      "home": "North Dakota",
+      "moneyline": {
+        "away": "Green Bay",
+        "home": "North Dakota",
+        "line": "-105",
+        "handle_pct": 85,
+        "bets_pct": 63,
+        "difference": 22
+      },
+      "spread": {
+        "away": "Green Bay",
+        "home": "North Dakota",
+        "line": "+1.5",
+        "handle_pct": 80,
+        "bets_pct": 59,
+        "difference": 21
+      },
+      "status": "PASS"
+    },
+    {
+      "away": "Holy Cross",
+      "home": "Texas A&M",
+      "moneyline": null,
+      "spread": {
+        "away": "Holy Cross",
+        "home": "Texas A&M",
+        "line": "-44.5",
+        "handle_pct": 80,
+        "bets_pct": 53,
+        "difference": 27
+      },
+      "status": "PENDING"
+    },
+    {
+      "away": "Idaho State",
+      "home": "UC Davis",
+      "moneyline": {
+        "away": "Idaho State",
+        "home": "UC Davis",
+        "line": "-226",
+        "handle_pct": 97,
+        "bets_pct": 88,
+        "difference": 9
+      },
+      "spread": {
+        "away": "Idaho State",
+        "home": "UC Davis",
+        "line": "-5.5",
+        "handle_pct": 88,
+        "bets_pct": 48,
+        "difference": 40
+      },
+      "status": "PASS"
+    },
+    {
+      "away": "Jackson State",
+      "home": "Oklahoma",
+      "moneyline": {
+        "away": "Jackson State",
+        "home": "Oklahoma",
+        "line": "-10000",
+        "handle_pct": 60,
+        "bets_pct": 85,
+        "difference": -25
+      },
+      "spread": {
+        "away": "Jackson State",
+        "home": "Oklahoma",
+        "line": "-24.5",
+        "handle_pct": 46,
+        "bets_pct": 63,
+        "difference": -17
+      },
+      "status": "FAIL"
+    },
+    {
+      "away": "Manhattan",
+      "home": "Wagner",
+      "moneyline": {
+        "away": "Manhattan",
+        "home": "Wagner",
+        "line": "-148",
+        "handle_pct": 67,
+        "bets_pct": 53,
+        "difference": 14
+      },
+      "spread": {
+        "away": "Manhattan",
+        "home": "Wagner",
+        "line": "-2.5",
+        "handle_pct": 84,
+        "bets_pct": 64,
+        "difference": 20
+      },
+      "status": "PASS"
+    },
+    {
+      "away": "Middle Tennessee",
+      "home": "UAB",
+      "moneyline": {
+        "away": "Middle Tennessee",
+        "home": "UAB",
+        "line": "-221",
+        "handle_pct": 79,
+        "bets_pct": 77,
+        "difference": 2
+      },
+      "spread": {
+        "away": "Middle Tennessee",
+        "home": "UAB",
+        "line": "-5.5",
+        "handle_pct": 76,
+        "bets_pct": 49,
+        "difference": 27
+      },
+      "status": "PASS"
+    },
+    {
+      "away": "Mount Saint Marys",
+      "home": "Nebraska",
+      "moneyline": null,
+      "spread": {
+        "away": "Mount Saint Marys",
+        "home": "Nebraska",
+        "line": "-34.5",
+        "handle_pct": 69,
+        "bets_pct": 60,
+        "difference": 9
+      },
+      "status": "PENDING"
+    },
+    {
+      "away": "Nicholls State",
+      "home": "Houston Christian",
+      "moneyline": {
+        "away": "Nicholls State",
+        "home": "Houston Christian",
+        "line": "-458",
+        "handle_pct": 95,
+        "bets_pct": 91,
+        "difference": 4
+      },
+      "spread": {
+        "away": "Nicholls State",
+        "home": "Houston Christian",
+        "line": "-9.5",
+        "handle_pct": 85,
+        "bets_pct": 54,
+        "difference": 31
+      },
+      "status": "PASS"
+    },
+    {
+      "away": "North Carolina A&T",
+      "home": "Howard",
+      "moneyline": {
+        "away": "North Carolina A&T",
+        "home": "Howard",
+        "line": "-295",
+        "handle_pct": 79,
+        "bets_pct": 84,
+        "difference": -5
+      },
+      "spread": {
+        "away": "North Carolina A&T",
+        "home": "Howard",
+        "line": "-6.5",
+        "handle_pct": 57,
+        "bets_pct": 51,
+        "difference": 6
+      },
+      "status": "FAIL"
+    }
+  ]
+}
