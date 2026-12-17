@@ -1,0 +1,266 @@
+{
+  "date": "2026-12-17",
+  "generated_at_utc": "2026-12-17T18:51:08.404Z",
+  "torvik": [
+    {
+      "date": "2026-12-17",
+      "away": "Coppin St.",
+      "home": "Liberty",
+      "neutral": false,
+      "projected_favorite": "Liberty",
+      "home_margin": 17.4,
+      "win_probability": 0.95
+    },
+    {
+      "date": "2026-12-17",
+      "away": "Manhattan",
+      "home": "Wagner",
+      "neutral": false,
+      "projected_favorite": "Wagner",
+      "home_margin": 2.4,
+      "win_probability": 0.6
+    },
+    {
+      "date": "2026-12-17",
+      "away": "Holy Cross",
+      "home": "Texas A&M",
+      "neutral": false,
+      "projected_favorite": "Texas A&M",
+      "home_margin": 41.4,
+      "win_probability": 1
+    },
+    {
+      "date": "2026-12-17",
+      "away": "Mount St. Mary's",
+      "home": "Nebraska",
+      "neutral": false,
+      "projected_favorite": "Nebraska",
+      "home_margin": 35.2,
+      "win_probability": 0.99
+    },
+    {
+      "date": "2026-12-17",
+      "away": "Idaho St.",
+      "home": "UC Davis",
+      "neutral": false,
+      "projected_favorite": "UC Davis",
+      "home_margin": 7.2,
+      "win_probability": 0.76
+    },
+    {
+      "date": "2026-12-17",
+      "away": "Green Bay",
+      "home": "North Dakota",
+      "neutral": false,
+      "projected_favorite": "North Dakota",
+      "home_margin": 0.1,
+      "win_probability": 0.5
+    },
+    {
+      "date": "2026-12-17",
+      "away": "Middle Tennessee",
+      "home": "UAB",
+      "neutral": false,
+      "projected_favorite": "UAB",
+      "home_margin": 5.4,
+      "win_probability": 0.7
+    },
+    {
+      "date": "2026-12-17",
+      "away": "Illinois St.",
+      "home": "Murray St.",
+      "neutral": false,
+      "projected_favorite": "Murray St.",
+      "home_margin": 9.1,
+      "win_probability": 0.8
+    },
+    {
+      "date": "2026-12-17",
+      "away": "Bethune Cookman",
+      "home": "Iowa",
+      "neutral": false,
+      "projected_favorite": "Iowa",
+      "home_margin": 20.7,
+      "win_probability": 0.96
+    },
+    {
+      "date": "2026-12-17",
+      "away": "Jackson St.",
+      "home": "Oklahoma",
+      "neutral": false,
+      "projected_favorite": "Oklahoma",
+      "home_margin": 21.3,
+      "win_probability": 0.96
+    },
+    {
+      "date": "2026-12-17",
+      "away": "Nicholls St.",
+      "home": "Houston Christian",
+      "neutral": false,
+      "projected_favorite": "Houston Christian",
+      "home_margin": 8.8,
+      "win_probability": 0.79
+    },
+    {
+      "date": "2026-12-17",
+      "away": "Grambling St.",
+      "home": "Duke",
+      "neutral": false,
+      "projected_favorite": "Duke",
+      "home_margin": 33.7,
+      "win_probability": 0.99
+    },
+    {
+      "date": "2026-12-17",
+      "away": "North Carolina A&T",
+      "home": "Howard",
+      "neutral": false,
+      "projected_favorite": "Howard",
+      "home_margin": 6.7,
+      "win_probability": 0.75
+    },
+    {
+      "date": "2026-12-17",
+      "away": "Cleveland St.",
+      "home": "Oregon St.",
+      "neutral": false,
+      "projected_favorite": "Oregon St.",
+      "home_margin": 24.2,
+      "win_probability": 0.96
+    }
+  ],
+  "torvik_retrieved_at_utc": "2026-12-17T17:17:41.006Z",
+  "torvik_source": "automated",
+  "torvik_collection_status": "retained",
+  "haslam": [
+    {
+      "date": "2026-12-17",
+      "away": "Mt. St. Mary's",
+      "home": "Nebraska",
+      "neutral": false,
+      "away_score": 51.28,
+      "home_score": 89.5,
+      "home_margin": 38.22
+    },
+    {
+      "date": "2026-12-17",
+      "away": "Grambling State",
+      "home": "Duke",
+      "neutral": false,
+      "away_score": 55.6,
+      "home_score": 85.09,
+      "home_margin": 29.49
+    },
+    {
+      "date": "2026-12-17",
+      "away": "Bethune-Cookman",
+      "home": "Iowa",
+      "neutral": false,
+      "away_score": 62.6,
+      "home_score": 81.6,
+      "home_margin": 19.01
+    },
+    {
+      "date": "2026-12-17",
+      "away": "Holy Cross",
+      "home": "Texas A&M",
+      "neutral": false,
+      "away_score": 57.74,
+      "home_score": 101.16,
+      "home_margin": 43.43
+    },
+    {
+      "date": "2026-12-17",
+      "away": "Cleveland State",
+      "home": "Oregon State",
+      "neutral": false,
+      "away_score": 67.71,
+      "home_score": 91.72,
+      "home_margin": 24.01
+    },
+    {
+      "date": "2026-12-17",
+      "away": "Illinois State",
+      "home": "Murray State",
+      "neutral": false,
+      "away_score": 69.58,
+      "home_score": 77.08,
+      "home_margin": 7.5
+    },
+    {
+      "date": "2026-12-17",
+      "away": "Jackson State",
+      "home": "Oklahoma",
+      "neutral": false,
+      "away_score": 56.17,
+      "home_score": 77.25,
+      "home_margin": 21.08
+    },
+    {
+      "date": "2026-12-17",
+      "away": "Coppin State",
+      "home": "Liberty",
+      "neutral": false,
+      "away_score": 57.84,
+      "home_score": 75.72,
+      "home_margin": 17.88
+    },
+    {
+      "date": "2026-12-17",
+      "away": "Green Bay",
+      "home": "North Dakota",
+      "neutral": false,
+      "away_score": 74.77,
+      "home_score": 73.33,
+      "home_margin": -1.44
+    },
+    {
+      "date": "2026-12-17",
+      "away": "Idaho State",
+      "home": "UC Davis",
+      "neutral": false,
+      "away_score": 72.81,
+      "home_score": 72.88,
+      "home_margin": 0.07
+    },
+    {
+      "date": "2026-12-17",
+      "away": "MTSU",
+      "home": "UAB",
+      "neutral": false,
+      "away_score": 73.98,
+      "home_score": 75.43,
+      "home_margin": 1.46
+    },
+    {
+      "date": "2026-12-17",
+      "away": "Nicholls",
+      "home": "Houston Christian",
+      "neutral": false,
+      "away_score": 69.82,
+      "home_score": 81.57,
+      "home_margin": 11.75
+    },
+    {
+      "date": "2026-12-17",
+      "away": "NC A&T",
+      "home": "Howard",
+      "neutral": false,
+      "away_score": 67.83,
+      "home_score": 71.09,
+      "home_margin": 3.27
+    },
+    {
+      "date": "2026-12-17",
+      "away": "Manhattan",
+      "home": "Wagner",
+      "neutral": false,
+      "away_score": 63.24,
+      "home_score": 67.06,
+      "home_margin": 3.82
+    }
+  ],
+  "haslam_retrieved_at_utc": "2026-12-17T18:51:02.241Z",
+  "haslam_source": "automated",
+  "haslam_collection_status": "fresh"
+}
