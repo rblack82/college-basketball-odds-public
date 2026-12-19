@@ -1,0 +1,79 @@
+import csv
+import datetime
+import io
+import pathlib
+import tempfile
+import unittest
+from zoneinfo import ZoneInfo
+from scripts.collect_greg_lines import board, collect, pairs, stale_reason, validate
+
+
+def sheet(prefix, typo=False, line_change=False):
+    out = io.StringIO()
+    w = csv.writer(out)
+    w.writerow(["Rotation #", "Team", "Greg's Line"])
+    for i in range(64):
+        name = f"{prefix} Team {i}"
+        if typo and i == 18:
+            name = f"{prefix} Teeam {i}"
+        line = (-3.5 if i % 2 else 142.5) + (0.5 if line_change and i == 4 else 0)
+        w.writerow([851+i, name, line])
+    return out.getvalue().encode()
+
+
+class GregLinesTest(unittest.TestCase):
+    def setUp(self):
+        self.old = sheet("Old")
+        self.today = sheet("New", line_change=True)
+        self.now = datetime.datetime(2026, 12, 19, 8, 45, tzinfo=ZoneInfo("America/Chicago"))
+        self.temp = tempfile.TemporaryDirectory()
+        self.addCleanup(self.temp.cleanup)
+        self.root = pathlib.Path(self.temp.name)
+        prior = self.root / "2026-12-18" / "lines.csv"
+        prior.parent.mkdir()
+        prior.write_bytes(self.old)
+        self.output = self.root / "2026-12-19" / "lines.csv"
+        self.output.parent.mkdir()
+
+    def test_name_typo_cannot_bypass_identical_numeric_board(self):
+        stale = sheet("Old", typo=True)
+        self.assertEqual(stale_reason(board(stale), board(self.old)), "same rotation numbers and line values")
+        with self.assertRaisesRegex(ValueError, "Stale board"):
+            validate(stale, [("2026-12-18", board(self.old))])
+
+    def test_line_change_and_typo_cannot_bypass_near_identical_matchups(self):
+        stale = sheet("Old", typo=True, line_change=True)
+        self.assertIn("overlap", stale_reason(board(stale), board(self.old)))
+        self.assertEqual(len(pairs(board(stale))), 32)
+
+    def test_stale_existing_file_is_replaced_by_correct_board(self):
+        self.output.write_bytes(sheet("Old", typo=True))
+        collect(self.root, self.now, "workflow_dispatch", lambda: self.today)
+        self.assertEqual(self.output.read_bytes(), self.today)
+
+    def test_stale_existing_and_stale_source_leaves_pending_then_retries(self):
+        stale = sheet("Old", typo=True)
+        self.output.write_bytes(stale)
+        collect(self.root, self.now, "workflow_dispatch", lambda: stale)
+        self.assertFalse(self.output.exists())
+        collect(self.root, self.now, "schedule", lambda: self.today)
+        self.assertEqual(self.output.read_bytes(), self.today)
+
+    def test_valid_board_is_not_overwritten_by_stale_source(self):
+        self.output.write_bytes(self.today)
+        collect(self.root, self.now, "workflow_dispatch", lambda: self.old)
+        self.assertEqual(self.output.read_bytes(), self.today)
+        collect(self.root, self.now, "schedule", lambda: self.fail("should skip network"))
+        self.assertEqual(self.output.read_bytes(), self.today)
+
+    def test_invalid_existing_and_fetch_failure_does_not_retain_stale(self):
+        self.output.write_bytes(self.old)
+        def unavailable():
+            raise OSError("network unavailable")
+        collect(self.root, self.now, "workflow_dispatch", unavailable)
+        self.assertFalse(self.output.exists())
+
+    def test_small_or_invalid_download_is_rejected(self):
+        for invalid in (b"not csv", b"Rotation #,Team,Greg's Line\n851,A,-2\n"):
+            with self.assertRaises(ValueError):
+                validate(invalid, [])
