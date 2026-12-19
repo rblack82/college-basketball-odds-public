@@ -1,10 +1,758 @@
 {
   "date": "2026-12-19",
   "generated_at_utc": "2026-12-19T13:13:51.705Z",
-  "torvik": [],
-  "torvik_retrieved_at_utc": null,
-  "torvik_source": null,
-  "torvik_collection_status": "unavailable",
+  "torvik": [
+    {
+      "date": "2026-12-19",
+      "away": "Gonzaga",
+      "home": "Michigan St.",
+      "neutral": true,
+      "projected_favorite": "Gonzaga",
+      "home_margin": -0.7,
+      "win_probability": 0.53
+    },
+    {
+      "date": "2026-12-19",
+      "away": "BYU",
+      "home": "San Diego St.",
+      "neutral": true,
+      "projected_favorite": "San Diego St.",
+      "home_margin": 0.3,
+      "win_probability": 0.51
+    },
+    {
+      "date": "2026-12-19",
+      "away": "Kentucky",
+      "home": "North Carolina",
+      "neutral": true,
+      "projected_favorite": "North Carolina",
+      "home_margin": 0.4,
+      "win_probability": 0.52
+    },
+    {
+      "date": "2026-12-19",
+      "away": "Virginia Tech",
+      "home": "UCF",
+      "neutral": false,
+      "projected_favorite": "Virginia Tech",
+      "home_margin": -0.1,
+      "win_probability": 0.5
+    },
+    {
+      "date": "2026-12-19",
+      "away": "Kansas",
+      "home": "Ohio St.",
+      "neutral": true,
+      "projected_favorite": "Kansas",
+      "home_margin": -7.9,
+      "win_probability": 0.76
+    },
+    {
+      "date": "2026-12-19",
+      "away": "Providence",
+      "home": "Syracuse",
+      "neutral": true,
+      "projected_favorite": "Providence",
+      "home_margin": -1.3,
+      "win_probability": 0.55
+    },
+    {
+      "date": "2026-12-19",
+      "away": "Seton Hall",
+      "home": "Georgetown",
+      "neutral": false,
+      "projected_favorite": "Seton Hall",
+      "home_margin": -0.4,
+      "win_probability": 0.51
+    },
+    {
+      "date": "2026-12-19",
+      "away": "Mississippi",
+      "home": "N.C. State",
+      "neutral": true,
+      "projected_favorite": "Mississippi",
+      "home_margin": -4.9,
+      "win_probability": 0.68
+    },
+    {
+      "date": "2026-12-19",
+      "away": "Arizona",
+      "home": "Arkansas",
+      "neutral": true,
+      "projected_favorite": "Arizona",
+      "home_margin": -8.9,
+      "win_probability": 0.78
+    },
+    {
+      "date": "2026-12-19",
+      "away": "Mississippi St.",
+      "home": "VCU",
+      "neutral": true,
+      "projected_favorite": "Mississippi St.",
+      "home_margin": -0.9,
+      "win_probability": 0.54
+    },
+    {
+      "date": "2026-12-19",
+      "away": "Wake Forest",
+      "home": "West Virginia",
+      "neutral": true,
+      "projected_favorite": "West Virginia",
+      "home_margin": 5.1,
+      "win_probability": 0.69
+    },
+    {
+      "date": "2026-12-19",
+      "away": "Maryland",
+      "home": "South Carolina",
+      "neutral": true,
+      "projected_favorite": "Maryland",
+      "home_margin": -2.6,
+      "win_probability": 0.6
+    },
+    {
+      "date": "2026-12-19",
+      "away": "Villanova",
+      "home": "Creighton",
+      "neutral": false,
+      "projected_favorite": "Creighton",
+      "home_margin": 6.1,
+      "win_probability": 0.72
+    },
+    {
+      "date": "2026-12-19",
+      "away": "Xavier",
+      "home": "Marquette",
+      "neutral": false,
+      "projected_favorite": "Marquette",
+      "home_margin": 9.2,
+      "win_probability": 0.81
+    },
+    {
+      "date": "2026-12-19",
+      "away": "SMU",
+      "home": "UNLV",
+      "neutral": true,
+      "projected_favorite": "SMU",
+      "home_margin": -5.6,
+      "win_probability": 0.69
+    },
+    {
+      "date": "2026-12-19",
+      "away": "Baylor",
+      "home": "Washington",
+      "neutral": true,
+      "projected_favorite": "Baylor",
+      "home_margin": -5.2,
+      "win_probability": 0.69
+    },
+    {
+      "date": "2026-12-19",
+      "away": "DePaul",
+      "home": "St. John's",
+      "neutral": false,
+      "projected_favorite": "St. John's",
+      "home_margin": 10.8,
+      "win_probability": 0.85
+    },
+    {
+      "date": "2026-12-19",
+      "away": "Auburn",
+      "home": "Wisconsin",
+      "neutral": true,
+      "projected_favorite": "Auburn",
+      "home_margin": -7.4,
+      "win_probability": 0.77
+    },
+    {
+      "date": "2026-12-19",
+      "away": "Tulsa",
+      "home": "Utah St.",
+      "neutral": true,
+      "projected_favorite": "Utah St.",
+      "home_margin": 9.6,
+      "win_probability": 0.81
+    },
+    {
+      "date": "2026-12-19",
+      "away": "Wright St.",
+      "home": "Temple",
+      "neutral": false,
+      "projected_favorite": "Wright St.",
+      "home_margin": -0.4,
+      "win_probability": 0.52
+    },
+    {
+      "date": "2026-12-19",
+      "away": "Dayton",
+      "home": "Liberty",
+      "neutral": false,
+      "projected_favorite": "Liberty",
+      "home_margin": 1.1,
+      "win_probability": 0.55
+    },
+    {
+      "date": "2026-12-19",
+      "away": "Lamar",
+      "home": "Texas A&M-CC",
+      "neutral": false,
+      "projected_favorite": "Texas A&M-CC",
+      "home_margin": 1.4,
+      "win_probability": 0.55
+    },
+    {
+      "date": "2026-12-19",
+      "away": "Colorado",
+      "home": "Purdue",
+      "neutral": true,
+      "projected_favorite": "Purdue",
+      "home_margin": 6.4,
+      "win_probability": 0.75
+    },
+    {
+      "date": "2026-12-19",
+      "away": "Sam Houston St.",
+      "home": "Utah",
+      "neutral": false,
+      "projected_favorite": "Utah",
+      "home_margin": 3.2,
+      "win_probability": 0.62
+    },
+    {
+      "date": "2026-12-19",
+      "away": "Cincinnati",
+      "home": "Clemson",
+      "neutral": true,
+      "projected_favorite": "Cincinnati",
+      "home_margin": -9.1,
+      "win_probability": 0.82
+    },
+    {
+      "date": "2026-12-19",
+      "away": "George Mason",
+      "home": "Towson",
+      "neutral": true,
+      "projected_favorite": "George Mason",
+      "home_margin": -3.6,
+      "win_probability": 0.66
+    },
+    {
+      "date": "2026-12-19",
+      "away": "App State",
+      "home": "Louisiana Tech",
+      "neutral": false,
+      "projected_favorite": "Louisiana Tech",
+      "home_margin": 0.5,
+      "win_probability": 0.52
+    },
+    {
+      "date": "2026-12-19",
+      "away": "Central Arkansas",
+      "home": "Oral Roberts",
+      "neutral": false,
+      "projected_favorite": "Oral Roberts",
+      "home_margin": 1.9,
+      "win_probability": 0.57
+    },
+    {
+      "date": "2026-12-19",
+      "away": "Rhode Island",
+      "home": "Northeastern",
+      "neutral": false,
+      "projected_favorite": "Rhode Island",
+      "home_margin": -2.8,
+      "win_probability": 0.6
+    },
+    {
+      "date": "2026-12-19",
+      "away": "Butler",
+      "home": "Georgia Tech",
+      "neutral": true,
+      "projected_favorite": "Butler",
+      "home_margin": -10.5,
+      "win_probability": 0.81
+    },
+    {
+      "date": "2026-12-19",
+      "away": "Kennesaw St.",
+      "home": "South Florida",
+      "neutral": false,
+      "projected_favorite": "South Florida",
+      "home_margin": 9.6,
+      "win_probability": 0.8
+    },
+    {
+      "date": "2026-12-19",
+      "away": "James Madison",
+      "home": "Southern Miss",
+      "neutral": false,
+      "projected_favorite": "James Madison",
+      "home_margin": -3.9,
+      "win_probability": 0.64
+    },
+    {
+      "date": "2026-12-19",
+      "away": "Seattle U",
+      "home": "Washington St.",
+      "neutral": true,
+      "projected_favorite": "Seattle U",
+      "home_margin": -6.2,
+      "win_probability": 0.73
+    },
+    {
+      "date": "2026-12-19",
+      "away": "Rice",
+      "home": "Denver",
+      "neutral": false,
+      "projected_favorite": "Denver",
+      "home_margin": 1.8,
+      "win_probability": 0.57
+    },
+    {
+      "date": "2026-12-19",
+      "away": "Old Dominion",
+      "home": "South Alabama",
+      "neutral": false,
+      "projected_favorite": "South Alabama",
+      "home_margin": 0.1,
+      "win_probability": 0.5
+    },
+    {
+      "date": "2026-12-19",
+      "away": "Stephen F. Austin",
+      "home": "UT Rio Grande Valley",
+      "neutral": false,
+      "projected_favorite": "Stephen F. Austin",
+      "home_margin": -2.6,
+      "win_probability": 0.61
+    },
+    {
+      "date": "2026-12-19",
+      "away": "Wyoming",
+      "home": "Portland",
+      "neutral": false,
+      "projected_favorite": "Wyoming",
+      "home_margin": -6,
+      "win_probability": 0.72
+    },
+    {
+      "date": "2026-12-19",
+      "away": "Tarleton St.",
+      "home": "Florida Gulf Coast",
+      "neutral": false,
+      "projected_favorite": "Florida Gulf Coast",
+      "home_margin": 2.6,
+      "win_probability": 0.6
+    },
+    {
+      "date": "2026-12-19",
+      "away": "Buffalo",
+      "home": "Ohio",
+      "neutral": false,
+      "projected_favorite": "Ohio",
+      "home_margin": 4.8,
+      "win_probability": 0.67
+    },
+    {
+      "date": "2026-12-19",
+      "away": "Queens",
+      "home": "North Alabama",
+      "neutral": false,
+      "projected_favorite": "Queens",
+      "home_margin": -3.8,
+      "win_probability": 0.62
+    },
+    {
+      "date": "2026-12-19",
+      "away": "George Washington",
+      "home": "San Francisco",
+      "neutral": true,
+      "projected_favorite": "George Washington",
+      "home_margin": -10.3,
+      "win_probability": 0.85
+    },
+    {
+      "date": "2026-12-19",
+      "away": "Mercer",
+      "home": "Chattanooga",
+      "neutral": false,
+      "projected_favorite": "Chattanooga",
+      "home_margin": 4.5,
+      "win_probability": 0.66
+    },
+    {
+      "date": "2026-12-19",
+      "away": "Abilene Christian",
+      "home": "Stetson",
+      "neutral": false,
+      "projected_favorite": "Stetson",
+      "home_margin": 1.1,
+      "win_probability": 0.54
+    },
+    {
+      "date": "2026-12-19",
+      "away": "Western Carolina",
+      "home": "Furman",
+      "neutral": false,
+      "projected_favorite": "Furman",
+      "home_margin": 6.5,
+      "win_probability": 0.73
+    },
+    {
+      "date": "2026-12-19",
+      "away": "Marshall",
+      "home": "Louisiana",
+      "neutral": false,
+      "projected_favorite": "Marshall",
+      "home_margin": -3.2,
+      "win_probability": 0.63
+    },
+    {
+      "date": "2026-12-19",
+      "away": "SE Louisiana",
+      "home": "ETAMU",
+      "neutral": false,
+      "projected_favorite": "ETAMU",
+      "home_margin": 0.2,
+      "win_probability": 0.51
+    },
+    {
+      "date": "2026-12-19",
+      "away": "Bowling Green",
+      "home": "Akron",
+      "neutral": false,
+      "projected_favorite": "Akron",
+      "home_margin": 8.3,
+      "win_probability": 0.79
+    },
+    {
+      "date": "2026-12-19",
+      "away": "Murray St.",
+      "home": "Indiana St.",
+      "neutral": false,
+      "projected_favorite": "Murray St.",
+      "home_margin": -14.1,
+      "win_probability": 0.89
+    },
+    {
+      "date": "2026-12-19",
+      "away": "Sacramento St.",
+      "home": "Fresno St.",
+      "neutral": false,
+      "projected_favorite": "Fresno St.",
+      "home_margin": 6.8,
+      "win_probability": 0.73
+    },
+    {
+      "date": "2026-12-19",
+      "away": "Coastal Carolina",
+      "home": "Troy",
+      "neutral": false,
+      "projected_favorite": "Troy",
+      "home_margin": 3,
+      "win_probability": 0.62
+    },
+    {
+      "date": "2026-12-19",
+      "away": "Eastern Michigan",
+      "home": "Louisville",
+      "neutral": false,
+      "projected_favorite": "Louisville",
+      "home_margin": 18.6,
+      "win_probability": 0.96
+    },
+    {
+      "date": "2026-12-19",
+      "away": "Jacksonville",
+      "home": "USC",
+      "neutral": false,
+      "projected_favorite": "USC",
+      "home_margin": 25.7,
+      "win_probability": 0.98
+    },
+    {
+      "date": "2026-12-19",
+      "away": "McNeese St.",
+      "home": "Northwestern St.",
+      "neutral": false,
+      "projected_favorite": "McNeese St.",
+      "home_margin": -7.2,
+      "win_probability": 0.77
+    },
+    {
+      "date": "2026-12-19",
+      "away": "North Florida",
+      "home": "UT Arlington",
+      "neutral": false,
+      "projected_favorite": "UT Arlington",
+      "home_margin": 10,
+      "win_probability": 0.79
+    },
+    {
+      "date": "2026-12-19",
+      "away": "Lindenwood",
+      "home": "UMKC",
+      "neutral": false,
+      "projected_favorite": "UMKC",
+      "home_margin": 5.8,
+      "win_probability": 0.71
+    },
+    {
+      "date": "2026-12-19",
+      "away": "Tennessee Tech",
+      "home": "The Citadel",
+      "neutral": false,
+      "projected_favorite": "Tennessee Tech",
+      "home_margin": -10.7,
+      "win_probability": 0.81
+    },
+    {
+      "date": "2026-12-19",
+      "away": "Cal St. Bakersfield",
+      "home": "Loyola Marymount",
+      "neutral": false,
+      "projected_favorite": "Loyola Marymount",
+      "home_margin": 8.9,
+      "win_probability": 0.79
+    },
+    {
+      "date": "2026-12-19",
+      "away": "Quinnipiac",
+      "home": "UCLA",
+      "neutral": false,
+      "projected_favorite": "UCLA",
+      "home_margin": 30.7,
+      "win_probability": 0.99
+    },
+    {
+      "date": "2026-12-19",
+      "away": "Monmouth",
+      "home": "Penn",
+      "neutral": false,
+      "projected_favorite": "Penn",
+      "home_margin": 11.5,
+      "win_probability": 0.85
+    },
+    {
+      "date": "2026-12-19",
+      "away": "Georgia Southern",
+      "home": "Arkansas St.",
+      "neutral": false,
+      "projected_favorite": "Arkansas St.",
+      "home_margin": 14.6,
+      "win_probability": 0.88
+    },
+    {
+      "date": "2026-12-19",
+      "away": "New Orleans",
+      "home": "Houston Christian",
+      "neutral": false,
+      "projected_favorite": "Houston Christian",
+      "home_margin": 7.4,
+      "win_probability": 0.74
+    },
+    {
+      "date": "2026-12-19",
+      "away": "Radford",
+      "home": "UNC Wilmington",
+      "neutral": false,
+      "projected_favorite": "UNC Wilmington",
+      "home_margin": 12.8,
+      "win_probability": 0.88
+    },
+    {
+      "date": "2026-12-19",
+      "away": "Wofford",
+      "home": "Samford",
+      "neutral": false,
+      "projected_favorite": "Samford",
+      "home_margin": 8.1,
+      "win_probability": 0.76
+    },
+    {
+      "date": "2026-12-19",
+      "away": "Alabama A&M",
+      "home": "Tennessee St.",
+      "neutral": false,
+      "projected_favorite": "Tennessee St.",
+      "home_margin": 11,
+      "win_probability": 0.85
+    },
+    {
+      "date": "2026-12-19",
+      "away": "Lafayette",
+      "home": "Penn St.",
+      "neutral": false,
+      "projected_favorite": "Penn St.",
+      "home_margin": 14.7,
+      "win_probability": 0.9
+    },
+    {
+      "date": "2026-12-19",
+      "away": "Bellarmine",
+      "home": "Austin Peay",
+      "neutral": false,
+      "projected_favorite": "Austin Peay",
+      "home_margin": 6.4,
+      "win_probability": 0.74
+    },
+    {
+      "date": "2026-12-19",
+      "away": "Southeast Missouri St.",
+      "home": "Lipscomb",
+      "neutral": false,
+      "projected_favorite": "Lipscomb",
+      "home_margin": 8.9,
+      "win_probability": 0.78
+    },
+    {
+      "date": "2026-12-19",
+      "away": "Presbyterian",
+      "home": "Navy",
+      "neutral": false,
+      "projected_favorite": "Presbyterian",
+      "home_margin": -3.7,
+      "win_probability": 0.65
+    },
+    {
+      "date": "2026-12-19",
+      "away": "Ball St.",
+      "home": "Miami OH",
+      "neutral": false,
+      "projected_favorite": "Miami OH",
+      "home_margin": 14.8,
+      "win_probability": 0.91
+    },
+    {
+      "date": "2026-12-19",
+      "away": "Holy Cross",
+      "home": "TCU",
+      "neutral": false,
+      "projected_favorite": "TCU",
+      "home_margin": 34.7,
+      "win_probability": 0.99
+    },
+    {
+      "date": "2026-12-19",
+      "away": "Morehead St.",
+      "home": "UNC Asheville",
+      "neutral": false,
+      "projected_favorite": "UNC Asheville",
+      "home_margin": 5.8,
+      "win_probability": 0.72
+    },
+    {
+      "date": "2026-12-19",
+      "away": "UNC Greensboro",
+      "home": "East Tennessee St.",
+      "neutral": false,
+      "projected_favorite": "East Tennessee St.",
+      "home_margin": 8.7,
+      "win_probability": 0.81
+    },
+    {
+      "date": "2026-12-19",
+      "away": "Stonehill",
+      "home": "Massachusetts",
+      "neutral": false,
+      "projected_favorite": "Massachusetts",
+      "home_margin": 10.8,
+      "win_probability": 0.86
+    },
+    {
+      "date": "2026-12-19",
+      "away": "Texas Southern",
+      "home": "Texas St.",
+      "neutral": false,
+      "projected_favorite": "Texas St.",
+      "home_margin": 21.7,
+      "win_probability": 0.96
+    },
+    {
+      "date": "2026-12-19",
+      "away": "Nicholls",
+      "home": "Incarnate Word",
+      "neutral": false,
+      "projected_favorite": "Incarnate Word",
+      "home_margin": 5,
+      "win_probability": 0.69
+    },
+    {
+      "date": "2026-12-19",
+      "away": "West Florida",
+      "home": "West Georgia",
+      "neutral": false,
+      "projected_favorite": "West Georgia",
+      "home_margin": 5.9,
+      "win_probability": 0.71
+    },
+    {
+      "date": "2026-12-19",
+      "away": "Chicago St.",
+      "home": "South Dakota",
+      "neutral": false,
+      "projected_favorite": "South Dakota",
+      "home_margin": 6.8,
+      "win_probability": 0.75
+    },
+    {
+      "date": "2026-12-19",
+      "away": "Mercyhurst",
+      "home": "St. Bonaventure",
+      "neutral": false,
+      "projected_favorite": "St. Bonaventure",
+      "home_margin": 16.6,
+      "win_probability": 0.94
+    },
+    {
+      "date": "2026-12-19",
+      "away": "Coppin St.",
+      "home": "Saint Joseph's",
+      "neutral": false,
+      "projected_favorite": "Saint Joseph's",
+      "home_margin": 19.9,
+      "win_probability": 0.96
+    },
+    {
+      "date": "2026-12-19",
+      "away": "UAlbany",
+      "home": "Drexel",
+      "neutral": false,
+      "projected_favorite": "Drexel",
+      "home_margin": 10.1,
+      "win_probability": 0.84
+    },
+    {
+      "date": "2026-12-19",
+      "away": "Morgan St.",
+      "home": "Longwood",
+      "neutral": false,
+      "projected_favorite": "Longwood",
+      "home_margin": 13.9,
+      "win_probability": 0.88
+    },
+    {
+      "date": "2026-12-19",
+      "away": "Eastern Illinois",
+      "home": "Northern Illinois",
+      "neutral": false,
+      "projected_favorite": "Northern Illinois",
+      "home_margin": 13.1,
+      "win_probability": 0.89
+    },
+    {
+      "date": "2026-12-19",
+      "away": "Maryland Eastern Shore",
+      "home": "Hampton",
+      "neutral": false,
+      "projected_favorite": "Hampton",
+      "home_margin": 16.5,
+      "win_probability": 0.96
+    }
+  ],
+  "torvik_retrieved_at_utc": "2026-12-19T13:16:19.620Z",
+  "torvik_source": "manual",
+  "torvik_collection_status": "fresh",
   "haslam": [
     {
       "date": "2026-12-19",
