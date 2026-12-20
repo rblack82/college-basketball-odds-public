@@ -1,0 +1,352 @@
+{
+  "collected_at_central": "2026-12-20T13:13:01.423296-06:00",
+  "source": "https://dknetwork.draftkings.com/draftkings-sportsbook-betting-splits/",
+  "sport_id": "92483",
+  "moneyline_games": 15,
+  "spread_games": 17,
+  "games": [
+    {
+      "away": "Bethune-Cookman",
+      "home": "North Texas",
+      "moneyline": {
+        "away": "Bethune-Cookman",
+        "home": "North Texas",
+        "line": "-547",
+        "handle_pct": 96,
+        "bets_pct": 99,
+        "difference": -3
+      },
+      "spread": {
+        "away": "Bethune-Cookman",
+        "home": "North Texas",
+        "line": "-9.5",
+        "handle_pct": 71,
+        "bets_pct": 58,
+        "difference": 13
+      },
+      "status": "FAIL"
+    },
+    {
+      "away": "Colorado State",
+      "home": "Florida Atlantic",
+      "moneyline": {
+        "away": "Colorado State",
+        "home": "Florida Atlantic",
+        "line": "+187",
+        "handle_pct": 43,
+        "bets_pct": 42,
+        "difference": 1
+      },
+      "spread": {
+        "away": "Colorado State",
+        "home": "Florida Atlantic",
+        "line": "+4.5",
+        "handle_pct": 1,
+        "bets_pct": 60,
+        "difference": -59
+      },
+      "status": "FAIL"
+    },
+    {
+      "away": "Fairleigh Dickinson",
+      "home": "Nebraska",
+      "moneyline": null,
+      "spread": {
+        "away": "Fairleigh Dickinson",
+        "home": "Nebraska",
+        "line": "-33.5",
+        "handle_pct": 99,
+        "bets_pct": 73,
+        "difference": 26
+      },
+      "status": "PENDING"
+    },
+    {
+      "away": "Howard",
+      "home": "UTEP",
+      "moneyline": {
+        "away": "Howard",
+        "home": "UTEP",
+        "line": "-295",
+        "handle_pct": 100,
+        "bets_pct": 100,
+        "difference": 0
+      },
+      "spread": {
+        "away": "Howard",
+        "home": "UTEP",
+        "line": "-6.5",
+        "handle_pct": 77,
+        "bets_pct": 57,
+        "difference": 20
+      },
+      "status": "PASS"
+    },
+    {
+      "away": "Illinois",
+      "home": "Missouri",
+      "moneyline": {
+        "away": "Illinois",
+        "home": "Missouri",
+        "line": "+1540",
+        "handle_pct": 73,
+        "bets_pct": 7,
+        "difference": 66
+      },
+      "spread": {
+        "away": "Illinois",
+        "home": "Missouri",
+        "line": "+19.5",
+        "handle_pct": 4,
+        "bets_pct": 26,
+        "difference": -22
+      },
+      "status": "FAIL"
+    },
+    {
+      "away": "Marist",
+      "home": "Tennessee",
+      "moneyline": null,
+      "spread": {
+        "away": "Marist",
+        "home": "Tennessee",
+        "line": "-28.5",
+        "handle_pct": 65,
+        "bets_pct": 72,
+        "difference": -7
+      },
+      "status": "PENDING"
+    },
+    {
+      "away": "Nevada",
+      "home": "Loyola Chicago",
+      "moneyline": {
+        "away": "Nevada",
+        "home": "Loyola Chicago",
+        "line": "+248",
+        "handle_pct": 0,
+        "bets_pct": 0,
+        "difference": 0
+      },
+      "spread": {
+        "away": "Nevada",
+        "home": "Loyola Chicago",
+        "line": "+6.5",
+        "handle_pct": 0,
+        "bets_pct": 33,
+        "difference": -33
+      },
+      "status": "FAIL"
+    },
+    {
+      "away": "North Dakota",
+      "home": "Montana State",
+      "moneyline": {
+        "away": "North Dakota",
+        "home": "Montana State",
+        "line": "-600",
+        "handle_pct": 100,
+        "bets_pct": 100,
+        "difference": 0
+      },
+      "spread": {
+        "away": "North Dakota",
+        "home": "Montana State",
+        "line": "-10.5",
+        "handle_pct": 0,
+        "bets_pct": 25,
+        "difference": -25
+      },
+      "status": "FAIL"
+    },
+    {
+      "away": "Northern Kentucky",
+      "home": "Harvard",
+      "moneyline": {
+        "away": "Northern Kentucky",
+        "home": "Harvard",
+        "line": "-307",
+        "handle_pct": 38,
+        "bets_pct": 61,
+        "difference": -23
+      },
+      "spread": {
+        "away": "Northern Kentucky",
+        "home": "Harvard",
+        "line": "-7.5",
+        "handle_pct": 90,
+        "bets_pct": 46,
+        "difference": 44
+      },
+      "status": "FAIL"
+    },
+    {
+      "away": "Omaha",
+      "home": "Kent State",
+      "moneyline": {
+        "away": "Omaha",
+        "home": "Kent State",
+        "line": "-536",
+        "handle_pct": 100,
+        "bets_pct": 100,
+        "difference": 0
+      },
+      "spread": {
+        "away": "Omaha",
+        "home": "Kent State",
+        "line": "-10.5",
+        "handle_pct": 1,
+        "bets_pct": 40,
+        "difference": -39
+      },
+      "status": "FAIL"
+    },
+    {
+      "away": "pick for College Basketball on Sunday 12/20/26 Jackson State",
+      "home": "Saint Louis",
+      "moneyline": {
+        "away": "pick for College Basketball on Sunday 12/20/26 Jackson State",
+        "home": "Saint Louis",
+        "line": "-9400",
+        "handle_pct": 100,
+        "bets_pct": 100,
+        "difference": 0
+      },
+      "spread": {
+        "away": "pick for College Basketball on Sunday 12/20/26 Jackson State",
+        "home": "Saint Louis",
+        "line": "-29.5",
+        "handle_pct": 2,
+        "bets_pct": 48,
+        "difference": -46
+      },
+      "status": "FAIL"
+    },
+    {
+      "away": "Portland State",
+      "home": "Oregon",
+      "moneyline": {
+        "away": "Portland State",
+        "home": "Oregon",
+        "line": "-1140",
+        "handle_pct": 91,
+        "bets_pct": 96,
+        "difference": -5
+      },
+      "spread": {
+        "away": "Portland State",
+        "home": "Oregon",
+        "line": "-13.5",
+        "handle_pct": 6,
+        "bets_pct": 60,
+        "difference": -54
+      },
+      "status": "FAIL"
+    },
+    {
+      "away": "San Diego",
+      "home": "Arizona State",
+      "moneyline": {
+        "away": "San Diego",
+        "home": "Arizona State",
+        "line": "-980",
+        "handle_pct": 98,
+        "bets_pct": 98,
+        "difference": 0
+      },
+      "spread": {
+        "away": "San Diego",
+        "home": "Arizona State",
+        "line": "-13.5",
+        "handle_pct": 0,
+        "bets_pct": 25,
+        "difference": -25
+      },
+      "status": "FAIL"
+    },
+    {
+      "away": "Southern University",
+      "home": "California",
+      "moneyline": {
+        "away": "Southern University",
+        "home": "California",
+        "line": "-10000",
+        "handle_pct": 100,
+        "bets_pct": 100,
+        "difference": 0
+      },
+      "spread": {
+        "away": "Southern University",
+        "home": "California",
+        "line": "-23.5",
+        "handle_pct": 79,
+        "bets_pct": 58,
+        "difference": 21
+      },
+      "status": "PASS"
+    },
+    {
+      "away": "UC Irvine",
+      "home": "Hawaii",
+      "moneyline": {
+        "away": "UC Irvine",
+        "home": "Hawaii",
+        "line": "-120",
+        "handle_pct": 66,
+        "bets_pct": 61,
+        "difference": 5
+      },
+      "spread": {
+        "away": "UC Irvine",
+        "home": "Hawaii",
+        "line": "-1.5",
+        "handle_pct": 9,
+        "bets_pct": 25,
+        "difference": -16
+      },
+      "status": "FAIL"
+    },
+    {
+      "away": "UConn",
+      "home": "Virginia",
+      "moneyline": {
+        "away": "UConn",
+        "home": "Virginia",
+        "line": "+147",
+        "handle_pct": 26,
+        "bets_pct": 48,
+        "difference": -22
+      },
+      "spread": {
+        "away": "UConn",
+        "home": "Virginia",
+        "line": "+3.5",
+        "handle_pct": 43,
+        "bets_pct": 63,
+        "difference": -20
+      },
+      "status": "FAIL"
+    },
+    {
+      "away": "Utah Tech",
+      "home": "Cal State Fullerton",
+      "moneyline": {
+        "away": "Utah Tech",
+        "home": "Cal State Fullerton",
+        "line": "-452",
+        "handle_pct": 100,
+        "bets_pct": 97,
+        "difference": 3
+      },
+      "spread": {
+        "away": "Utah Tech",
+        "home": "Cal State Fullerton",
+        "line": "-9.5",
+        "handle_pct": 95,
+        "bets_pct": 53,
+        "difference": 42
+      },
+      "status": "PASS"
+    }
+  ]
+}
