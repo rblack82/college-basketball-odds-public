@@ -65,3 +65,25 @@ test("splits refresh needs no PIN and does not dispatch full model",async()=>{
   assert.match(panel.children[0].textContent,/Model Updated Successfully/);
   assert.equal(panel.children[3].children.length,1);
 });
+
+test("December 22 team aliases resolve D1 roster, Greg and DK splits",()=>{
+  const start=html.indexOf("const alias=");
+  const end=html.indexOf("function neutralSiteLabel(",start);
+  assert.ok(start>=0&&end>start,"dashboard matching functions found");
+  const ctx=vm.createContext({});
+  vm.runInContext(html.slice(start,end),ctx);
+  const {teamKey,divisionOneKey,events,gregMap,findSplit}=vm.runInContext(
+    "({teamKey,divisionOneKey,events,gregMap,findSplit})",ctx);
+  const team=(name,home)=>({name,is_home:home,is_away:!home});
+  const event=(away,home)=>({teams:[team(away,false),team(home,true)]});
+  const d1=event("St. Thomas - Minnesota","Stanford");
+  const nonD1=event("Kean","Saint Peter's");
+  assert.equal(events({results:[{response:{events:[d1,nonD1]}}]}).length,1);
+  assert.equal(divisionOneKey("St. Thomas (MN)"),divisionOneKey("St. Thomas - Minnesota"));
+  const greg=gregMap("Rotation #,Team,Greg's Line\n606,Cent Florida,-14\n306512,Lousiana Tech,-15.5\n694,CS Northridge,-7.5");
+  assert.equal(greg.get(teamKey("UCF")),-14);
+  assert.equal(greg.get(teamKey("Louisiana Tech")),-15.5);
+  assert.equal(greg.get(teamKey("CSU Northridge")),-7.5);
+  const splits=[{away:"Mississippi Valley",home:"Ohio State",moneyline:null,spread:{bets_pct:0,handle_pct:0}}];
+  assert.equal(findSplit(event("Mississippi Valley State","Ohio State"),splits),splits[0]);
+});
