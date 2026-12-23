@@ -1,18 +1,19 @@
 import csv
 import datetime
 import io
+import json
 import pathlib
 import tempfile
 import unittest
 from zoneinfo import ZoneInfo
-from scripts.collect_greg_lines import board, collect, pairs, stale_reason, validate
+from scripts.collect_greg_lines import board, collect, pairs, stale_reason, validate, minimum_entries
 
 
-def sheet(prefix, typo=False, line_change=False):
+def sheet(prefix, typo=False, line_change=False, count=64):
     out = io.StringIO()
     w = csv.writer(out)
     w.writerow(["Rotation #", "Team", "Greg's Line"])
-    for i in range(64):
+    for i in range(count):
         name = f"{prefix} Team {i}"
         if typo and i == 18:
             name = f"{prefix} Teeam {i}"
@@ -77,3 +78,31 @@ class GregLinesTest(unittest.TestCase):
         for invalid in (b"not csv", b"Rotation #,Team,Greg's Line\n851,A,-2\n"):
             with self.assertRaises(ValueError):
                 validate(invalid, [])
+
+    def test_short_slate_uses_priced_games_and_preserves_stale_guard(self):
+        root = self.root / "greg-lines"
+        root.mkdir()
+        snapshot_dir = self.root / "snapshots" / "2026-12-19"
+        snapshot_dir.mkdir(parents=True)
+        priced = {"name": "moneyline", "period_id": 0, "participants": [
+            {"lines": [{"prices": {"19": {"price": -110}}}]}]}
+        games = [{"event_id": str(i), "event_date": "2026-12-19T20:00:00Z",
+                  "markets": [priced]} for i in range(9)]
+        games.extend([
+            {"event_id": "unpriced", "event_date": "2026-12-19T20:00:00Z", "markets": []},
+            {"event_id": "yesterday", "event_date": "2026-12-19T01:00:00Z", "markets": [priced]},
+            {"event_id": "cancelled", "event_date": "2026-12-19T20:00:00Z",
+             "score": {"event_status": "STATUS_CANCELED"}, "markets": [priced]},
+            games[0]
+        ])
+        (snapshot_dir / "latest.json").write_text(json.dumps({"results": [{"response": {"events": games}}]}))
+        minimum = minimum_entries(root, "2026-12-19")
+        self.assertEqual(minimum, 18)
+        small = sheet("New", count=18)
+        self.assertEqual(len(validate(small, [], minimum)), 18)
+        with self.assertRaises(ValueError):
+            validate(sheet("New", count=16), [], minimum)
+        with self.assertRaisesRegex(ValueError, "Stale board"):
+            validate(small, [("2026-12-18", board(small))], minimum)
+        collect(root, self.now, "workflow_dispatch", lambda: small)
+        self.assertEqual((root / "2026-12-19" / "lines.csv").read_bytes(), small)

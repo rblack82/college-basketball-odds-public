@@ -3,6 +3,7 @@
 import csv
 import datetime
 import io
+import json
 import os
 import pathlib
 import re
@@ -90,10 +91,41 @@ def history(root, today):
     return prior
 
 
-def validate(data, prior):
+def minimum_entries(root, today):
+    """Allow genuinely small slates, using same-day DraftKings-priced games."""
+    files = sorted((root.parent / "snapshots" / today).glob("*.json"))
+    if not files:
+        return MIN_ENTRIES
+    try:
+        snapshot = json.loads(files[-1].read_text(encoding="utf-8"))
+        games = set()
+        for result in snapshot.get("results", []):
+            for game in result.get("response", {}).get("events", []):
+                tip = datetime.datetime.fromisoformat(game["event_date"].replace("Z", "+00:00"))
+                if tip.astimezone(ZoneInfo("America/Chicago")).date().isoformat() != today:
+                    continue
+                score = game.get("score") or {}
+                if "CANCEL" in str(score.get("event_status", "")).upper():
+                    continue
+                if any(
+                    market.get("period_id") == 0
+                    and market.get("name") in ("moneyline", "handicap", "totals")
+                    and any("19" in (line.get("prices") or {})
+                            for participant in market.get("participants", [])
+                            for line in participant.get("lines", []))
+                    for market in game.get("markets", [])
+                ):
+                    games.add(game["event_id"])
+    except (OSError, ValueError, KeyError, TypeError, AttributeError) as exc:
+        print(f"::warning::Cannot determine daily slate size: {exc}")
+        return MIN_ENTRIES
+    return min(MIN_ENTRIES, 2 * len(games)) if games else MIN_ENTRIES
+
+
+def validate(data, prior, minimum=MIN_ENTRIES):
     entries = board(data)
-    if len(entries) < MIN_ENTRIES:
-        raise ValueError(f"Only {len(entries)} valid rotation entries")
+    if len(entries) < minimum or len(pairs(entries)) < minimum // 2:
+        raise ValueError(f"Only {len(entries)} valid rotation entries and {len(pairs(entries))} complete matchups; need {minimum} entries")
     for day, previous in prior:
         reason = stale_reason(entries, previous)
         if reason:
@@ -110,9 +142,11 @@ def collect(root=ROOT, now=None, event=None, fetch=None):
     today = now.strftime("%Y-%m-%d")
     output = root / today / "lines.csv"
     prior = history(root, today)
+    minimum = minimum_entries(root, today)
+    print(f"Minimum valid rotation entries for {today}: {minimum}")
     if output.exists():
         try:
-            validate(output.read_bytes(), prior)
+            validate(output.read_bytes(), prior, minimum)
         except (OSError, UnicodeError, ValueError) as exc:
             print(f"::warning::Invalidating existing {output}: {exc}")
             output.unlink()
@@ -123,7 +157,7 @@ def collect(root=ROOT, now=None, event=None, fetch=None):
     # Never replace an existing valid board with an invalid or stale download.
     try:
         data = (fetch or download)()
-        entries = validate(data, prior)
+        entries = validate(data, prior, minimum)
     except (OSError, UnicodeError, ValueError) as exc:
         print(f"::warning::Greg's current board unavailable: {exc}; "
               f"{'retaining previously validated file' if output.exists() else 'leaving today pending for retry'}")

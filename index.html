@@ -506,11 +506,25 @@ async function loadRankedWatch(latest,day,spreads,projections){
  }
 }
 
+async function loadProjectionData(files,day){
+ const canonical=files.find(f=>f.name==='projections.json');
+ const newest=files.filter(f=>/^\d{8}T\d{6}Z\.json$/.test(f.name)).sort((a,b)=>a.name.localeCompare(b.name)).at(-1);
+ const read=async f=>{if(!f)return null;try{const data=JSON.parse(await raw(f.path,true));return data.date===day?data:null}catch{return null}};
+ const data=await read(canonical);
+ if(!newest)return data;
+ const m=newest.name.match(/^(\d{4})(\d{2})(\d{2})T(\d{2})(\d{2})(\d{2})Z/);
+ const timestamp=Date.parse(m[1]+'-'+m[2]+'-'+m[3]+'T'+m[4]+':'+m[5]+':'+m[6]+'Z');
+ // The timestamped files are immutable. Recover when a CDN still serves
+ // an older daily alias, while preserving a newer manual canonical import.
+ if(data&&Date.parse(data.generated_at_utc)>=timestamp)return data;
+ return await read(newest)||data;
+}
+
 let reportRequest=0;
-async function load(fresh=false){
+async function load(){
  const requestId=++reportRequest;
  const day=$('date').value;
- fresh=fresh===true;
+ const fresh=true;
  ++rankedWatchRequest;updateRankedAlert(null);
  $('message').textContent='Loading latest published data…';$('gregStatus').textContent='Checking Greg’s spreadsheet for '+day+'…';
  $('rows').innerHTML='<tr><td colspan="10">Loading…</td></tr>';
@@ -524,10 +538,9 @@ async function load(fresh=false){
    $('wrongStatus').textContent='No odds snapshots published for this date.';$('wrongSources').textContent='Torvik: awaiting update · Haslametrics: awaiting update';$('wrongRows').innerHTML='<tr><td colspan="6">No published odds yet.</td></tr>';updateWrongAlert(0);
    allRows=[];setView(activeView);['games','moves','splits','plays'].forEach(id=>$(id).textContent='0');$('times').textContent='';return false;
   }
-  const sf=splitFiles.filter(f=>f.name.endsWith('.json')).sort((a,b)=>a.name.localeCompare(b.name)),gf=gregFiles.find(f=>f.name==='lines.csv'),pf=projectionFiles.find(f=>f.name==='projections.json');
-  const [baseline,latest,splitText,gregText,projectionText]=await Promise.all([raw(s[0].path,fresh).then(JSON.parse),raw(s.at(-1).path,fresh).then(JSON.parse),sf.length?raw(sf.at(-1).path,fresh):Promise.resolve(null),gf?raw(gf.path,fresh):Promise.resolve(null),pf?raw(pf.path,fresh):Promise.resolve(null)]);
+  const sf=splitFiles.filter(f=>f.name.endsWith('.json')).sort((a,b)=>a.name.localeCompare(b.name)),gf=gregFiles.find(f=>f.name==='lines.csv');
+  const [baseline,latest,splitText,gregText,projectionData]=await Promise.all([raw(s[0].path,fresh).then(JSON.parse),raw(s.at(-1).path,fresh).then(JSON.parse),sf.length?raw(sf.at(-1).path,fresh):Promise.resolve(null),gf?raw(gf.path,fresh):Promise.resolve(null),loadProjectionData(projectionFiles,day)]);
   const splitData=splitText?JSON.parse(splitText):null,gm=gregMap(gregText),prior=new Map(events(baseline).map(e=>[String(e.event_id),e]));
-  const projectionData=projectionText?JSON.parse(projectionText):null;
   const spreads=await resolveSpreads(latest,baseline,s,splitData,day);
   if(requestId!==reportRequest)return false;
   loadRankedWatch(latest,day,spreads,projectionData);
