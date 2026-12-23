@@ -1,0 +1,177 @@
+{
+  "collected_at_central": "2026-12-23T13:02:46.115051-06:00",
+  "source": "https://dknetwork.draftkings.com/draftkings-sportsbook-betting-splits/",
+  "sport_id": "92483",
+  "moneyline_games": 8,
+  "spread_games": 8,
+  "games": [
+    {
+      "away": "Georgetown",
+      "home": "UConn",
+      "moneyline": {
+        "away": "Georgetown",
+        "home": "UConn",
+        "line": "-940",
+        "handle_pct": 27,
+        "bets_pct": 80,
+        "difference": -53
+      },
+      "spread": {
+        "away": "Georgetown",
+        "home": "UConn",
+        "line": "-13.5",
+        "handle_pct": 47,
+        "bets_pct": 52,
+        "difference": -5
+      },
+      "status": "FAIL"
+    },
+    {
+      "away": "Idaho",
+      "home": "Arizona State",
+      "moneyline": {
+        "away": "Idaho",
+        "home": "Arizona State",
+        "line": "-4500",
+        "handle_pct": 28,
+        "bets_pct": 92,
+        "difference": -64
+      },
+      "spread": {
+        "away": "Idaho",
+        "home": "Arizona State",
+        "line": "-21.5",
+        "handle_pct": 61,
+        "bets_pct": 38,
+        "difference": 23
+      },
+      "status": "FAIL"
+    },
+    {
+      "away": "Marquette",
+      "home": "Butler",
+      "moneyline": {
+        "away": "Marquette",
+        "home": "Butler",
+        "line": "+303",
+        "handle_pct": 10,
+        "bets_pct": 12,
+        "difference": -2
+      },
+      "spread": {
+        "away": "Marquette",
+        "home": "Butler",
+        "line": "+8.5",
+        "handle_pct": 51,
+        "bets_pct": 67,
+        "difference": -16
+      },
+      "status": "FAIL"
+    },
+    {
+      "away": "New Mexico",
+      "home": "Boise State",
+      "moneyline": {
+        "away": "New Mexico",
+        "home": "Boise State",
+        "line": "+130",
+        "handle_pct": 18,
+        "bets_pct": 39,
+        "difference": -21
+      },
+      "spread": {
+        "away": "New Mexico",
+        "home": "Boise State",
+        "line": "+3.5",
+        "handle_pct": 61,
+        "bets_pct": 58,
+        "difference": 3
+      },
+      "status": "FAIL"
+    },
+    {
+      "away": "Ohio",
+      "home": "Robert Morris",
+      "moneyline": {
+        "away": "Ohio",
+        "home": "Robert Morris",
+        "line": "+222",
+        "handle_pct": 62,
+        "bets_pct": 7,
+        "difference": 55
+      },
+      "spread": {
+        "away": "Ohio",
+        "home": "Robert Morris",
+        "line": "+6.5",
+        "handle_pct": 7,
+        "bets_pct": 25,
+        "difference": -18
+      },
+      "status": "FAIL"
+    },
+    {
+      "away": "Santa Clara",
+      "home": "Oregon State",
+      "moneyline": {
+        "away": "Santa Clara",
+        "home": "Oregon State",
+        "line": "-149",
+        "handle_pct": 94,
+        "bets_pct": 77,
+        "difference": 17
+      },
+      "spread": {
+        "away": "Santa Clara",
+        "home": "Oregon State",
+        "line": "-2.5",
+        "handle_pct": 93,
+        "bets_pct": 79,
+        "difference": 14
+      },
+      "status": "PASS"
+    },
+    {
+      "away": "SE Louisiana",
+      "home": "Dayton",
+      "moneyline": {
+        "away": "SE Louisiana",
+        "home": "Dayton",
+        "line": "-1960",
+        "handle_pct": 41,
+        "bets_pct": 85,
+        "difference": -44
+      },
+      "spread": {
+        "away": "SE Louisiana",
+        "home": "Dayton",
+        "line": "-16.5",
+        "handle_pct": 99,
+        "bets_pct": 76,
+        "difference": 23
+      },
+      "status": "FAIL"
+    },
+    {
+      "away": "St. Johns",
+      "home": "Seton Hall",
+      "moneyline": {
+        "away": "St. Johns",
+        "home": "Seton Hall",
+        "line": "+278",
+        "handle_pct": 36,
+        "bets_pct": 17,
+        "difference": 19
+      },
+      "spread": {
+        "away": "St. Johns",
+        "home": "Seton Hall",
+        "line": "+7.5",
+        "handle_pct": 69,
+        "bets_pct": 64,
+        "difference": 5
+      },
+      "status": "PASS"
+    }
+  ]
+}
