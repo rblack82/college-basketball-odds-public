@@ -1,0 +1,93 @@
+{
+  "collected_at_central": "2026-12-23T17:12:57.746956-06:00",
+  "source": "https://dknetwork.draftkings.com/draftkings-sportsbook-betting-splits/",
+  "sport_id": "92483",
+  "moneyline_games": 4,
+  "spread_games": 4,
+  "games": [
+    {
+      "away": "Idaho",
+      "home": "Arizona State",
+      "moneyline": {
+        "away": "Idaho",
+        "home": "Arizona State",
+        "line": "-4500",
+        "handle_pct": 27,
+        "bets_pct": 89,
+        "difference": -62
+      },
+      "spread": {
+        "away": "Idaho",
+        "home": "Arizona State",
+        "line": "-21.5",
+        "handle_pct": 64,
+        "bets_pct": 50,
+        "difference": 14
+      },
+      "status": "FAIL"
+    },
+    {
+      "away": "Santa Clara",
+      "home": "Oregon State",
+      "moneyline": {
+        "away": "Santa Clara",
+        "home": "Oregon State",
+        "line": "-156",
+        "handle_pct": 82,
+        "bets_pct": 72,
+        "difference": 10
+      },
+      "spread": {
+        "away": "Santa Clara",
+        "home": "Oregon State",
+        "line": "-2.5",
+        "handle_pct": 76,
+        "bets_pct": 81,
+        "difference": -5
+      },
+      "status": "FAIL"
+    },
+    {
+      "away": "SE Louisiana",
+      "home": "Dayton",
+      "moneyline": {
+        "away": "SE Louisiana",
+        "home": "Dayton",
+        "line": "-1960",
+        "handle_pct": 15,
+        "bets_pct": 78,
+        "difference": -63
+      },
+      "spread": {
+        "away": "SE Louisiana",
+        "home": "Dayton",
+        "line": "-16.5",
+        "handle_pct": 54,
+        "bets_pct": 68,
+        "difference": -14
+      },
+      "status": "FAIL"
+    },
+    {
+      "away": "St. Johns",
+      "home": "Seton Hall",
+      "moneyline": {
+        "away": "St. Johns",
+        "home": "Seton Hall",
+        "line": "+278",
+        "handle_pct": 32,
+        "bets_pct": 21,
+        "difference": 11
+      },
+      "spread": {
+        "away": "St. Johns",
+        "home": "Seton Hall",
+        "line": "+7.5",
+        "handle_pct": 60,
+        "bets_pct": 50,
+        "difference": 10
+      },
+      "status": "PASS"
+    }
+  ]
+}
