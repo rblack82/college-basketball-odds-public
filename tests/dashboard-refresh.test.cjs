@@ -87,3 +87,35 @@ test("December 22 team aliases resolve D1 roster, Greg and DK splits",()=>{
   const splits=[{away:"Mississippi Valley",home:"Ohio State",moneyline:null,spread:{bets_pct:0,handle_pct:0}}];
   assert.equal(findSplit(event("Mississippi Valley State","Ohio State"),splits),splits[0]);
 });
+
+test("Connecticut and UConn resolve Greg's line",()=>{
+  const start=html.indexOf("const alias=");
+  const end=html.indexOf("function neutralSiteLabel(",start);
+  const ctx=vm.createContext({});
+  vm.runInContext(html.slice(start,end),ctx);
+  const {teamKey,gregMap}=vm.runInContext("({teamKey,gregMap})",ctx);
+  assert.equal(teamKey("Connecticut"),teamKey("UConn"));
+  const greg=gregMap("Rotation #,Team,Greg's Line\n704,Connecticut,-16.5");
+  assert.equal(greg.get(teamKey("UConn")),-16.5);
+});
+
+test("stale daily projection alias recovers from newer immutable snapshot",async()=>{
+  const start=html.indexOf("async function loadProjectionData(");
+  const end=html.indexOf("let reportRequest=0;",start);
+  assert.ok(start>=0&&end>start);
+  const day="2026-12-23", old={date:day,generated_at_utc:day+"T11:16:20.588Z",torvik:[],haslam:[{}]},
+    current={date:day,generated_at_utc:day+"T11:52:51.703Z",torvik:[{}],haslam:[{}]};
+  let canonical=old;
+  const paths=[];
+  const ctx=vm.createContext({raw:async(path,fresh)=>{assert.equal(fresh,true);paths.push(path);return JSON.stringify(path==="projections.json"?canonical:current)}});
+  vm.runInContext(html.slice(start,end),ctx);
+  const loadProjectionData=vm.runInContext("loadProjectionData",ctx);
+  const files=[{name:"projections.json",path:"projections.json"},{name:"20261223T115251Z.json",path:"snapshot"}];
+  assert.equal((await loadProjectionData(files,day)).torvik.length,1);
+  assert.deepEqual(paths,["projections.json","snapshot"]);
+  paths.length=0;canonical=current;
+  assert.equal((await loadProjectionData(files,day)).torvik.length,1);
+  assert.deepEqual(paths,["projections.json"]);
+  canonical={...current,generated_at_utc:day+"T12:00:00Z",torvik:[{},{}],torvik_source:"manual"};
+  assert.equal((await loadProjectionData(files,day)).torvik.length,2);
+});
