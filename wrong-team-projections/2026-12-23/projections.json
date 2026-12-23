@@ -1,10 +1,92 @@
 {
   "date": "2026-12-23",
-  "generated_at_utc": "2026-12-23T11:16:20.588Z",
-  "torvik": [],
-  "torvik_retrieved_at_utc": null,
-  "torvik_source": null,
-  "torvik_collection_status": "unavailable",
+  "generated_at_utc": "2026-12-23T11:52:51.703Z",
+  "torvik": [
+    {
+      "date": "2026-12-23",
+      "away": "Southeastern Louisiana",
+      "home": "Dayton",
+      "neutral": false,
+      "projected_favorite": "Dayton",
+      "home_margin": 14.9,
+      "win_probability": 0.91
+    },
+    {
+      "date": "2026-12-23",
+      "away": "Georgetown",
+      "home": "Connecticut",
+      "neutral": false,
+      "projected_favorite": "Connecticut",
+      "home_margin": 13,
+      "win_probability": 0.88
+    },
+    {
+      "date": "2026-12-23",
+      "away": "Marquette",
+      "home": "Butler",
+      "neutral": false,
+      "projected_favorite": "Marquette",
+      "home_margin": -9.1,
+      "win_probability": 0.82
+    },
+    {
+      "date": "2026-12-23",
+      "away": "St. John's",
+      "home": "Seton Hall",
+      "neutral": false,
+      "projected_favorite": "St. John's",
+      "home_margin": -5.2,
+      "win_probability": 0.7
+    },
+    {
+      "date": "2026-12-23",
+      "away": "Idaho",
+      "home": "Arizona St.",
+      "neutral": false,
+      "projected_favorite": "Arizona St.",
+      "home_margin": 16.2,
+      "win_probability": 0.93
+    },
+    {
+      "date": "2026-12-23",
+      "away": "Boise St.",
+      "home": "New Mexico",
+      "neutral": true,
+      "projected_favorite": "New Mexico",
+      "home_margin": 0.2,
+      "win_probability": 0.51
+    },
+    {
+      "date": "2026-12-23",
+      "away": "Oregon St.",
+      "home": "Santa Clara",
+      "neutral": true,
+      "projected_favorite": "Oregon St.",
+      "home_margin": -0.2,
+      "win_probability": 0.51
+    },
+    {
+      "date": "2026-12-23",
+      "away": "Ohio",
+      "home": "Robert Morris",
+      "neutral": false,
+      "projected_favorite": "Ohio",
+      "home_margin": -3.2,
+      "win_probability": 0.62
+    },
+    {
+      "date": "2026-12-23",
+      "away": "NJIT",
+      "home": "Wagner",
+      "neutral": false,
+      "projected_favorite": "Wagner",
+      "home_margin": 1.7,
+      "win_probability": 0.57
+    }
+  ],
+  "torvik_retrieved_at_utc": "2026-12-23T11:52:50.945Z",
+  "torvik_source": "automated",
+  "torvik_collection_status": "fresh",
   "haslam": [
     {
       "date": "2026-12-23",
@@ -88,7 +170,7 @@
       "home_margin": 4.06
     }
   ],
-  "haslam_retrieved_at_utc": "2026-12-23T11:16:14.861Z",
+  "haslam_retrieved_at_utc": "2026-12-23T11:52:51.675Z",
   "haslam_source": "automated",
   "haslam_collection_status": "fresh"
 }
