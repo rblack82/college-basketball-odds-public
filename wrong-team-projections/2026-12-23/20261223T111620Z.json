@@ -1,0 +1,94 @@
+{
+  "date": "2026-12-23",
+  "generated_at_utc": "2026-12-23T11:16:20.588Z",
+  "torvik": [],
+  "torvik_retrieved_at_utc": null,
+  "torvik_source": null,
+  "torvik_collection_status": "unavailable",
+  "haslam": [
+    {
+      "date": "2026-12-23",
+      "away": "Georgetown",
+      "home": "UConn",
+      "neutral": false,
+      "away_score": 66.08,
+      "home_score": 85.72,
+      "home_margin": 19.64
+    },
+    {
+      "date": "2026-12-23",
+      "away": "Marquette",
+      "home": "Butler",
+      "neutral": false,
+      "away_score": 76.02,
+      "home_score": 65.02,
+      "home_margin": -11
+    },
+    {
+      "date": "2026-12-23",
+      "away": "St. John's",
+      "home": "Seton Hall",
+      "neutral": false,
+      "away_score": 73.79,
+      "home_score": 65.59,
+      "home_margin": -8.19
+    },
+    {
+      "date": "2026-12-23",
+      "away": "Idaho",
+      "home": "Arizona State",
+      "neutral": false,
+      "away_score": 63.35,
+      "home_score": 80.26,
+      "home_margin": 16.91
+    },
+    {
+      "date": "2026-12-23",
+      "away": "New Mexico",
+      "home": "Boise State",
+      "neutral": true,
+      "away_score": 80.97,
+      "home_score": 80.42,
+      "home_margin": -0.55
+    },
+    {
+      "date": "2026-12-23",
+      "away": "Santa Clara",
+      "home": "Oregon State",
+      "neutral": true,
+      "away_score": 83.42,
+      "home_score": 83.94,
+      "home_margin": 0.53
+    },
+    {
+      "date": "2026-12-23",
+      "away": "SE Louisiana",
+      "home": "Dayton",
+      "neutral": false,
+      "away_score": 64.38,
+      "home_score": 75.99,
+      "home_margin": 11.6
+    },
+    {
+      "date": "2026-12-23",
+      "away": "Ohio",
+      "home": "Robert Morris",
+      "neutral": false,
+      "away_score": 76.64,
+      "home_score": 66.22,
+      "home_margin": -10.43
+    },
+    {
+      "date": "2026-12-23",
+      "away": "NJIT",
+      "home": "Wagner",
+      "neutral": false,
+      "away_score": 60.03,
+      "home_score": 64.09,
+      "home_margin": 4.06
+    }
+  ],
+  "haslam_retrieved_at_utc": "2026-12-23T11:16:14.861Z",
+  "haslam_source": "automated",
+  "haslam_collection_status": "fresh"
+}
