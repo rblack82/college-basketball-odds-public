@@ -1,0 +1,198 @@
+{
+  "collected_at_central": "2026-12-23T05:16:13.174077-06:00",
+  "source": "https://dknetwork.draftkings.com/draftkings-sportsbook-betting-splits/",
+  "sport_id": "92483",
+  "moneyline_games": 9,
+  "spread_games": 9,
+  "games": [
+    {
+      "away": "Georgetown",
+      "home": "UConn",
+      "moneyline": {
+        "away": "Georgetown",
+        "home": "UConn",
+        "line": "-1420",
+        "handle_pct": 19,
+        "bets_pct": 76,
+        "difference": -57
+      },
+      "spread": {
+        "away": "Georgetown",
+        "home": "UConn",
+        "line": "-15.5",
+        "handle_pct": 74,
+        "bets_pct": 59,
+        "difference": 15
+      },
+      "status": "FAIL"
+    },
+    {
+      "away": "Idaho",
+      "home": "Arizona State",
+      "moneyline": {
+        "away": "Idaho",
+        "home": "Arizona State",
+        "line": "-4500",
+        "handle_pct": 100,
+        "bets_pct": 100,
+        "difference": 0
+      },
+      "spread": {
+        "away": "Idaho",
+        "home": "Arizona State",
+        "line": "-21.5",
+        "handle_pct": 2,
+        "bets_pct": 40,
+        "difference": -38
+      },
+      "status": "FAIL"
+    },
+    {
+      "away": "Marquette",
+      "home": "Butler",
+      "moneyline": {
+        "away": "Marquette",
+        "home": "Butler",
+        "line": "+268",
+        "handle_pct": 13,
+        "bets_pct": 16,
+        "difference": -3
+      },
+      "spread": {
+        "away": "Marquette",
+        "home": "Butler",
+        "line": "+8.5",
+        "handle_pct": 95,
+        "bets_pct": 85,
+        "difference": 10
+      },
+      "status": "FAIL"
+    },
+    {
+      "away": "New Mexico",
+      "home": "Boise State",
+      "moneyline": {
+        "away": "New Mexico",
+        "home": "Boise State",
+        "line": "+124",
+        "handle_pct": 17,
+        "bets_pct": 36,
+        "difference": -19
+      },
+      "spread": {
+        "away": "New Mexico",
+        "home": "Boise State",
+        "line": "+2.5",
+        "handle_pct": 2,
+        "bets_pct": 58,
+        "difference": -56
+      },
+      "status": "FAIL"
+    },
+    {
+      "away": "NJIT",
+      "home": "Wagner",
+      "moneyline": {
+        "away": "NJIT",
+        "home": "Wagner",
+        "line": "-154",
+        "handle_pct": 89,
+        "bets_pct": 87,
+        "difference": 2
+      },
+      "spread": {
+        "away": "NJIT",
+        "home": "Wagner",
+        "line": "-2.5",
+        "handle_pct": 97,
+        "bets_pct": 58,
+        "difference": 39
+      },
+      "status": "PASS"
+    },
+    {
+      "away": "Ohio",
+      "home": "Robert Morris",
+      "moneyline": {
+        "away": "Ohio",
+        "home": "Robert Morris",
+        "line": "+208",
+        "handle_pct": 98,
+        "bets_pct": 20,
+        "difference": 78
+      },
+      "spread": {
+        "away": "Ohio",
+        "home": "Robert Morris",
+        "line": "+5.5",
+        "handle_pct": 3,
+        "bets_pct": 18,
+        "difference": -15
+      },
+      "status": "FAIL"
+    },
+    {
+      "away": "Santa Clara",
+      "home": "Oregon State",
+      "moneyline": {
+        "away": "Santa Clara",
+        "home": "Oregon State",
+        "line": "-139",
+        "handle_pct": 99,
+        "bets_pct": 73,
+        "difference": 26
+      },
+      "spread": {
+        "away": "Santa Clara",
+        "home": "Oregon State",
+        "line": "-2.5",
+        "handle_pct": 12,
+        "bets_pct": 20,
+        "difference": -8
+      },
+      "status": "FAIL"
+    },
+    {
+      "away": "SE Louisiana",
+      "home": "Dayton",
+      "moneyline": {
+        "away": "SE Louisiana",
+        "home": "Dayton",
+        "line": "-2100",
+        "handle_pct": 88,
+        "bets_pct": 80,
+        "difference": 8
+      },
+      "spread": {
+        "away": "SE Louisiana",
+        "home": "Dayton",
+        "line": "-17.5",
+        "handle_pct": 89,
+        "bets_pct": 83,
+        "difference": 6
+      },
+      "status": "PASS"
+    },
+    {
+      "away": "St. Johns",
+      "home": "Seton Hall",
+      "moneyline": {
+        "away": "St. Johns",
+        "home": "Seton Hall",
+        "line": "+271",
+        "handle_pct": 56,
+        "bets_pct": 15,
+        "difference": 41
+      },
+      "spread": {
+        "away": "St. Johns",
+        "home": "Seton Hall",
+        "line": "+8.5",
+        "handle_pct": 98,
+        "bets_pct": 80,
+        "difference": 18
+      },
+      "status": "PASS"
+    }
+  ]
+}
