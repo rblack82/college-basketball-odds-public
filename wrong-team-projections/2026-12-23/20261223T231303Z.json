@@ -1,0 +1,176 @@
+{
+  "date": "2026-12-23",
+  "generated_at_utc": "2026-12-23T23:13:03.506Z",
+  "torvik": [
+    {
+      "date": "2026-12-23",
+      "away": "Southeastern Louisiana",
+      "home": "Dayton",
+      "neutral": false,
+      "projected_favorite": "Dayton",
+      "home_margin": 14.9,
+      "win_probability": 0.91
+    },
+    {
+      "date": "2026-12-23",
+      "away": "Georgetown",
+      "home": "Connecticut",
+      "neutral": false,
+      "projected_favorite": "Connecticut",
+      "home_margin": 13,
+      "win_probability": 0.88
+    },
+    {
+      "date": "2026-12-23",
+      "away": "Marquette",
+      "home": "Butler",
+      "neutral": false,
+      "projected_favorite": "Marquette",
+      "home_margin": -9.1,
+      "win_probability": 0.82
+    },
+    {
+      "date": "2026-12-23",
+      "away": "St. John's",
+      "home": "Seton Hall",
+      "neutral": false,
+      "projected_favorite": "St. John's",
+      "home_margin": -5.2,
+      "win_probability": 0.7
+    },
+    {
+      "date": "2026-12-23",
+      "away": "Idaho",
+      "home": "Arizona St.",
+      "neutral": false,
+      "projected_favorite": "Arizona St.",
+      "home_margin": 16.2,
+      "win_probability": 0.93
+    },
+    {
+      "date": "2026-12-23",
+      "away": "Boise St.",
+      "home": "New Mexico",
+      "neutral": true,
+      "projected_favorite": "New Mexico",
+      "home_margin": 0.2,
+      "win_probability": 0.51
+    },
+    {
+      "date": "2026-12-23",
+      "away": "Oregon St.",
+      "home": "Santa Clara",
+      "neutral": true,
+      "projected_favorite": "Oregon St.",
+      "home_margin": -0.2,
+      "win_probability": 0.51
+    },
+    {
+      "date": "2026-12-23",
+      "away": "Ohio",
+      "home": "Robert Morris",
+      "neutral": false,
+      "projected_favorite": "Ohio",
+      "home_margin": -3.2,
+      "win_probability": 0.62
+    },
+    {
+      "date": "2026-12-23",
+      "away": "NJIT",
+      "home": "Wagner",
+      "neutral": false,
+      "projected_favorite": "Wagner",
+      "home_margin": 1.7,
+      "win_probability": 0.57
+    }
+  ],
+  "torvik_retrieved_at_utc": "2026-12-23T11:52:50.945Z",
+  "torvik_source": "automated",
+  "torvik_collection_status": "retained",
+  "haslam": [
+    {
+      "date": "2026-12-23",
+      "away": "Marquette",
+      "home": "Butler",
+      "neutral": false,
+      "away_score": 76.56,
+      "home_score": 64.99,
+      "home_margin": -11.57
+    },
+    {
+      "date": "2026-12-23",
+      "away": "Georgetown",
+      "home": "UConn",
+      "neutral": false,
+      "away_score": 66.47,
+      "home_score": 85.79,
+      "home_margin": 19.32
+    },
+    {
+      "date": "2026-12-23",
+      "away": "St. John's",
+      "home": "Seton Hall",
+      "neutral": false,
+      "away_score": 73.69,
+      "home_score": 65.77,
+      "home_margin": -7.93
+    },
+    {
+      "date": "2026-12-23",
+      "away": "Idaho",
+      "home": "Arizona State",
+      "neutral": false,
+      "away_score": 63.28,
+      "home_score": 79.93,
+      "home_margin": 16.65
+    },
+    {
+      "date": "2026-12-23",
+      "away": "New Mexico",
+      "home": "Boise State",
+      "neutral": true,
+      "away_score": 80.96,
+      "home_score": 80.72,
+      "home_margin": -0.24
+    },
+    {
+      "date": "2026-12-23",
+      "away": "Santa Clara",
+      "home": "Oregon State",
+      "neutral": true,
+      "away_score": 83.67,
+      "home_score": 83.98,
+      "home_margin": 0.3
+    },
+    {
+      "date": "2026-12-23",
+      "away": "SE Louisiana",
+      "home": "Dayton",
+      "neutral": false,
+      "away_score": 64.33,
+      "home_score": 76.12,
+      "home_margin": 11.79
+    },
+    {
+      "date": "2026-12-23",
+      "away": "Ohio",
+      "home": "Robert Morris",
+      "neutral": false,
+      "away_score": 76.62,
+      "home_score": 66.3,
+      "home_margin": -10.32
+    },
+    {
+      "date": "2026-12-23",
+      "away": "NJIT",
+      "home": "Wagner",
+      "neutral": false,
+      "away_score": 60.19,
+      "home_score": 64.1,
+      "home_margin": 3.91
+    }
+  ],
+  "haslam_retrieved_at_utc": "2026-12-23T23:12:57.354Z",
+  "haslam_source": "automated",
+  "haslam_collection_status": "fresh"
+}
