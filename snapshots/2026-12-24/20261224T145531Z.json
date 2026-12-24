@@ -1,0 +1,860 @@
+{
+  "retrieved_at_utc": "2026-12-24T14:55:31.972205+00:00",
+  "retrieved_at_central": "2026-12-24T08:55:31.972205-06:00",
+  "target_central_date": "2026-12-24",
+  "sport": "NCAA men's basketball",
+  "sport_id": 5,
+  "sportsbook": "DraftKings",
+  "affiliate_id": 19,
+  "results": [
+    {
+      "api_date": "2026-12-24",
+      "response": {
+        "meta": {
+          "delta_last_id": "11328500906"
+        },
+        "events": [
+          {
+            "event_id": "2736c72a53a63c347d8ced7fd966247f",
+            "event_uuid": "11f1-fe8d-b4a8c800-852b-19b423656eee",
+            "sport_id": 5,
+            "event_date": "2026-12-24T00:00:00Z",
+            "score": {
+              "event_id": "2736c72a53a63c347d8ced7fd966247f",
+              "event_status": "STATUS_FINAL",
+              "team_id_away": 10587,
+              "team_id_home": 290,
+              "winner_away": 0,
+              "winner_home": 1,
+              "score_away": 60,
+              "score_home": 105,
+              "score_away_by_period": [
+                29,
+                31
+              ],
+              "score_home_by_period": [
+                54,
+                51
+              ],
+              "venue_name": "Cam Henderson Center",
+              "venue_location": "Huntington, WV",
+              "game_clock": 0,
+              "display_clock": "0.00",
+              "game_period": 2,
+              "is_clock_running": false,
+              "broadcast": "ESPN+",
+              "event_status_detail": "Final",
+              "updated_at": "2026-12-24T01:56:46Z"
+            },
+            "live_game_state": {
+              "event_id": "2736c72a53a63c347d8ced7fd966247f",
+              "sport_id": 5,
+              "sport": "ncaab",
+              "period": 2,
+              "display_clock": "0:00",
+              "clock_seconds": 0,
+              "clock_running": false,
+              "clock_as_of": "2026-12-24T01:56:46.332782Z",
+              "last_play": {
+                "play_id": 14386323,
+                "sequence": 516,
+                "type": "end_game",
+                "description": "Final horn \u2014 game complete",
+                "display_clock": "0:00",
+                "scoring_play": false,
+                "occurred_at": "2026-12-24T01:56:14Z"
+              },
+              "updated_at": "2026-12-24T02:00:32Z",
+              "basketball": {
+                "possession_team_id": 290
+              }
+            },
+            "teams": [
+              {
+                "team_id": 10587,
+                "name": "WVU Tech",
+                "mascot": "Golden Bears",
+                "abbreviation": "WVUT",
+                "conference_id": 0,
+                "ranking": 99,
+                "record": "",
+                "is_away": true,
+                "is_home": false
+              },
+              {
+                "team_id": 290,
+                "name": "Marshall",
+                "mascot": "Thundering Herd",
+                "abbreviation": "MRSH",
+                "conference_id": 8,
+                "division_id": 2,
+                "ranking": 99,
+                "record": "8-6",
+                "is_away": false,
+                "is_home": true,
+                "conference": {
+                  "conference_id": 8,
+                  "division_id": 2,
+                  "sport_id": 5,
+                  "name": "Sun Belt Conference"
+                },
+                "division": {
+                  "division_id": 2,
+                  "sport_id": 5,
+                  "name": "NCAA Division I"
+                }
+              }
+            ],
+            "teams_normalized": [
+              {
+                "team_id": 10587,
+                "name": "WVU Tech",
+                "mascot": "Golden Bears",
+                "abbreviation": "WVUT",
+                "conference_id": 0,
+                "ranking": 99,
+                "record": "",
+                "is_away": true,
+                "is_home": false
+              },
+              {
+                "team_id": 290,
+                "name": "Marshall",
+                "mascot": "Thundering Herd",
+                "abbreviation": "MRSH",
+                "conference_id": 8,
+                "division_id": 2,
+                "ranking": 99,
+                "record": "8-6",
+                "is_away": false,
+                "is_home": true,
+                "conference": {
+                  "conference_id": 8,
+                  "division_id": 2,
+                  "sport_id": 5,
+                  "name": "Sun Belt Conference"
+                },
+                "division": {
+                  "division_id": 2,
+                  "sport_id": 5,
+                  "name": "NCAA Division I"
+                }
+              }
+            ],
+            "schedule": {
+              "league_name": "NCAA Men's Basketball",
+              "conference_competition": false,
+              "season_type": "Regular Season",
+              "season_year": 2027,
+              "event_name": "WVU Tech at Marshall - 2026-12-24T00:00:00Z",
+              "attendance": "3850"
+            },
+            "markets": []
+          },
+          {
+            "event_id": "ba6960a7f2c63c022ac161e621dcf52c",
+            "event_uuid": "11f1-fe8d-b4a8c800-801c-f86e028fb6a0",
+            "sport_id": 5,
+            "event_date": "2026-12-24T00:00:00Z",
+            "rotation_number_away": 1280,
+            "rotation_number_home": 1281,
+            "score": {
+              "event_id": "ba6960a7f2c63c022ac161e621dcf52c",
+              "event_status": "STATUS_FINAL",
+              "team_id_away": 1571,
+              "team_id_home": 1426,
+              "winner_away": 0,
+              "winner_home": 1,
+              "score_away": 54,
+              "score_home": 71,
+              "score_away_by_period": [
+                28,
+                26
+              ],
+              "score_home_by_period": [
+                35,
+                36
+              ],
+              "venue_name": "UD Arena",
+              "venue_location": "Dayton, OH",
+              "game_clock": 0,
+              "display_clock": "0.00",
+              "game_period": 2,
+              "is_clock_running": false,
+              "broadcast": "ESPN+",
+              "event_status_detail": "Final",
+              "updated_at": "2026-12-24T01:53:10Z"
+            },
+            "live_game_state": {
+              "event_id": "ba6960a7f2c63c022ac161e621dcf52c",
+              "sport_id": 5,
+              "sport": "ncaab",
+              "period": 2,
+              "display_clock": "0.00",
+              "clock_seconds": 0,
+              "clock_running": false,
+              "clock_as_of": "2026-12-24T01:51:28.762335Z",
+              "last_play": {
+                "play_id": 14386505,
+                "sequence": 726,
+                "type": "end_game",
+                "description": "Final horn \u2014 game complete",
+                "display_clock": "0:00",
+                "scoring_play": false,
+                "occurred_at": "2026-12-24T01:54:44Z"
+              },
+              "updated_at": "2026-12-24T02:10:36Z",
+              "basketball": {
+                "possession_team_id": 1426
+              }
+            },
+            "teams": [
+              {
+                "team_id": 1571,
+                "name": "SE Louisiana",
+                "mascot": "Lions",
+                "abbreviation": "SELA",
+                "conference_id": 9,
+                "division_id": 2,
+                "ranking": 99,
+                "record": "6-9",
+                "is_away": true,
+                "is_home": false,
+                "conference": {
+                  "conference_id": 9,
+                  "division_id": 2,
+                  "sport_id": 5,
+                  "name": "Southland Conference"
+                },
+                "division": {
+                  "division_id": 2,
+                  "sport_id": 5,
+                  "name": "NCAA Division I"
+                }
+              },
+              {
+                "team_id": 1426,
+                "name": "Dayton",
+                "mascot": "Flyers",
+                "abbreviation": "DAY",
+                "conference_id": 17,
+                "division_id": 2,
+                "ranking": 99,
+                "record": "7-7",
+                "is_away": false,
+                "is_home": true,
+                "conference": {
+                  "conference_id": 17,
+                  "division_id": 2,
+                  "sport_id": 5,
+                  "name": "Atlantic 10 Conference"
+                },
+                "division": {
+                  "division_id": 2,
+                  "sport_id": 5,
+                  "name": "NCAA Division I"
+                }
+              }
+            ],
+            "teams_normalized": [
+              {
+                "team_id": 1571,
+                "name": "SE Louisiana",
+                "mascot": "Lions",
+                "abbreviation": "SELA",
+                "conference_id": 9,
+                "division_id": 2,
+                "ranking": 99,
+                "record": "6-9",
+                "is_away": true,
+                "is_home": false,
+                "conference": {
+                  "conference_id": 9,
+                  "division_id": 2,
+                  "sport_id": 5,
+                  "name": "Southland Conference"
+                },
+                "division": {
+                  "division_id": 2,
+                  "sport_id": 5,
+                  "name": "NCAA Division I"
+                }
+              },
+              {
+                "team_id": 1426,
+                "name": "Dayton",
+                "mascot": "Flyers",
+                "abbreviation": "DAY",
+                "conference_id": 17,
+                "division_id": 2,
+                "ranking": 99,
+                "record": "7-7",
+                "is_away": false,
+                "is_home": true,
+                "conference": {
+                  "conference_id": 17,
+                  "division_id": 2,
+                  "sport_id": 5,
+                  "name": "Atlantic 10 Conference"
+                },
+                "division": {
+                  "division_id": 2,
+                  "sport_id": 5,
+                  "name": "NCAA Division I"
+                }
+              }
+            ],
+            "schedule": {
+              "league_name": "NCAA Men's Basketball",
+              "conference_competition": false,
+              "season_type": "Regular Season",
+              "season_year": 2027,
+              "event_name": "SE Louisiana at Dayton - 2026-12-24T00:00:00Z",
+              "attendance": "13407"
+            },
+            "markets": [],
+            "affiliate_source_ids": {
+              "35": "4db1d344-c41d-4070-a83e-0a3159993cc3",
+              "36": "1028713720",
+              "39": "11777848",
+              "18": "212941801",
+              "21": "1028713720",
+              "25": "26DEC23SELADAY",
+              "26": "cbb-selou-day-2026-12-23",
+              "27": "206690196",
+              "28": "1465012188013003143",
+              "29": "1704880073",
+              "30": "01a295ee-5bed-7e21-a67f-8db7b3d17d1e",
+              "2": "35050411",
+              "3": "1642313555",
+              "16": "35201521771100002",
+              "31": "366143",
+              "32": "639145",
+              "33": "212941801",
+              "37": "e1298ce1-5b9d-4e20-bca4-cb943e3b4163",
+              "7": "EF3BD6E2-7B06-484C-96C1-908DC1AB6DAE",
+              "19": "87793890",
+              "24": "44cdb96b-0e91-4119-89b4-968142a6ae94",
+              "38": "172352",
+              "9": "EF3BD6E2-7B06-484C-96C1-908DC1AB6DAE",
+              "14": "6b2b969b885a0dd0da1830fd",
+              "22": "20207989",
+              "23": "36464515",
+              "34": "212941801"
+            },
+            "affiliate_deep_links": {
+              "38": "https://app.onyxodds.com/predictions/game/172352",
+              "24": "https://sportsbook.thescore.bet/sport/basketball/organization/united-states/competition/ncaab/event/44cdb96b-0e91-4119-89b4-968142a6ae94",
+              "30": "https://novig.com/event-markets/01a295ee-5bed-7e21-a67f-8db7b3d17d1e",
+              "35": "https://sportsbook.caesars.com/us/co/bet/basketball/4db1d344-c41d-4070-a83e-0a3159993cc3/southeastern-louisiana-lions-at-dayton-flyers",
+              "39": "https://fanaticsmarkets.com/sports/basketball/cbb-m/dayton-flyers-vs-southeastern-louisiana-lions",
+              "22": "https://sports.nj.betmgm.com/en/sports/events/20207989",
+              "19": "https://sportsbook.draftkings.com/event/se-louisiana-%40-dayton/35241328",
+              "2": "https://www.bovada.lv/sports/basketball/college-basketball/se-louisiana-dayton-202612231900",
+              "23": "https://sportsbook.fanduel.com/basketball/ncaa-basketball-mens-games/se-louisiana-@-dayton-36464515",
+              "28": "https://app.hardrock.bet/competition/ncaam/1465012188013003143",
+              "33": "https://bet105.ag/",
+              "34": "https://ppm.heritage.linepros.com/live/#!/event/212941801",
+              "16": "https://www.matchbook.com/events/35201521771100002",
+              "14": "https://sports.everygame.eu/",
+              "32": "https://www.circasports.com/",
+              "7": "https://www.bookmaker.eu/",
+              "36": "https://www.betrivers.com/?page=sportsbook#event/1028713720",
+              "29": "https://www.prophetx.co/event/1704880073",
+              "9": "https://sportsbook.betcris.com/",
+              "26": "https://polymarket.com/event/cbb-selou-day-2026-12-23",
+              "37": "https://www.gemini.com/predictions/NCAAM-2612240000-SELA-DAY-M",
+              "18": "https://landings.youwager.lv/partners/landing-a/index.shtml?affid=THERUNDOWN&A=41782&B=0&T=I&source=TheRunDown_RunDownLP",
+              "21": "https://www.unibet.com/",
+              "31": "https://polymarket.us/event/cbb-selou-day-2026-12-23",
+              "25": "https://kalshi.com/markets/kxncaambgame/kxncaambgame-26dec23seladay",
+              "3": "https://www.pinnacle.com/en/basketball/ncaa/se-louisiana-vs-dayton/1642313555/"
+            },
+            "affiliate_deep_link_types": {
+              "33": "catalog",
+              "7": "catalog",
+              "18": "catalog",
+              "32": "catalog",
+              "21": "catalog",
+              "14": "catalog",
+              "9": "catalog"
+            }
+          },
+          {
+            "event_id": "8aa792e60cc65ba09dbeb6aaa8518957",
+            "event_uuid": "11f1-fe8d-b4a8c800-8b34-3c64455c6f48",
+            "sport_id": 5,
+            "event_date": "2026-12-24T01:00:00Z",
+            "rotation_number_away": 713,
+            "rotation_number_home": 714,
+            "score": {
+              "event_id": "8aa792e60cc65ba09dbeb6aaa8518957",
+              "event_status": "STATUS_FINAL",
+              "team_id_away": 1678,
+              "team_id_home": 1657,
+              "winner_away": 1,
+              "winner_home": 0,
+              "score_away": 75,
+              "score_home": 68,
+              "score_away_by_period": [
+                47,
+                28
+              ],
+              "score_home_by_period": [
+                32,
+                36
+              ],
+              "venue_name": "Prudential Center",
+              "venue_location": "Newark, NJ",
+              "game_clock": 0,
+              "display_clock": "0.00",
+              "game_period": 2,
+              "is_clock_running": false,
+              "broadcast": "FS1",
+              "event_status_detail": "Final",
+              "updated_at": "2026-12-24T03:30:04Z"
+            },
+            "live_game_state": {
+              "event_id": "8aa792e60cc65ba09dbeb6aaa8518957",
+              "sport_id": 5,
+              "sport": "ncaab",
+              "period": 2,
+              "display_clock": "0:00",
+              "clock_seconds": 0,
+              "clock_running": false,
+              "clock_as_of": "2026-12-24T03:30:04.23689Z",
+              "last_play": {
+                "play_id": 14389976,
+                "sequence": 486,
+                "type": "end_game",
+                "description": "Final horn \u2014 game complete",
+                "display_clock": "0:00",
+                "scoring_play": false,
+                "occurred_at": "2026-12-24T03:29:51Z"
+              },
+              "updated_at": "2026-12-24T03:30:06Z",
+              "basketball": {
+                "possession_team_id": 1678,
+                "home_timeouts": 1,
+                "away_timeouts": 0,
+                "home_in_bonus": true,
+                "away_in_bonus": true
+              }
+            },
+            "teams": [
+              {
+                "team_id": 1678,
+                "name": "St. John's",
+                "mascot": "Red Storm",
+                "abbreviation": "SJU",
+                "conference_id": 10,
+                "division_id": 2,
+                "ranking": 14,
+                "record": "12-2",
+                "is_away": true,
+                "is_home": false,
+                "conference": {
+                  "conference_id": 10,
+                  "division_id": 2,
+                  "sport_id": 5,
+                  "name": "Big East Conference"
+                },
+                "division": {
+                  "division_id": 2,
+                  "sport_id": 5,
+                  "name": "NCAA Division I"
+                }
+              },
+              {
+                "team_id": 1657,
+                "name": "Seton Hall",
+                "mascot": "Pirates",
+                "abbreviation": "HALL",
+                "conference_id": 10,
+                "division_id": 2,
+                "ranking": 99,
+                "record": "12-2",
+                "is_away": false,
+                "is_home": true,
+                "conference": {
+                  "conference_id": 10,
+                  "division_id": 2,
+                  "sport_id": 5,
+                  "name": "Big East Conference"
+                },
+                "division": {
+                  "division_id": 2,
+                  "sport_id": 5,
+                  "name": "NCAA Division I"
+                }
+              }
+            ],
+            "teams_normalized": [
+              {
+                "team_id": 1678,
+                "name": "St. John's",
+                "mascot": "Red Storm",
+                "abbreviation": "SJU",
+                "conference_id": 10,
+                "division_id": 2,
+                "ranking": 14,
+                "record": "12-2",
+                "is_away": true,
+                "is_home": false,
+                "conference": {
+                  "conference_id": 10,
+                  "division_id": 2,
+                  "sport_id": 5,
+                  "name": "Big East Conference"
+                },
+                "division": {
+                  "division_id": 2,
+                  "sport_id": 5,
+                  "name": "NCAA Division I"
+                }
+              },
+              {
+                "team_id": 1657,
+                "name": "Seton Hall",
+                "mascot": "Pirates",
+                "abbreviation": "HALL",
+                "conference_id": 10,
+                "division_id": 2,
+                "ranking": 99,
+                "record": "12-2",
+                "is_away": false,
+                "is_home": true,
+                "conference": {
+                  "conference_id": 10,
+                  "division_id": 2,
+                  "sport_id": 5,
+                  "name": "Big East Conference"
+                },
+                "division": {
+                  "division_id": 2,
+                  "sport_id": 5,
+                  "name": "NCAA Division I"
+                }
+              }
+            ],
+            "schedule": {
+              "league_name": "NCAA Men's Basketball",
+              "conference_competition": true,
+              "conference_name": "Big East Conference",
+              "season_type": "Regular Season",
+              "season_year": 2027,
+              "event_name": "St. John's at Seton Hall - 2026-12-24T01:00:00Z",
+              "attendance": "11153"
+            },
+            "markets": [],
+            "affiliate_source_ids": {
+              "37": "5f5faafd-c365-4469-8c81-a1bc2ca7d229",
+              "39": "11777852",
+              "3": "1642562294",
+              "9": "D8FFCF1E-EB9E-4049-862F-B69A41948F8B",
+              "27": "206690193",
+              "29": "1704879824",
+              "38": "172423",
+              "7": "D8FFCF1E-EB9E-4049-862F-B69A41948F8B",
+              "16": "35200394907100002",
+              "21": "1029138186",
+              "24": "b8cf00b5-a9b5-4eff-a262-e932f330b551",
+              "30": "01a29625-4785-73a1-8437-f0aa2efd72a0",
+              "33": "212958281",
+              "34": "212958281",
+              "14": "6b2b9da3885a0dd0da1888f3",
+              "18": "212958281",
+              "19": "87793892",
+              "25": "26DEC23SJUHALL",
+              "26": "cbb-stjohn-seton-2026-12-23",
+              "2": "35055024",
+              "23": "36464516",
+              "28": "6618893348879073676",
+              "31": "366145",
+              "32": "639143",
+              "35": "cb993fee-69e2-421f-8bb6-7620ab145411"
+            },
+            "affiliate_deep_links": {
+              "34": "https://ppm.heritage.linepros.com/live/#!/event/212958281",
+              "37": "https://www.gemini.com/predictions/NCAAM-2612240100-STJN-HALL-M",
+              "33": "https://bet105.ag/",
+              "32": "https://www.circasports.com/",
+              "31": "https://polymarket.us/event/cbb-stjohn-seton-2026-12-23",
+              "9": "https://sportsbook.betcris.com/",
+              "18": "https://landings.youwager.lv/partners/landing-a/index.shtml?affid=THERUNDOWN&A=41782&B=0&T=I&source=TheRunDown_RunDownLP",
+              "2": "https://www.bovada.lv/sports/basketball/college-basketball/st-john-s-14-seton-hall-202612232000",
+              "29": "https://www.prophetx.co/event/1704879824",
+              "14": "https://sports.everygame.eu/",
+              "38": "https://app.onyxodds.com/predictions/game/172423",
+              "25": "https://kalshi.com/markets/kxncaambgame/kxncaambgame-26dec23sjuhall",
+              "3": "https://www.pinnacle.com/en/basketball/ncaa/st-johns-vs-seton-hall/1642562294/",
+              "19": "https://sportsbook.draftkings.com/",
+              "7": "https://www.bookmaker.eu/",
+              "16": "https://www.matchbook.com/events/35200394907100002",
+              "24": "https://sportsbook.thescore.bet/sport/basketball/organization/united-states/competition/ncaab/event/b8cf00b5-a9b5-4eff-a262-e932f330b551",
+              "39": "https://fanaticsmarkets.com/sports/basketball/cbb-m/seton-hall-pirates-vs-st-johns-red-storm",
+              "30": "https://novig.com/event-markets/01a29625-4785-73a1-8437-f0aa2efd72a0",
+              "35": "https://sportsbook.caesars.com/us/co/bet/basketball/cb993fee-69e2-421f-8bb6-7620ab145411/st-johns-red-storm-at-seton-hall-pirates",
+              "23": "https://sportsbook.fanduel.com/basketball/ncaa-basketball-mens-games/st.-john's-@-seton-hall-36464516",
+              "28": "https://app.hardrock.bet/competition/ncaam/6618893348879073676",
+              "26": "https://polymarket.com/event/cbb-stjohn-seton-2026-12-23",
+              "21": "https://www.unibet.com/"
+            },
+            "affiliate_deep_link_types": {
+              "9": "catalog",
+              "33": "catalog",
+              "19": "catalog",
+              "7": "catalog",
+              "18": "catalog",
+              "32": "catalog",
+              "21": "catalog",
+              "14": "catalog"
+            }
+          },
+          {
+            "event_id": "f92f1737aac55178f1dfb47172190283",
+            "event_uuid": "11f1-fe8d-b4a8c800-8cdf-9c276c7efc4b",
+            "sport_id": 5,
+            "event_date": "2026-12-24T01:00:00Z",
+            "rotation_number_away": 711,
+            "rotation_number_home": 712,
+            "score": {
+              "event_id": "f92f1737aac55178f1dfb47172190283",
+              "event_status": "STATUS_FINAL",
+              "team_id_away": 276,
+              "team_id_home": 245,
+              "winner_away": 0,
+              "winner_home": 1,
+              "score_away": 60,
+              "score_home": 72,
+              "score_away_by_period": [
+                28,
+                32
+              ],
+              "score_home_by_period": [
+                26,
+                46
+              ],
+              "venue_name": "Desert Financial Arena",
+              "venue_location": "Tempe, AZ",
+              "game_clock": 0,
+              "display_clock": "0.00",
+              "game_period": 2,
+              "is_clock_running": false,
+              "broadcast": "ESPN+",
+              "event_status_detail": "Final",
+              "updated_at": "2026-12-24T03:04:17Z"
+            },
+            "live_game_state": {
+              "event_id": "f92f1737aac55178f1dfb47172190283",
+              "sport_id": 5,
+              "sport": "ncaab",
+              "period": 2,
+              "display_clock": "0:00",
+              "clock_seconds": 0,
+              "clock_running": false,
+              "clock_as_of": "2026-12-24T03:03:06.669139Z",
+              "last_play": {
+                "play_id": 14389445,
+                "sequence": 758,
+                "type": "end_game",
+                "description": "Final horn \u2014 game complete",
+                "display_clock": "0:00",
+                "scoring_play": false,
+                "occurred_at": "2026-12-24T03:04:20Z"
+              },
+              "updated_at": "2026-12-24T03:10:31Z",
+              "basketball": {
+                "possession_team_id": 245,
+                "home_timeouts": 2,
+                "away_timeouts": 2,
+                "home_in_bonus": true,
+                "away_in_bonus": true
+              }
+            },
+            "teams": [
+              {
+                "team_id": 276,
+                "name": "Idaho",
+                "mascot": "Vandals",
+                "abbreviation": "IDHO",
+                "conference_id": 32,
+                "division_id": 2,
+                "ranking": 99,
+                "record": "6-8",
+                "is_away": true,
+                "is_home": false,
+                "conference": {
+                  "conference_id": 32,
+                  "division_id": 2,
+                  "sport_id": 5,
+                  "name": "Big Sky Conference"
+                },
+                "division": {
+                  "division_id": 2,
+                  "sport_id": 5,
+                  "name": "NCAA Division I"
+                }
+              },
+              {
+                "team_id": 245,
+                "name": "Arizona State",
+                "mascot": "Sun Devils",
+                "abbreviation": "ARST",
+                "conference_id": 20,
+                "division_id": 2,
+                "ranking": 99,
+                "record": "10-3",
+                "is_away": false,
+                "is_home": true,
+                "conference": {
+                  "conference_id": 20,
+                  "division_id": 2,
+                  "sport_id": 5,
+                  "name": "Big 12 Conference"
+                },
+                "division": {
+                  "division_id": 2,
+                  "sport_id": 5,
+                  "name": "NCAA Division I"
+                }
+              }
+            ],
+            "teams_normalized": [
+              {
+                "team_id": 276,
+                "name": "Idaho",
+                "mascot": "Vandals",
+                "abbreviation": "IDHO",
+                "conference_id": 32,
+                "division_id": 2,
+                "ranking": 99,
+                "record": "6-8",
+                "is_away": true,
+                "is_home": false,
+                "conference": {
+                  "conference_id": 32,
+                  "division_id": 2,
+                  "sport_id": 5,
+                  "name": "Big Sky Conference"
+                },
+                "division": {
+                  "division_id": 2,
+                  "sport_id": 5,
+                  "name": "NCAA Division I"
+                }
+              },
+              {
+                "team_id": 245,
+                "name": "Arizona State",
+                "mascot": "Sun Devils",
+                "abbreviation": "ARST",
+                "conference_id": 20,
+                "division_id": 2,
+                "ranking": 99,
+                "record": "10-3",
+                "is_away": false,
+                "is_home": true,
+                "conference": {
+                  "conference_id": 20,
+                  "division_id": 2,
+                  "sport_id": 5,
+                  "name": "Big 12 Conference"
+                },
+                "division": {
+                  "division_id": 2,
+                  "sport_id": 5,
+                  "name": "NCAA Division I"
+                }
+              }
+            ],
+            "schedule": {
+              "league_name": "NCAA Men's Basketball",
+              "conference_competition": false,
+              "season_type": "Regular Season",
+              "season_year": 2027,
+              "event_name": "Idaho at Arizona State - 2026-12-24T01:00:00Z",
+              "attendance": "5315"
+            },
+            "markets": [],
+            "affiliate_source_ids": {
+              "9": "7E75E9E4-E71A-42BF-9B29-9ECCDBBFB0D3",
+              "19": "87793891",
+              "23": "36464517",
+              "28": "5141651098450395542",
+              "29": "1704880072",
+              "30": "01a29625-466f-72a1-ac63-61c1f05a34cb",
+              "32": "639142",
+              "34": "213711721",
+              "14": "6b2b9da3885a0dd0da1888f4",
+              "21": "1028969617",
+              "26": "cbb-idaho-arzst-2026-12-23",
+              "27": "206690189",
+              "31": "366147",
+              "37": "f6025868-6a3e-46ee-93c5-e6f50c868789",
+              "3": "1642562293",
+              "7": "7E75E9E4-E71A-42BF-9B29-9ECCDBBFB0D3",
+              "16": "35201527820200002",
+              "22": "20207990",
+              "33": "213711721",
+              "35": "95101c08-bd07-4e35-9bd1-699b12e34256",
+              "36": "1028969617",
+              "38": "172418",
+              "2": "35285205",
+              "18": "213711721",
+              "24": "ef4ad29a-1cb6-4909-bb5e-49d0630e8ca7",
+              "25": "26DEC23IDHOASU",
+              "39": "11777849"
+            },
+            "affiliate_deep_links": {
+              "22": "https://sports.nj.betmgm.com/en/sports/events/20207990",
+              "23": "https://sportsbook.fanduel.com/basketball/ncaa-basketball-mens-games/idaho-@-arizona-state-36464517",
+              "9": "https://sportsbook.betcris.com/",
+              "19": "https://sportsbook.draftkings.com/event/idaho-%40-arizona-state/35241329",
+              "26": "https://polymarket.com/event/cbb-idaho-arzst-2026-12-23",
+              "30": "https://novig.com/event-markets/01a29625-466f-72a1-ac63-61c1f05a34cb",
+              "2": "https://www.bovada.lv/sports/basketball/college-basketball/idaho-arizona-state-202612232000",
+              "38": "https://app.onyxodds.com/predictions/game/172418",
+              "7": "https://www.bookmaker.eu/",
+              "14": "https://sports.everygame.eu/",
+              "25": "https://kalshi.com/markets/kxncaambgame/kxncaambgame-26dec23idhoasu",
+              "32": "https://www.circasports.com/",
+              "3": "https://www.pinnacle.com/en/basketball/ncaa/idaho-vs-arizona-state/1642562293/",
+              "29": "https://www.prophetx.co/event/1704880072",
+              "34": "https://ppm.heritage.linepros.com/live/#!/event/213711721",
+              "39": "https://fanaticsmarkets.com/sports/basketball/cbb-m/idaho-vandals-vs-arizona-state-sun-devils",
+              "35": "https://sportsbook.caesars.com/us/co/bet/basketball/95101c08-bd07-4e35-9bd1-699b12e34256/idaho-vandals-at-arizona-state-sun-devils",
+              "18": "https://landings.youwager.lv/partners/landing-a/index.shtml?affid=THERUNDOWN&A=41782&B=0&T=I&source=TheRunDown_RunDownLP",
+              "31": "https://polymarket.us/event/cbb-idaho-arzst-2026-12-23",
+              "36": "https://www.betrivers.com/?page=sportsbook#event/1028969617",
+              "28": "https://app.hardrock.bet/competition/ncaam/5141651098450395542",
+              "37": "https://www.gemini.com/predictions/NCAAM-2612240100-IDHO-ASU-M",
+              "24": "https://sportsbook.thescore.bet/sport/basketball/organization/united-states/competition/ncaab/event/ef4ad29a-1cb6-4909-bb5e-49d0630e8ca7",
+              "21": "https://www.unibet.com/",
+              "33": "https://bet105.ag/",
+              "16": "https://www.matchbook.com/events/35201527820200002"
+            },
+            "affiliate_deep_link_types": {
+              "14": "catalog",
+              "32": "catalog",
+              "21": "catalog",
+              "7": "catalog",
+              "9": "catalog",
+              "33": "catalog",
+              "18": "catalog"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "api_date": "2026-12-25",
+      "response": {
+        "meta": {
+          "delta_last_id": "11328501483"
+        },
+        "events": []
+      }
+    }
+  ]
+}
