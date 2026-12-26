@@ -1,0 +1,478 @@
+{
+  "retrieved_at_utc": "2026-12-26T13:55:15.886272+00:00",
+  "retrieved_at_central": "2026-12-26T07:55:15.886272-06:00",
+  "target_central_date": "2026-12-26",
+  "sport": "NCAA men's basketball",
+  "sport_id": 5,
+  "sportsbook": "DraftKings",
+  "affiliate_id": 19,
+  "results": [
+    {
+      "api_date": "2026-12-26",
+      "response": {
+        "meta": {
+          "delta_last_id": "11480460758"
+        },
+        "events": []
+      }
+    },
+    {
+      "api_date": "2026-12-27",
+      "response": {
+        "meta": {
+          "delta_last_id": "11480461695"
+        },
+        "events": [
+          {
+            "event_id": "faec1b96bf9fd4ebbd8584bfc43a5c2e",
+            "event_uuid": "11f2-01b2-5e4fc800-85b8-c26aeb814d0f",
+            "sport_id": 5,
+            "event_date": "2026-12-27T19:00:00Z",
+            "score": {
+              "event_id": "faec1b96bf9fd4ebbd8584bfc43a5c2e",
+              "event_status": "STATUS_SCHEDULED",
+              "team_id_away": 10490,
+              "team_id_home": 1431,
+              "winner_away": 0,
+              "winner_home": 0,
+              "score_away": 0,
+              "score_home": 0,
+              "score_away_by_period": [],
+              "score_home_by_period": [],
+              "venue_name": "UPMC Cooper Fieldhouse",
+              "venue_location": "Pittsburgh, PA",
+              "game_clock": 0,
+              "display_clock": "0.00",
+              "game_period": 0,
+              "broadcast": "ESPN+",
+              "event_status_detail": "12/27 - 2:00 PM EST",
+              "updated_at": "2026-10-30T20:01:07Z"
+            },
+            "teams": [
+              {
+                "team_id": 10490,
+                "name": "Cleary University",
+                "mascot": "",
+                "abbreviation": "",
+                "conference_id": 0,
+                "ranking": 99,
+                "record": "",
+                "is_away": true,
+                "is_home": false
+              },
+              {
+                "team_id": 1431,
+                "name": "Duquesne",
+                "mascot": "Dukes",
+                "abbreviation": "DUQ",
+                "conference_id": 17,
+                "division_id": 2,
+                "ranking": 99,
+                "record": "8-5",
+                "is_away": false,
+                "is_home": true,
+                "conference": {
+                  "conference_id": 17,
+                  "division_id": 2,
+                  "sport_id": 5,
+                  "name": "Atlantic 10 Conference"
+                },
+                "division": {
+                  "division_id": 2,
+                  "sport_id": 5,
+                  "name": "NCAA Division I"
+                }
+              }
+            ],
+            "teams_normalized": [
+              {
+                "team_id": 10490,
+                "name": "Cleary University",
+                "mascot": "",
+                "abbreviation": "",
+                "conference_id": 0,
+                "ranking": 99,
+                "record": "",
+                "is_away": true,
+                "is_home": false
+              },
+              {
+                "team_id": 1431,
+                "name": "Duquesne",
+                "mascot": "Dukes",
+                "abbreviation": "DUQ",
+                "conference_id": 17,
+                "division_id": 2,
+                "ranking": 99,
+                "record": "8-5",
+                "is_away": false,
+                "is_home": true,
+                "conference": {
+                  "conference_id": 17,
+                  "division_id": 2,
+                  "sport_id": 5,
+                  "name": "Atlantic 10 Conference"
+                },
+                "division": {
+                  "division_id": 2,
+                  "sport_id": 5,
+                  "name": "NCAA Division I"
+                }
+              }
+            ],
+            "schedule": {
+              "league_name": "NCAA Men's Basketball",
+              "conference_competition": false,
+              "season_type": "Regular Season",
+              "season_year": 2027,
+              "event_name": "Cleary University at Duquesne - 2026-12-27T19:00:00Z",
+              "attendance": "0"
+            },
+            "markets": []
+          },
+          {
+            "event_id": "451016aeb58ee6deed3ce980083aa28d",
+            "event_uuid": "11f2-01b2-5e4fc800-8ebc-6aca46acfa0b",
+            "sport_id": 5,
+            "event_date": "2026-12-27T20:00:00Z",
+            "score": {
+              "event_id": "451016aeb58ee6deed3ce980083aa28d",
+              "event_status": "STATUS_SCHEDULED",
+              "team_id_away": 2727,
+              "team_id_home": 1720,
+              "winner_away": 0,
+              "winner_home": 0,
+              "score_away": 0,
+              "score_home": 0,
+              "score_away_by_period": [],
+              "score_home_by_period": [],
+              "venue_name": "Chaifetz Arena",
+              "venue_location": "St. Louis, MO",
+              "game_clock": 0,
+              "display_clock": "0.00",
+              "game_period": 0,
+              "broadcast": "ESPN+",
+              "event_status_detail": "12/27 - 3:00 PM EST",
+              "updated_at": "2026-10-30T20:01:07Z"
+            },
+            "teams": [
+              {
+                "team_id": 2727,
+                "name": "Missouri Baptist",
+                "mascot": "Spartans",
+                "abbreviation": "MB",
+                "conference_id": 0,
+                "division_id": 0,
+                "ranking": 99,
+                "record": "",
+                "is_away": true,
+                "is_home": false
+              },
+              {
+                "team_id": 1720,
+                "name": "St. Louis",
+                "mascot": "Billikens",
+                "abbreviation": "STL",
+                "conference_id": 17,
+                "division_id": 2,
+                "ranking": 99,
+                "record": "9-4",
+                "is_away": false,
+                "is_home": true,
+                "conference": {
+                  "conference_id": 17,
+                  "division_id": 2,
+                  "sport_id": 5,
+                  "name": "Atlantic 10 Conference"
+                },
+                "division": {
+                  "division_id": 2,
+                  "sport_id": 5,
+                  "name": "NCAA Division I"
+                }
+              }
+            ],
+            "teams_normalized": [
+              {
+                "team_id": 2727,
+                "name": "Missouri Baptist",
+                "mascot": "Spartans",
+                "abbreviation": "MB",
+                "conference_id": 0,
+                "division_id": 0,
+                "ranking": 99,
+                "record": "",
+                "is_away": true,
+                "is_home": false
+              },
+              {
+                "team_id": 1720,
+                "name": "St. Louis",
+                "mascot": "Billikens",
+                "abbreviation": "STL",
+                "conference_id": 17,
+                "division_id": 2,
+                "ranking": 99,
+                "record": "9-4",
+                "is_away": false,
+                "is_home": true,
+                "conference": {
+                  "conference_id": 17,
+                  "division_id": 2,
+                  "sport_id": 5,
+                  "name": "Atlantic 10 Conference"
+                },
+                "division": {
+                  "division_id": 2,
+                  "sport_id": 5,
+                  "name": "NCAA Division I"
+                }
+              }
+            ],
+            "schedule": {
+              "league_name": "NCAA Men's Basketball",
+              "conference_competition": false,
+              "season_type": "Regular Season",
+              "season_year": 2027,
+              "event_name": "Missouri Baptist at Saint Louis - 2026-12-27T20:00:00Z",
+              "attendance": "0"
+            },
+            "markets": [],
+            "affiliate_source_ids": {
+              "26": "1553110"
+            },
+            "affiliate_deep_links": {
+              "26": "https://polymarket.com/event/cbb-mobapt-stlou-2026-12-27"
+            }
+          },
+          {
+            "event_id": "457a58fc89caa3806f9e81283b791aef",
+            "event_uuid": "11f2-0234-49b41400-887b-260d8fdd06c7",
+            "sport_id": 5,
+            "event_date": "2026-12-27T20:30:00Z",
+            "score": {
+              "event_id": "457a58fc89caa3806f9e81283b791aef",
+              "event_status": "STATUS_SCHEDULED",
+              "team_id_away": 2710,
+              "team_id_home": 1557,
+              "winner_away": 0,
+              "winner_home": 0,
+              "score_away": 0,
+              "score_home": 0,
+              "score_away_by_period": [],
+              "score_home_by_period": [],
+              "venue_name": "Bernard G. Johnson Coliseum",
+              "venue_location": "Huntsville, TX",
+              "game_clock": 0,
+              "display_clock": "0.00",
+              "game_period": 0,
+              "broadcast": "",
+              "event_status_detail": "12/27 - 3:30 PM EST",
+              "updated_at": "2026-10-07T01:42:41Z"
+            },
+            "teams": [
+              {
+                "team_id": 2710,
+                "name": "Our Lady of the Lake",
+                "mascot": "Saints",
+                "abbreviation": "LDY",
+                "conference_id": 0,
+                "division_id": 0,
+                "ranking": 99,
+                "record": "",
+                "is_away": true,
+                "is_home": false
+              },
+              {
+                "team_id": 1557,
+                "name": "Sam Houston State",
+                "mascot": "Bearkats",
+                "abbreviation": "SHSU",
+                "conference_id": 18,
+                "division_id": 2,
+                "ranking": 99,
+                "record": "7-6",
+                "is_away": false,
+                "is_home": true,
+                "conference": {
+                  "conference_id": 18,
+                  "division_id": 2,
+                  "sport_id": 5,
+                  "name": "Conference USA"
+                },
+                "division": {
+                  "division_id": 2,
+                  "sport_id": 5,
+                  "name": "NCAA Division I"
+                }
+              }
+            ],
+            "teams_normalized": [
+              {
+                "team_id": 2710,
+                "name": "Our Lady of the Lake",
+                "mascot": "Saints",
+                "abbreviation": "LDY",
+                "conference_id": 0,
+                "division_id": 0,
+                "ranking": 99,
+                "record": "",
+                "is_away": true,
+                "is_home": false
+              },
+              {
+                "team_id": 1557,
+                "name": "Sam Houston State",
+                "mascot": "Bearkats",
+                "abbreviation": "SHSU",
+                "conference_id": 18,
+                "division_id": 2,
+                "ranking": 99,
+                "record": "7-6",
+                "is_away": false,
+                "is_home": true,
+                "conference": {
+                  "conference_id": 18,
+                  "division_id": 2,
+                  "sport_id": 5,
+                  "name": "Conference USA"
+                },
+                "division": {
+                  "division_id": 2,
+                  "sport_id": 5,
+                  "name": "NCAA Division I"
+                }
+              }
+            ],
+            "schedule": {
+              "league_name": "NCAA Men's Basketball",
+              "conference_competition": false,
+              "season_type": "Regular Season",
+              "season_year": 2027,
+              "event_name": "Our Lady of the Lake at Sam Houston - 2026-12-27T20:30:00Z",
+              "attendance": "0"
+            },
+            "markets": [],
+            "affiliate_source_ids": {
+              "26": "1553113"
+            },
+            "affiliate_deep_links": {
+              "26": "https://polymarket.com/event/cbb-ollu-smho-2026-12-27"
+            }
+          },
+          {
+            "event_id": "f4795ef642a40ae4d5dca7f30c6791fa",
+            "event_uuid": "11f2-01b2-5e4fc800-8883-f449542d8397",
+            "sport_id": 5,
+            "event_date": "2026-12-27T21:00:00Z",
+            "score": {
+              "event_id": "f4795ef642a40ae4d5dca7f30c6791fa",
+              "event_status": "STATUS_SCHEDULED",
+              "team_id_away": 265217,
+              "team_id_home": 1646,
+              "winner_away": 0,
+              "winner_home": 0,
+              "score_away": 0,
+              "score_home": 0,
+              "score_away_by_period": [],
+              "score_home_by_period": [],
+              "venue_name": "EagleBank Arena",
+              "venue_location": "Fairfax, VA",
+              "game_clock": 0,
+              "display_clock": "0.00",
+              "game_period": 0,
+              "broadcast": "ESPN+",
+              "event_status_detail": "12/27 - 4:00 PM EST",
+              "updated_at": "2026-10-31T07:54:00Z"
+            },
+            "teams": [
+              {
+                "team_id": 265217,
+                "name": "McDaniel",
+                "mascot": "Green Terror",
+                "abbreviation": "MCD",
+                "ranking": 99,
+                "record": "",
+                "is_away": true,
+                "is_home": false
+              },
+              {
+                "team_id": 1646,
+                "name": "George Mason",
+                "mascot": "Patriots",
+                "abbreviation": "GMU",
+                "conference_id": 17,
+                "division_id": 2,
+                "ranking": 99,
+                "record": "11-2",
+                "is_away": false,
+                "is_home": true,
+                "conference": {
+                  "conference_id": 17,
+                  "division_id": 2,
+                  "sport_id": 5,
+                  "name": "Atlantic 10 Conference"
+                },
+                "division": {
+                  "division_id": 2,
+                  "sport_id": 5,
+                  "name": "NCAA Division I"
+                }
+              }
+            ],
+            "teams_normalized": [
+              {
+                "team_id": 265217,
+                "name": "McDaniel",
+                "mascot": "Green Terror",
+                "abbreviation": "MCD",
+                "ranking": 99,
+                "record": "",
+                "is_away": true,
+                "is_home": false
+              },
+              {
+                "team_id": 1646,
+                "name": "George Mason",
+                "mascot": "Patriots",
+                "abbreviation": "GMU",
+                "conference_id": 17,
+                "division_id": 2,
+                "ranking": 99,
+                "record": "11-2",
+                "is_away": false,
+                "is_home": true,
+                "conference": {
+                  "conference_id": 17,
+                  "division_id": 2,
+                  "sport_id": 5,
+                  "name": "Atlantic 10 Conference"
+                },
+                "division": {
+                  "division_id": 2,
+                  "sport_id": 5,
+                  "name": "NCAA Division I"
+                }
+              }
+            ],
+            "schedule": {
+              "league_name": "NCAA Men's Basketball",
+              "conference_competition": false,
+              "season_type": "Regular Season",
+              "season_year": 2027,
+              "event_name": "McDaniel at George Mason - 2026-12-27T21:00:00Z",
+              "attendance": "0"
+            },
+            "markets": [],
+            "affiliate_source_ids": {
+              "26": "1553111"
+            },
+            "affiliate_deep_links": {
+              "26": "https://polymarket.com/event/cbb-mcdnl-gmsn-2026-12-27"
+            }
+          }
+        ]
+      }
+    }
+  ]
+}
