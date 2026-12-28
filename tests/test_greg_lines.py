@@ -106,3 +106,44 @@ class GregLinesTest(unittest.TestCase):
             validate(small, [("2026-12-18", board(small))], minimum)
         collect(root, self.now, "workflow_dispatch", lambda: small)
         self.assertEqual((root / "2026-12-19" / "lines.csv").read_bytes(), small)
+
+
+    def test_advance_published_slate_requires_matchup_date_confirmation(self):
+        root = self.root / "greg-lines"
+        root.mkdir()
+        prior_path = root / "2026-12-18" / "lines.csv"
+        prior_path.parent.mkdir()
+        prior_path.write_bytes(self.old)
+        teams = [f"Old Team {i}" for i in range(64)]
+
+        def snapshot(day, matchups):
+            path = root.parent / "snapshots" / day / "latest.json"
+            path.parent.mkdir(parents=True, exist_ok=True)
+            games = [{"event_id": str(i), "event_date": event_date,
+                      "teams": [{"name": away}, {"name": home}]}
+                     for i, (away, home, event_date) in enumerate(matchups)]
+            path.write_text(json.dumps({"target_central_date": day,
+                "results": [{"response": {"events": games}}]}))
+
+        schedule = [(teams[i], teams[i+1], "2026-12-19T20:00:00Z")
+                    for i in range(0, len(teams), 2)]
+        snapshot("2026-12-19", schedule)
+        snapshot("2026-12-18", schedule)  # advance slate, no games on the 18th
+        collect(root, self.now, "workflow_dispatch", lambda: self.old)
+        output = root / "2026-12-19" / "lines.csv"
+        self.assertEqual(output.read_bytes(), self.old)
+
+        # A matchup actually scheduled on the earlier day must not bypass protection.
+        output.unlink()
+        snapshot("2026-12-18", [(teams[0], teams[1], "2026-12-18T20:00:00Z")])
+        collect(root, self.now, "workflow_dispatch", lambda: self.old)
+        self.assertFalse(output.exists())
+
+        # Missing prior schedule or incomplete current matchup coverage fails closed.
+        (root.parent / "snapshots" / "2026-12-18" / "latest.json").unlink()
+        collect(root, self.now, "workflow_dispatch", lambda: self.old)
+        self.assertFalse(output.exists())
+        snapshot("2026-12-18", schedule)
+        snapshot("2026-12-19", schedule[:-1])
+        collect(root, self.now, "workflow_dispatch", lambda: self.old)
+        self.assertFalse(output.exists())
