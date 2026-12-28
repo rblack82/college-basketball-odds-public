@@ -1,10 +1,110 @@
 {
   "date": "2026-12-28",
-  "generated_at_utc": "2026-12-28T12:45:33.569Z",
-  "torvik": [],
-  "torvik_retrieved_at_utc": null,
-  "torvik_source": null,
-  "torvik_collection_status": "unavailable",
+  "generated_at_utc": "2026-12-28T12:48:24.100Z",
+  "torvik": [
+    {
+      "date": "2026-12-28",
+      "away": "Washington State",
+      "home": "LSU",
+      "neutral": false,
+      "projected_favorite": "LSU",
+      "home_margin": 21,
+      "win_probability": 0.96
+    },
+    {
+      "date": "2026-12-28",
+      "away": "Cornell",
+      "home": "Washington",
+      "neutral": false,
+      "projected_favorite": "Washington",
+      "home_margin": 14.7,
+      "win_probability": 0.89
+    },
+    {
+      "date": "2026-12-28",
+      "away": "Campbell",
+      "home": "Mississippi State",
+      "neutral": false,
+      "projected_favorite": "Mississippi State",
+      "home_margin": 16.4,
+      "win_probability": 0.92
+    },
+    {
+      "date": "2026-12-28",
+      "away": "Incarnate Word",
+      "home": "Arizona",
+      "neutral": false,
+      "projected_favorite": "Arizona",
+      "home_margin": 35.9,
+      "win_probability": 0.99
+    },
+    {
+      "date": "2026-12-28",
+      "away": "Jackson State",
+      "home": "Ole Miss",
+      "neutral": false,
+      "projected_favorite": "Ole Miss",
+      "home_margin": 30.1,
+      "win_probability": 0.99
+    },
+    {
+      "date": "2026-12-28",
+      "away": "Stetson",
+      "home": "Central Arkansas",
+      "neutral": false,
+      "projected_favorite": "Central Arkansas",
+      "home_margin": 11.4,
+      "win_probability": 0.84
+    },
+    {
+      "date": "2026-12-28",
+      "away": "Mississippi Valley State",
+      "home": "Texas Tech",
+      "neutral": false,
+      "projected_favorite": "Texas Tech",
+      "home_margin": 31.5,
+      "win_probability": 0.99
+    },
+    {
+      "date": "2026-12-28",
+      "away": "Gardner-Webb",
+      "home": "Kentucky",
+      "neutral": false,
+      "projected_favorite": "Kentucky",
+      "home_margin": 30.3,
+      "win_probability": 0.99
+    },
+    {
+      "date": "2026-12-28",
+      "away": "UL Monroe",
+      "home": "Oklahoma",
+      "neutral": false,
+      "projected_favorite": "Oklahoma",
+      "home_margin": 21.7,
+      "win_probability": 0.97
+    },
+    {
+      "date": "2026-12-28",
+      "away": "Charleston Southern",
+      "home": "Old Dominion",
+      "neutral": false,
+      "projected_favorite": "Old Dominion",
+      "home_margin": 14.4,
+      "win_probability": 0.91
+    },
+    {
+      "date": "2026-12-28",
+      "away": "West Florida",
+      "home": "Tarleton",
+      "neutral": false,
+      "projected_favorite": "Tarleton",
+      "home_margin": 12.6,
+      "win_probability": 0.89
+    }
+  ],
+  "torvik_retrieved_at_utc": "2026-12-28T12:48:24.100Z",
+  "torvik_source": "manual",
+  "torvik_collection_status": "fresh",
   "haslam": [
     {
       "date": "2026-12-28",
