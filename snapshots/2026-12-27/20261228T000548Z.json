@@ -1,0 +1,2623 @@
+{
+  "retrieved_at_utc": "2026-12-28T00:05:48.482223+00:00",
+  "retrieved_at_central": "2026-12-27T18:05:48.482223-06:00",
+  "target_central_date": "2026-12-27",
+  "sport": "NCAA men's basketball",
+  "sport_id": 5,
+  "sportsbook": "DraftKings",
+  "affiliate_id": 19,
+  "results": [
+    {
+      "api_date": "2026-12-27",
+      "response": {
+        "meta": {
+          "delta_last_id": "11770782797"
+        },
+        "events": [
+          {
+            "event_id": "faec1b96bf9fd4ebbd8584bfc43a5c2e",
+            "event_uuid": "11f2-01b2-5e4fc800-85b8-c26aeb814d0f",
+            "sport_id": 5,
+            "event_date": "2026-12-27T19:00:00Z",
+            "score": {
+              "event_id": "faec1b96bf9fd4ebbd8584bfc43a5c2e",
+              "event_status": "STATUS_FINAL",
+              "team_id_away": 10490,
+              "team_id_home": 1431,
+              "winner_away": 0,
+              "winner_home": 1,
+              "score_away": 77,
+              "score_home": 100,
+              "score_away_by_period": [
+                43,
+                34
+              ],
+              "score_home_by_period": [
+                47,
+                53
+              ],
+              "venue_name": "UPMC Cooper Fieldhouse",
+              "venue_location": "Pittsburgh, PA",
+              "game_clock": 0,
+              "display_clock": "0.00",
+              "game_period": 2,
+              "is_clock_running": false,
+              "broadcast": "ESPN+",
+              "event_status_detail": "Final",
+              "updated_at": "2026-12-27T20:58:39Z"
+            },
+            "live_game_state": {
+              "event_id": "faec1b96bf9fd4ebbd8584bfc43a5c2e",
+              "sport_id": 5,
+              "sport": "ncaab",
+              "period": 2,
+              "display_clock": "0:00",
+              "clock_seconds": 0,
+              "clock_running": false,
+              "clock_as_of": "2026-12-27T20:58:39.038729Z",
+              "last_play": {
+                "play_id": 14407686,
+                "sequence": 484,
+                "type": "end_game",
+                "description": "Final horn \u2014 game complete",
+                "display_clock": "0:00",
+                "scoring_play": false,
+                "occurred_at": "2026-12-27T20:58:15Z"
+              },
+              "updated_at": "2026-12-27T20:58:39Z",
+              "basketball": {
+                "possession_team_id": 1431
+              }
+            },
+            "teams": [
+              {
+                "team_id": 10490,
+                "name": "Cleary University",
+                "mascot": "",
+                "abbreviation": "",
+                "conference_id": 0,
+                "ranking": 99,
+                "record": "",
+                "is_away": true,
+                "is_home": false
+              },
+              {
+                "team_id": 1431,
+                "name": "Duquesne",
+                "mascot": "Dukes",
+                "abbreviation": "DUQ",
+                "conference_id": 17,
+                "division_id": 2,
+                "ranking": 99,
+                "record": "9-5",
+                "is_away": false,
+                "is_home": true,
+                "conference": {
+                  "conference_id": 17,
+                  "division_id": 2,
+                  "sport_id": 5,
+                  "name": "Atlantic 10 Conference"
+                },
+                "division": {
+                  "division_id": 2,
+                  "sport_id": 5,
+                  "name": "NCAA Division I"
+                }
+              }
+            ],
+            "teams_normalized": [
+              {
+                "team_id": 10490,
+                "name": "Cleary University",
+                "mascot": "",
+                "abbreviation": "",
+                "conference_id": 0,
+                "ranking": 99,
+                "record": "",
+                "is_away": true,
+                "is_home": false
+              },
+              {
+                "team_id": 1431,
+                "name": "Duquesne",
+                "mascot": "Dukes",
+                "abbreviation": "DUQ",
+                "conference_id": 17,
+                "division_id": 2,
+                "ranking": 99,
+                "record": "9-5",
+                "is_away": false,
+                "is_home": true,
+                "conference": {
+                  "conference_id": 17,
+                  "division_id": 2,
+                  "sport_id": 5,
+                  "name": "Atlantic 10 Conference"
+                },
+                "division": {
+                  "division_id": 2,
+                  "sport_id": 5,
+                  "name": "NCAA Division I"
+                }
+              }
+            ],
+            "schedule": {
+              "league_name": "NCAA Men's Basketball",
+              "conference_competition": false,
+              "season_type": "Regular Season",
+              "season_year": 2027,
+              "event_name": "Cleary University at Duquesne - 2026-12-27T19:00:00Z",
+              "attendance": "1958"
+            },
+            "markets": []
+          },
+          {
+            "event_id": "451016aeb58ee6deed3ce980083aa28d",
+            "event_uuid": "11f2-01b2-5e4fc800-8ebc-6aca46acfa0b",
+            "sport_id": 5,
+            "event_date": "2026-12-27T20:00:00Z",
+            "score": {
+              "event_id": "451016aeb58ee6deed3ce980083aa28d",
+              "event_status": "STATUS_FINAL",
+              "team_id_away": 2727,
+              "team_id_home": 1720,
+              "winner_away": 0,
+              "winner_home": 1,
+              "score_away": 62,
+              "score_home": 104,
+              "score_away_by_period": [
+                31,
+                31
+              ],
+              "score_home_by_period": [
+                46,
+                58
+              ],
+              "venue_name": "Chaifetz Arena",
+              "venue_location": "St. Louis, MO",
+              "game_clock": 0,
+              "display_clock": "0.00",
+              "game_period": 2,
+              "is_clock_running": false,
+              "broadcast": "ESPN+",
+              "event_status_detail": "Final",
+              "updated_at": "2026-12-27T21:59:24Z"
+            },
+            "live_game_state": {
+              "event_id": "451016aeb58ee6deed3ce980083aa28d",
+              "sport_id": 5,
+              "sport": "ncaab",
+              "period": 2,
+              "display_clock": "0:00",
+              "clock_seconds": 0,
+              "clock_running": false,
+              "clock_as_of": "2026-12-27T21:59:24.232433Z",
+              "last_play": {
+                "play_id": 14408923,
+                "sequence": 716,
+                "type": "end_game",
+                "description": "Final horn \u2014 game complete",
+                "display_clock": "0:00",
+                "scoring_play": false,
+                "occurred_at": "2026-12-27T21:58:57Z"
+              },
+              "updated_at": "2026-12-27T22:10:04Z",
+              "basketball": {
+                "possession_team_id": 1720
+              }
+            },
+            "teams": [
+              {
+                "team_id": 2727,
+                "name": "Missouri Baptist",
+                "mascot": "Spartans",
+                "abbreviation": "MB",
+                "conference_id": 0,
+                "division_id": 0,
+                "ranking": 99,
+                "record": "",
+                "is_away": true,
+                "is_home": false
+              },
+              {
+                "team_id": 1720,
+                "name": "St. Louis",
+                "mascot": "Billikens",
+                "abbreviation": "STL",
+                "conference_id": 17,
+                "division_id": 2,
+                "ranking": 99,
+                "record": "10-4",
+                "is_away": false,
+                "is_home": true,
+                "conference": {
+                  "conference_id": 17,
+                  "division_id": 2,
+                  "sport_id": 5,
+                  "name": "Atlantic 10 Conference"
+                },
+                "division": {
+                  "division_id": 2,
+                  "sport_id": 5,
+                  "name": "NCAA Division I"
+                }
+              }
+            ],
+            "teams_normalized": [
+              {
+                "team_id": 2727,
+                "name": "Missouri Baptist",
+                "mascot": "Spartans",
+                "abbreviation": "MB",
+                "conference_id": 0,
+                "division_id": 0,
+                "ranking": 99,
+                "record": "",
+                "is_away": true,
+                "is_home": false
+              },
+              {
+                "team_id": 1720,
+                "name": "St. Louis",
+                "mascot": "Billikens",
+                "abbreviation": "STL",
+                "conference_id": 17,
+                "division_id": 2,
+                "ranking": 99,
+                "record": "10-4",
+                "is_away": false,
+                "is_home": true,
+                "conference": {
+                  "conference_id": 17,
+                  "division_id": 2,
+                  "sport_id": 5,
+                  "name": "Atlantic 10 Conference"
+                },
+                "division": {
+                  "division_id": 2,
+                  "sport_id": 5,
+                  "name": "NCAA Division I"
+                }
+              }
+            ],
+            "schedule": {
+              "league_name": "NCAA Men's Basketball",
+              "conference_competition": false,
+              "season_type": "Regular Season",
+              "season_year": 2027,
+              "event_name": "Missouri Baptist at Saint Louis - 2026-12-27T20:00:00Z",
+              "attendance": "6205"
+            },
+            "markets": [],
+            "affiliate_source_ids": {
+              "26": "1553110"
+            },
+            "affiliate_deep_links": {
+              "26": "https://polymarket.com/event/cbb-mobapt-stlou-2026-12-27"
+            }
+          },
+          {
+            "event_id": "457a58fc89caa3806f9e81283b791aef",
+            "event_uuid": "11f2-0234-49b41400-887b-260d8fdd06c7",
+            "sport_id": 5,
+            "event_date": "2026-12-27T20:30:00Z",
+            "score": {
+              "event_id": "457a58fc89caa3806f9e81283b791aef",
+              "event_status": "STATUS_FINAL",
+              "team_id_away": 2710,
+              "team_id_home": 1557,
+              "winner_away": 0,
+              "winner_home": 1,
+              "score_away": 70,
+              "score_home": 94,
+              "score_away_by_period": [
+                37,
+                33
+              ],
+              "score_home_by_period": [
+                51,
+                43
+              ],
+              "venue_name": "Bernard G. Johnson Coliseum",
+              "venue_location": "Huntsville, TX",
+              "game_clock": 0,
+              "display_clock": "0.00",
+              "game_period": 2,
+              "is_clock_running": false,
+              "broadcast": "",
+              "event_status_detail": "Final",
+              "updated_at": "2026-12-27T22:21:01Z"
+            },
+            "live_game_state": {
+              "event_id": "457a58fc89caa3806f9e81283b791aef",
+              "sport_id": 5,
+              "sport": "ncaab",
+              "period": 2,
+              "display_clock": "0:00",
+              "clock_seconds": 0,
+              "clock_running": false,
+              "clock_as_of": "2026-12-27T22:21:01.762374Z",
+              "last_play": {
+                "play_id": 14409364,
+                "sequence": 572,
+                "type": "end_game",
+                "description": "Final horn \u2014 game complete",
+                "display_clock": "0:00",
+                "scoring_play": false,
+                "occurred_at": "2026-12-27T22:20:37Z"
+              },
+              "updated_at": "2026-12-27T22:21:02Z",
+              "basketball": {
+                "possession_team_id": 1557
+              }
+            },
+            "teams": [
+              {
+                "team_id": 2710,
+                "name": "Our Lady of the Lake",
+                "mascot": "Saints",
+                "abbreviation": "LDY",
+                "conference_id": 0,
+                "division_id": 0,
+                "ranking": 99,
+                "record": "",
+                "is_away": true,
+                "is_home": false
+              },
+              {
+                "team_id": 1557,
+                "name": "Sam Houston State",
+                "mascot": "Bearkats",
+                "abbreviation": "SHSU",
+                "conference_id": 18,
+                "division_id": 2,
+                "ranking": 99,
+                "record": "8-6",
+                "is_away": false,
+                "is_home": true,
+                "conference": {
+                  "conference_id": 18,
+                  "division_id": 2,
+                  "sport_id": 5,
+                  "name": "Conference USA"
+                },
+                "division": {
+                  "division_id": 2,
+                  "sport_id": 5,
+                  "name": "NCAA Division I"
+                }
+              }
+            ],
+            "teams_normalized": [
+              {
+                "team_id": 2710,
+                "name": "Our Lady of the Lake",
+                "mascot": "Saints",
+                "abbreviation": "LDY",
+                "conference_id": 0,
+                "division_id": 0,
+                "ranking": 99,
+                "record": "",
+                "is_away": true,
+                "is_home": false
+              },
+              {
+                "team_id": 1557,
+                "name": "Sam Houston State",
+                "mascot": "Bearkats",
+                "abbreviation": "SHSU",
+                "conference_id": 18,
+                "division_id": 2,
+                "ranking": 99,
+                "record": "8-6",
+                "is_away": false,
+                "is_home": true,
+                "conference": {
+                  "conference_id": 18,
+                  "division_id": 2,
+                  "sport_id": 5,
+                  "name": "Conference USA"
+                },
+                "division": {
+                  "division_id": 2,
+                  "sport_id": 5,
+                  "name": "NCAA Division I"
+                }
+              }
+            ],
+            "schedule": {
+              "league_name": "NCAA Men's Basketball",
+              "conference_competition": false,
+              "season_type": "Regular Season",
+              "season_year": 2027,
+              "event_name": "Our Lady of the Lake at Sam Houston - 2026-12-27T20:30:00Z",
+              "attendance": "703"
+            },
+            "markets": [],
+            "affiliate_source_ids": {
+              "26": "1553113"
+            },
+            "affiliate_deep_links": {
+              "26": "https://polymarket.com/event/cbb-ollu-smho-2026-12-27"
+            }
+          },
+          {
+            "event_id": "f4795ef642a40ae4d5dca7f30c6791fa",
+            "event_uuid": "11f2-01b2-5e4fc800-8883-f449542d8397",
+            "sport_id": 5,
+            "event_date": "2026-12-27T21:00:00Z",
+            "score": {
+              "event_id": "f4795ef642a40ae4d5dca7f30c6791fa",
+              "event_status": "STATUS_FINAL",
+              "team_id_away": 265217,
+              "team_id_home": 1646,
+              "winner_away": 0,
+              "winner_home": 1,
+              "score_away": 33,
+              "score_home": 93,
+              "score_away_by_period": [
+                18,
+                15
+              ],
+              "score_home_by_period": [
+                45,
+                48
+              ],
+              "venue_name": "EagleBank Arena",
+              "venue_location": "Fairfax, VA",
+              "game_clock": 0,
+              "display_clock": "0.00",
+              "game_period": 2,
+              "is_clock_running": false,
+              "broadcast": "ESPN+",
+              "event_status_detail": "Final",
+              "updated_at": "2026-12-27T22:44:30Z"
+            },
+            "live_game_state": {
+              "event_id": "f4795ef642a40ae4d5dca7f30c6791fa",
+              "sport_id": 5,
+              "sport": "ncaab",
+              "period": 2,
+              "display_clock": "0:00",
+              "clock_seconds": 0,
+              "clock_running": false,
+              "clock_as_of": "2026-12-27T22:44:30.283319Z",
+              "last_play": {
+                "play_id": 14409702,
+                "sequence": 711,
+                "type": "end_game",
+                "description": "Final horn \u2014 game complete",
+                "display_clock": "0:00",
+                "scoring_play": false,
+                "occurred_at": "2026-12-27T22:44:04Z"
+              },
+              "updated_at": "2026-12-27T22:50:05Z",
+              "basketball": {
+                "possession_team_id": 1646
+              }
+            },
+            "teams": [
+              {
+                "team_id": 265217,
+                "name": "McDaniel",
+                "mascot": "Green Terror",
+                "abbreviation": "MCD",
+                "ranking": 99,
+                "record": "",
+                "is_away": true,
+                "is_home": false
+              },
+              {
+                "team_id": 1646,
+                "name": "George Mason",
+                "mascot": "Patriots",
+                "abbreviation": "GMU",
+                "conference_id": 17,
+                "division_id": 2,
+                "ranking": 99,
+                "record": "12-2",
+                "is_away": false,
+                "is_home": true,
+                "conference": {
+                  "conference_id": 17,
+                  "division_id": 2,
+                  "sport_id": 5,
+                  "name": "Atlantic 10 Conference"
+                },
+                "division": {
+                  "division_id": 2,
+                  "sport_id": 5,
+                  "name": "NCAA Division I"
+                }
+              }
+            ],
+            "teams_normalized": [
+              {
+                "team_id": 265217,
+                "name": "McDaniel",
+                "mascot": "Green Terror",
+                "abbreviation": "MCD",
+                "ranking": 99,
+                "record": "",
+                "is_away": true,
+                "is_home": false
+              },
+              {
+                "team_id": 1646,
+                "name": "George Mason",
+                "mascot": "Patriots",
+                "abbreviation": "GMU",
+                "conference_id": 17,
+                "division_id": 2,
+                "ranking": 99,
+                "record": "12-2",
+                "is_away": false,
+                "is_home": true,
+                "conference": {
+                  "conference_id": 17,
+                  "division_id": 2,
+                  "sport_id": 5,
+                  "name": "Atlantic 10 Conference"
+                },
+                "division": {
+                  "division_id": 2,
+                  "sport_id": 5,
+                  "name": "NCAA Division I"
+                }
+              }
+            ],
+            "schedule": {
+              "league_name": "NCAA Men's Basketball",
+              "conference_competition": false,
+              "season_type": "Regular Season",
+              "season_year": 2027,
+              "event_name": "McDaniel at George Mason - 2026-12-27T21:00:00Z",
+              "attendance": "4046"
+            },
+            "markets": [],
+            "affiliate_source_ids": {
+              "26": "1553111"
+            },
+            "affiliate_deep_links": {
+              "26": "https://polymarket.com/event/cbb-mcdnl-gmsn-2026-12-27"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "api_date": "2026-12-28",
+      "response": {
+        "meta": {
+          "delta_last_id": "11770784790"
+        },
+        "events": [
+          {
+            "event_id": "027bbbfb5f33bad5edb1033c4aea78f8",
+            "event_uuid": "11f2-027b-88b98800-81a1-5457a9ab17e8",
+            "sport_id": 5,
+            "event_date": "2026-12-28T17:00:00Z",
+            "score": {
+              "event_id": "027bbbfb5f33bad5edb1033c4aea78f8",
+              "event_status": "STATUS_SCHEDULED",
+              "team_id_away": 308469,
+              "team_id_home": 1694,
+              "winner_away": 0,
+              "winner_home": 0,
+              "score_away": 0,
+              "score_home": 0,
+              "score_away_by_period": [],
+              "score_home_by_period": [],
+              "venue_name": "Daskalakis Athletic Center",
+              "venue_location": "Philadelphia, PA",
+              "game_clock": 0,
+              "display_clock": "0.00",
+              "game_period": 0,
+              "broadcast": "FloSports",
+              "event_status_detail": "12/28 - 12:00 PM EST",
+              "updated_at": "2026-12-15T19:45:42Z"
+            },
+            "teams": [
+              {
+                "team_id": 308469,
+                "name": "Cairn",
+                "mascot": "Highlanders",
+                "abbreviation": "CAIR",
+                "ranking": 99,
+                "record": "",
+                "is_away": true,
+                "is_home": false
+              },
+              {
+                "team_id": 1694,
+                "name": "Drexel",
+                "mascot": "Dragons",
+                "abbreviation": "DREX",
+                "conference_id": 12,
+                "division_id": 2,
+                "ranking": 99,
+                "record": "7-6",
+                "is_away": false,
+                "is_home": true,
+                "conference": {
+                  "conference_id": 12,
+                  "division_id": 2,
+                  "sport_id": 5,
+                  "name": "Coastal Athletic Association"
+                },
+                "division": {
+                  "division_id": 2,
+                  "sport_id": 5,
+                  "name": "NCAA Division I"
+                }
+              }
+            ],
+            "teams_normalized": [
+              {
+                "team_id": 308469,
+                "name": "Cairn",
+                "mascot": "Highlanders",
+                "abbreviation": "CAIR",
+                "ranking": 99,
+                "record": "",
+                "is_away": true,
+                "is_home": false
+              },
+              {
+                "team_id": 1694,
+                "name": "Drexel",
+                "mascot": "Dragons",
+                "abbreviation": "DREX",
+                "conference_id": 12,
+                "division_id": 2,
+                "ranking": 99,
+                "record": "7-6",
+                "is_away": false,
+                "is_home": true,
+                "conference": {
+                  "conference_id": 12,
+                  "division_id": 2,
+                  "sport_id": 5,
+                  "name": "Coastal Athletic Association"
+                },
+                "division": {
+                  "division_id": 2,
+                  "sport_id": 5,
+                  "name": "NCAA Division I"
+                }
+              }
+            ],
+            "schedule": {
+              "league_name": "NCAA Men's Basketball",
+              "conference_competition": false,
+              "season_type": "Regular Season",
+              "season_year": 2027,
+              "event_name": "Cairn at Drexel - 2026-12-28T17:00:00Z",
+              "attendance": "0"
+            },
+            "markets": [],
+            "affiliate_source_ids": {
+              "25": "26DEC28CAIRDREX",
+              "26": "1558547"
+            },
+            "affiliate_deep_links": {
+              "26": "https://polymarket.com/event/cbb-cair-drexel-2026-12-28",
+              "25": "https://kalshi.com/markets/kxncaambgame/kxncaambgame-26dec28cairdrex"
+            }
+          },
+          {
+            "event_id": "97ba8daf1e544378afed843306ba485b",
+            "event_uuid": "11f2-0344-b3234800-8d6f-a85675322443",
+            "sport_id": 5,
+            "event_date": "2026-12-28T17:00:00Z",
+            "score": {
+              "event_id": "97ba8daf1e544378afed843306ba485b",
+              "event_status": "STATUS_SCHEDULED",
+              "team_id_away": 3688,
+              "team_id_home": 1757,
+              "winner_away": 0,
+              "winner_home": 0,
+              "score_away": 0,
+              "score_home": 0,
+              "score_away_by_period": [],
+              "score_home_by_period": [],
+              "venue_name": "Bogota Savings Bank Center",
+              "venue_location": "Hackensack, NJ",
+              "game_clock": 0,
+              "display_clock": "0.00",
+              "game_period": 0,
+              "broadcast": "NEC Front Row",
+              "event_status_detail": "12/28 - 12:00 PM EST",
+              "updated_at": "2026-12-15T20:01:30Z"
+            },
+            "teams": [
+              {
+                "team_id": 3688,
+                "name": "Manhattanville",
+                "mascot": "Valiants",
+                "abbreviation": "MAN",
+                "conference_id": 0,
+                "division_id": 0,
+                "ranking": 99,
+                "record": "",
+                "is_away": true,
+                "is_home": false
+              },
+              {
+                "team_id": 1757,
+                "name": "Fairleigh Dickinson",
+                "mascot": "Knights",
+                "abbreviation": "FDU",
+                "conference_id": 19,
+                "division_id": 2,
+                "ranking": 99,
+                "record": "8-6",
+                "is_away": false,
+                "is_home": true,
+                "conference": {
+                  "conference_id": 19,
+                  "division_id": 2,
+                  "sport_id": 5,
+                  "name": "Northeast Conference"
+                },
+                "division": {
+                  "division_id": 2,
+                  "sport_id": 5,
+                  "name": "NCAA Division I"
+                }
+              }
+            ],
+            "teams_normalized": [
+              {
+                "team_id": 3688,
+                "name": "Manhattanville",
+                "mascot": "Valiants",
+                "abbreviation": "MAN",
+                "conference_id": 0,
+                "division_id": 0,
+                "ranking": 99,
+                "record": "",
+                "is_away": true,
+                "is_home": false
+              },
+              {
+                "team_id": 1757,
+                "name": "Fairleigh Dickinson",
+                "mascot": "Knights",
+                "abbreviation": "FDU",
+                "conference_id": 19,
+                "division_id": 2,
+                "ranking": 99,
+                "record": "8-6",
+                "is_away": false,
+                "is_home": true,
+                "conference": {
+                  "conference_id": 19,
+                  "division_id": 2,
+                  "sport_id": 5,
+                  "name": "Northeast Conference"
+                },
+                "division": {
+                  "division_id": 2,
+                  "sport_id": 5,
+                  "name": "NCAA Division I"
+                }
+              }
+            ],
+            "schedule": {
+              "league_name": "NCAA Men's Basketball",
+              "conference_competition": false,
+              "season_type": "Regular Season",
+              "season_year": 2027,
+              "event_name": "Manhattanville at Fairleigh Dickinson - 2026-12-28T17:00:00Z",
+              "attendance": "0"
+            },
+            "markets": [],
+            "affiliate_source_ids": {
+              "25": "26DEC28MANVFDU",
+              "26": "1558556"
+            },
+            "affiliate_deep_links": {
+              "26": "https://polymarket.com/event/cbb-manhv-fairdk-2026-12-28",
+              "25": "https://kalshi.com/markets/kxncaambgame/kxncaambgame-26dec28manvfdu"
+            }
+          },
+          {
+            "event_id": "b12aa99af19ab80a5f6f74216a4ddd2b",
+            "event_uuid": "11f2-021f-55491000-8542-ed0a5ec0440a",
+            "sport_id": 5,
+            "event_date": "2026-12-28T18:00:00Z",
+            "score": {
+              "event_id": "b12aa99af19ab80a5f6f74216a4ddd2b",
+              "event_status": "STATUS_SCHEDULED",
+              "team_id_away": 4099,
+              "team_id_home": 268,
+              "winner_away": 0,
+              "winner_home": 0,
+              "score_away": 0,
+              "score_home": 0,
+              "score_away_by_period": [],
+              "score_home_by_period": [],
+              "venue_name": "Abessinio Court at Eleanor R. Baldwin Arena",
+              "venue_location": "Boca Raton, FL",
+              "game_clock": 0,
+              "display_clock": "0.00",
+              "game_period": 0,
+              "broadcast": "ESPN+",
+              "event_status_detail": "12/28 - 1:00 PM EST",
+              "updated_at": "2026-11-18T03:18:46Z"
+            },
+            "teams": [
+              {
+                "team_id": 4099,
+                "name": "St. Thomas (FL)",
+                "mascot": "Bobcats",
+                "abbreviation": "STFA",
+                "conference_id": 0,
+                "division_id": 0,
+                "ranking": 99,
+                "record": "",
+                "is_away": true,
+                "is_home": false
+              },
+              {
+                "team_id": 268,
+                "name": "Florida Atlantic",
+                "mascot": "Owls",
+                "abbreviation": "FAU",
+                "conference_id": 2,
+                "division_id": 2,
+                "ranking": 99,
+                "record": "7-6",
+                "is_away": false,
+                "is_home": true,
+                "conference": {
+                  "conference_id": 2,
+                  "division_id": 2,
+                  "sport_id": 5,
+                  "name": "American Conference"
+                },
+                "division": {
+                  "division_id": 2,
+                  "sport_id": 5,
+                  "name": "NCAA Division I"
+                }
+              }
+            ],
+            "teams_normalized": [
+              {
+                "team_id": 4099,
+                "name": "St. Thomas (FL)",
+                "mascot": "Bobcats",
+                "abbreviation": "STFA",
+                "conference_id": 0,
+                "division_id": 0,
+                "ranking": 99,
+                "record": "",
+                "is_away": true,
+                "is_home": false
+              },
+              {
+                "team_id": 268,
+                "name": "Florida Atlantic",
+                "mascot": "Owls",
+                "abbreviation": "FAU",
+                "conference_id": 2,
+                "division_id": 2,
+                "ranking": 99,
+                "record": "7-6",
+                "is_away": false,
+                "is_home": true,
+                "conference": {
+                  "conference_id": 2,
+                  "division_id": 2,
+                  "sport_id": 5,
+                  "name": "American Conference"
+                },
+                "division": {
+                  "division_id": 2,
+                  "sport_id": 5,
+                  "name": "NCAA Division I"
+                }
+              }
+            ],
+            "schedule": {
+              "league_name": "NCAA Men's Basketball",
+              "conference_competition": false,
+              "season_type": "Regular Season",
+              "season_year": 2027,
+              "event_name": "St. Thomas (FL) at Florida Atlantic - 2026-12-28T18:00:00Z",
+              "attendance": "0"
+            },
+            "markets": [],
+            "affiliate_source_ids": {
+              "25": "26DEC28STUBFAU",
+              "26": "1558560"
+            },
+            "affiliate_deep_links": {
+              "26": "https://polymarket.com/event/cbb-stlb-flatl-2026-12-28",
+              "25": "https://kalshi.com/markets/kxncaambgame/kxncaambgame-26dec28stubfau"
+            }
+          },
+          {
+            "event_id": "1055871965e1a5c4d1777c623118e560",
+            "event_uuid": "11f2-027b-88b98800-8543-6f1b146536ba",
+            "sport_id": 5,
+            "event_date": "2026-12-28T19:00:00Z",
+            "score": {
+              "event_id": "1055871965e1a5c4d1777c623118e560",
+              "event_status": "STATUS_SCHEDULED",
+              "team_id_away": 3251,
+              "team_id_home": 1471,
+              "winner_away": 0,
+              "winner_home": 0,
+              "score_away": 0,
+              "score_home": 0,
+              "score_away_by_period": [],
+              "score_home_by_period": [],
+              "venue_name": "Swisher Gymnasium",
+              "venue_location": "Jacksonville, FL",
+              "game_clock": 0,
+              "display_clock": "0.00",
+              "game_period": 0,
+              "broadcast": "ESPN+",
+              "event_status_detail": "12/28 - 2:00 PM EST",
+              "updated_at": "2026-10-30T23:16:49Z"
+            },
+            "teams": [
+              {
+                "team_id": 3251,
+                "name": "Fort Lauderdale",
+                "mascot": "Eagles",
+                "abbreviation": "FTLA",
+                "conference_id": 0,
+                "division_id": 0,
+                "ranking": 99,
+                "record": "",
+                "is_away": true,
+                "is_home": false
+              },
+              {
+                "team_id": 1471,
+                "name": "Jacksonville",
+                "mascot": "Dolphins",
+                "abbreviation": "JAC",
+                "conference_id": 697,
+                "division_id": 2,
+                "ranking": 99,
+                "record": "4-10",
+                "is_away": false,
+                "is_home": true,
+                "conference": {
+                  "conference_id": 697,
+                  "division_id": 2,
+                  "sport_id": 5,
+                  "name": "Atlantic Sun Conference"
+                },
+                "division": {
+                  "division_id": 2,
+                  "sport_id": 5,
+                  "name": "NCAA Division I"
+                }
+              }
+            ],
+            "teams_normalized": [
+              {
+                "team_id": 3251,
+                "name": "Fort Lauderdale",
+                "mascot": "Eagles",
+                "abbreviation": "FTLA",
+                "conference_id": 0,
+                "division_id": 0,
+                "ranking": 99,
+                "record": "",
+                "is_away": true,
+                "is_home": false
+              },
+              {
+                "team_id": 1471,
+                "name": "Jacksonville",
+                "mascot": "Dolphins",
+                "abbreviation": "JAC",
+                "conference_id": 697,
+                "division_id": 2,
+                "ranking": 99,
+                "record": "4-10",
+                "is_away": false,
+                "is_home": true,
+                "conference": {
+                  "conference_id": 697,
+                  "division_id": 2,
+                  "sport_id": 5,
+                  "name": "Atlantic Sun Conference"
+                },
+                "division": {
+                  "division_id": 2,
+                  "sport_id": 5,
+                  "name": "NCAA Division I"
+                }
+              }
+            ],
+            "schedule": {
+              "league_name": "NCAA Men's Basketball",
+              "conference_competition": false,
+              "season_type": "Regular Season",
+              "season_year": 2027,
+              "event_name": "Fort Lauderdale at Jacksonville - 2026-12-28T19:00:00Z",
+              "attendance": "0"
+            },
+            "markets": [],
+            "affiliate_source_ids": {
+              "25": "26DEC28UFTLJAC",
+              "26": "1558537",
+              "22": "53606"
+            },
+            "affiliate_deep_links": {
+              "26": "https://polymarket.com/event/cbb-ftlaud-jax-2026-12-28",
+              "22": "https://sports.nj.betmgm.com/en/sports/events/6:53606",
+              "25": "https://kalshi.com/markets/kxncaambgame/kxncaambgame-26dec28uftljac"
+            }
+          },
+          {
+            "event_id": "14aabb7074569048e0d2a8c043107721",
+            "event_uuid": "11f2-027b-88b98800-8ea6-ead5dbbe85ca",
+            "sport_id": 5,
+            "event_date": "2026-12-28T19:00:00Z",
+            "score": {
+              "event_id": "14aabb7074569048e0d2a8c043107721",
+              "event_status": "STATUS_SCHEDULED",
+              "team_id_away": 10894,
+              "team_id_home": 1683,
+              "winner_away": 0,
+              "winner_home": 0,
+              "score_away": 0,
+              "score_home": 0,
+              "score_away_by_period": [],
+              "score_home_by_period": [],
+              "venue_name": "Alico Arena",
+              "venue_location": "Fort Myers, FL",
+              "game_clock": 0,
+              "display_clock": "0.00",
+              "game_period": 0,
+              "broadcast": "ESPN+",
+              "event_status_detail": "12/28 - 2:00 PM EST",
+              "updated_at": "2026-10-30T23:16:49Z"
+            },
+            "teams": [
+              {
+                "team_id": 10894,
+                "name": "Florida Inst Of Tech",
+                "mascot": "Panthers",
+                "abbreviation": "FIT",
+                "conference_id": 0,
+                "ranking": 99,
+                "record": "",
+                "is_away": true,
+                "is_home": false
+              },
+              {
+                "team_id": 1683,
+                "name": "Florida Gulf Coast",
+                "mascot": "Eagles",
+                "abbreviation": "FGCU",
+                "conference_id": 697,
+                "division_id": 2,
+                "ranking": 99,
+                "record": "6-8",
+                "is_away": false,
+                "is_home": true,
+                "conference": {
+                  "conference_id": 697,
+                  "division_id": 2,
+                  "sport_id": 5,
+                  "name": "Atlantic Sun Conference"
+                },
+                "division": {
+                  "division_id": 2,
+                  "sport_id": 5,
+                  "name": "NCAA Division I"
+                }
+              }
+            ],
+            "teams_normalized": [
+              {
+                "team_id": 10894,
+                "name": "Florida Inst Of Tech",
+                "mascot": "Panthers",
+                "abbreviation": "FIT",
+                "conference_id": 0,
+                "ranking": 99,
+                "record": "",
+                "is_away": true,
+                "is_home": false
+              },
+              {
+                "team_id": 1683,
+                "name": "Florida Gulf Coast",
+                "mascot": "Eagles",
+                "abbreviation": "FGCU",
+                "conference_id": 697,
+                "division_id": 2,
+                "ranking": 99,
+                "record": "6-8",
+                "is_away": false,
+                "is_home": true,
+                "conference": {
+                  "conference_id": 697,
+                  "division_id": 2,
+                  "sport_id": 5,
+                  "name": "Atlantic Sun Conference"
+                },
+                "division": {
+                  "division_id": 2,
+                  "sport_id": 5,
+                  "name": "NCAA Division I"
+                }
+              }
+            ],
+            "schedule": {
+              "league_name": "NCAA Men's Basketball",
+              "conference_competition": false,
+              "season_type": "Regular Season",
+              "season_year": 2027,
+              "event_name": "Florida Tech at Florida Gulf Coast - 2026-12-28T19:00:00Z",
+              "attendance": "0"
+            },
+            "markets": []
+          },
+          {
+            "event_id": "3a16643dfe824f93b4ec2b994d22c188",
+            "event_uuid": "11f2-027b-88b98800-886d-cb16bc6f9f12",
+            "sport_id": 5,
+            "event_date": "2026-12-28T19:00:00Z",
+            "score": {
+              "event_id": "3a16643dfe824f93b4ec2b994d22c188",
+              "event_status": "STATUS_SCHEDULED",
+              "team_id_away": 10551,
+              "team_id_home": 1676,
+              "winner_away": 0,
+              "winner_home": 0,
+              "score_away": 0,
+              "score_home": 0,
+              "score_away_by_period": [],
+              "score_home_by_period": [],
+              "venue_name": "Reilly Center",
+              "venue_location": "Saint Bonaventure, NY",
+              "game_clock": 0,
+              "display_clock": "0.00",
+              "game_period": 0,
+              "broadcast": "ESPN+",
+              "event_status_detail": "12/28 - 2:00 PM EST",
+              "updated_at": "2026-10-30T23:16:49Z"
+            },
+            "teams": [
+              {
+                "team_id": 10551,
+                "name": "Roberts Wesleyan",
+                "mascot": "Robertswes",
+                "abbreviation": "",
+                "conference_id": 0,
+                "ranking": 99,
+                "record": "",
+                "is_away": true,
+                "is_home": false
+              },
+              {
+                "team_id": 1676,
+                "name": "St. Bonaventure",
+                "mascot": "Bonnies",
+                "abbreviation": "SBU",
+                "conference_id": 17,
+                "division_id": 2,
+                "ranking": 99,
+                "record": "9-4",
+                "is_away": false,
+                "is_home": true,
+                "conference": {
+                  "conference_id": 17,
+                  "division_id": 2,
+                  "sport_id": 5,
+                  "name": "Atlantic 10 Conference"
+                },
+                "division": {
+                  "division_id": 2,
+                  "sport_id": 5,
+                  "name": "NCAA Division I"
+                }
+              }
+            ],
+            "teams_normalized": [
+              {
+                "team_id": 10551,
+                "name": "Roberts Wesleyan",
+                "mascot": "Robertswes",
+                "abbreviation": "",
+                "conference_id": 0,
+                "ranking": 99,
+                "record": "",
+                "is_away": true,
+                "is_home": false
+              },
+              {
+                "team_id": 1676,
+                "name": "St. Bonaventure",
+                "mascot": "Bonnies",
+                "abbreviation": "SBU",
+                "conference_id": 17,
+                "division_id": 2,
+                "ranking": 99,
+                "record": "9-4",
+                "is_away": false,
+                "is_home": true,
+                "conference": {
+                  "conference_id": 17,
+                  "division_id": 2,
+                  "sport_id": 5,
+                  "name": "Atlantic 10 Conference"
+                },
+                "division": {
+                  "division_id": 2,
+                  "sport_id": 5,
+                  "name": "NCAA Division I"
+                }
+              }
+            ],
+            "schedule": {
+              "league_name": "NCAA Men's Basketball",
+              "conference_competition": false,
+              "season_type": "Regular Season",
+              "season_year": 2027,
+              "event_name": "Roberts Wesleyan at St. Bonaventure - 2026-12-28T19:00:00Z",
+              "attendance": "0"
+            },
+            "markets": [],
+            "affiliate_source_ids": {
+              "25": "26DEC28RWCSBON",
+              "26": "1558528"
+            },
+            "affiliate_deep_links": {
+              "26": "https://polymarket.com/event/cbb-robwes-stbon-2026-12-28",
+              "25": "https://kalshi.com/markets/kxncaambgame/kxncaambgame-26dec28rwcsbon"
+            }
+          },
+          {
+            "event_id": "5fba9008ac3ae9b554194570d0f43789",
+            "event_uuid": "11f2-027b-88b98800-8bbf-826e7531064b",
+            "sport_id": 5,
+            "event_date": "2026-12-28T19:00:00Z",
+            "score": {
+              "event_id": "5fba9008ac3ae9b554194570d0f43789",
+              "event_status": "STATUS_SCHEDULED",
+              "team_id_away": 10425,
+              "team_id_home": 1696,
+              "winner_away": 0,
+              "winner_home": 0,
+              "score_away": 0,
+              "score_home": 0,
+              "score_away_by_period": [],
+              "score_home_by_period": [],
+              "venue_name": "G.B. Hodge Center",
+              "venue_location": "Spartanburg, SC",
+              "game_clock": 0,
+              "display_clock": "0.00",
+              "game_period": 0,
+              "broadcast": "ESPN+",
+              "event_status_detail": "12/28 - 2:00 PM EST",
+              "updated_at": "2026-10-30T23:16:49Z"
+            },
+            "teams": [
+              {
+                "team_id": 10425,
+                "name": "Virginia-Lynchburg",
+                "mascot": "Dragons",
+                "abbreviation": "VA-L",
+                "conference_id": 0,
+                "ranking": 99,
+                "record": "",
+                "is_away": true,
+                "is_home": false
+              },
+              {
+                "team_id": 1696,
+                "name": "USC Upstate",
+                "mascot": "Spartans",
+                "abbreviation": "SCUS",
+                "conference_id": 24,
+                "division_id": 2,
+                "ranking": 99,
+                "record": "5-10",
+                "is_away": false,
+                "is_home": true,
+                "conference": {
+                  "conference_id": 24,
+                  "division_id": 2,
+                  "sport_id": 5,
+                  "name": "Big South Conference"
+                },
+                "division": {
+                  "division_id": 2,
+                  "sport_id": 5,
+                  "name": "NCAA Division I"
+                }
+              }
+            ],
+            "teams_normalized": [
+              {
+                "team_id": 10425,
+                "name": "Virginia-Lynchburg",
+                "mascot": "Dragons",
+                "abbreviation": "VA-L",
+                "conference_id": 0,
+                "ranking": 99,
+                "record": "",
+                "is_away": true,
+                "is_home": false
+              },
+              {
+                "team_id": 1696,
+                "name": "USC Upstate",
+                "mascot": "Spartans",
+                "abbreviation": "SCUS",
+                "conference_id": 24,
+                "division_id": 2,
+                "ranking": 99,
+                "record": "5-10",
+                "is_away": false,
+                "is_home": true,
+                "conference": {
+                  "conference_id": 24,
+                  "division_id": 2,
+                  "sport_id": 5,
+                  "name": "Big South Conference"
+                },
+                "division": {
+                  "division_id": 2,
+                  "sport_id": 5,
+                  "name": "NCAA Division I"
+                }
+              }
+            ],
+            "schedule": {
+              "league_name": "NCAA Men's Basketball",
+              "conference_competition": false,
+              "season_type": "Regular Season",
+              "season_year": 2027,
+              "event_name": "Virginia Lynchburg at South Carolina Upstate - 2026-12-28T19:00:00Z",
+              "attendance": "0"
+            },
+            "markets": [],
+            "affiliate_source_ids": {
+              "25": "26DEC28VULSCUS",
+              "26": "1558542"
+            },
+            "affiliate_deep_links": {
+              "26": "https://polymarket.com/event/cbb-vulyn-scup-2026-12-28",
+              "25": "https://kalshi.com/markets/kxncaambgame/kxncaambgame-26dec28vulscus"
+            }
+          },
+          {
+            "event_id": "e15fe934d02b0a050abe8bb715608019",
+            "event_uuid": "11f2-027b-88b98800-8ad8-d9267316d19f",
+            "sport_id": 5,
+            "event_date": "2026-12-28T19:00:00Z",
+            "score": {
+              "event_id": "e15fe934d02b0a050abe8bb715608019",
+              "event_status": "STATUS_SCHEDULED",
+              "team_id_away": 10607,
+              "team_id_home": 1512,
+              "winner_away": 0,
+              "winner_home": 0,
+              "score_away": 0,
+              "score_home": 0,
+              "score_away_by_period": [],
+              "score_home_by_period": [],
+              "venue_name": "McDougald-McLendon Arena",
+              "venue_location": "Durham, NC",
+              "game_clock": 0,
+              "display_clock": "0.00",
+              "game_period": 0,
+              "broadcast": "",
+              "event_status_detail": "12/28 - 2:00 PM EST",
+              "updated_at": "2026-11-01T23:52:01Z"
+            },
+            "teams": [
+              {
+                "team_id": 10607,
+                "name": "TRUETMCCON",
+                "mascot": "Bears",
+                "abbreviation": "TRUET",
+                "conference_id": 0,
+                "ranking": 99,
+                "record": "",
+                "is_away": true,
+                "is_home": false
+              },
+              {
+                "team_id": 1512,
+                "name": "North Carolina Central",
+                "mascot": "Eagles",
+                "abbreviation": "NCCU",
+                "conference_id": 28,
+                "division_id": 2,
+                "ranking": 99,
+                "record": "3-12",
+                "is_away": false,
+                "is_home": true,
+                "conference": {
+                  "conference_id": 28,
+                  "division_id": 2,
+                  "sport_id": 5,
+                  "name": "Mid-Eastern Athletic Conference"
+                },
+                "division": {
+                  "division_id": 2,
+                  "sport_id": 5,
+                  "name": "NCAA Division I"
+                }
+              }
+            ],
+            "teams_normalized": [
+              {
+                "team_id": 10607,
+                "name": "TRUETMCCON",
+                "mascot": "Bears",
+                "abbreviation": "TRUET",
+                "conference_id": 0,
+                "ranking": 99,
+                "record": "",
+                "is_away": true,
+                "is_home": false
+              },
+              {
+                "team_id": 1512,
+                "name": "North Carolina Central",
+                "mascot": "Eagles",
+                "abbreviation": "NCCU",
+                "conference_id": 28,
+                "division_id": 2,
+                "ranking": 99,
+                "record": "3-12",
+                "is_away": false,
+                "is_home": true,
+                "conference": {
+                  "conference_id": 28,
+                  "division_id": 2,
+                  "sport_id": 5,
+                  "name": "Mid-Eastern Athletic Conference"
+                },
+                "division": {
+                  "division_id": 2,
+                  "sport_id": 5,
+                  "name": "NCAA Division I"
+                }
+              }
+            ],
+            "schedule": {
+              "league_name": "NCAA Men's Basketball",
+              "conference_competition": false,
+              "season_type": "Regular Season",
+              "season_year": 2027,
+              "event_name": "Truett McConnell at North Carolina Central - 2026-12-28T19:00:00Z",
+              "attendance": "0"
+            },
+            "markets": []
+          },
+          {
+            "event_id": "091a5a5a83209e611798cf3386acded3",
+            "event_uuid": "11f2-02f9-433ba000-8011-6026bc5d8b51",
+            "sport_id": 5,
+            "event_date": "2026-12-28T20:00:00Z",
+            "score": {
+              "event_id": "091a5a5a83209e611798cf3386acded3",
+              "event_status": "STATUS_SCHEDULED",
+              "team_id_away": 2599,
+              "team_id_home": 1572,
+              "winner_away": 0,
+              "winner_home": 0,
+              "score_away": 0,
+              "score_home": 0,
+              "score_away_by_period": [],
+              "score_home_by_period": [],
+              "venue_name": "F.G. Clark Activity Center",
+              "venue_location": "Baton Rouge, LA",
+              "game_clock": 0,
+              "display_clock": "0.00",
+              "game_period": 0,
+              "broadcast": "SWAC TV",
+              "event_status_detail": "12/28 - 3:00 PM EST",
+              "updated_at": "2026-12-15T17:00:32Z"
+            },
+            "teams": [
+              {
+                "team_id": 2599,
+                "name": "Southern-New Orleans",
+                "mascot": "Knights",
+                "abbreviation": "SU",
+                "conference_id": 0,
+                "division_id": 0,
+                "ranking": 99,
+                "record": "",
+                "is_away": true,
+                "is_home": false
+              },
+              {
+                "team_id": 1572,
+                "name": "Southern",
+                "mascot": "Jaguars",
+                "abbreviation": "SOU",
+                "conference_id": 29,
+                "division_id": 2,
+                "ranking": 99,
+                "record": "2-11",
+                "is_away": false,
+                "is_home": true,
+                "conference": {
+                  "conference_id": 29,
+                  "division_id": 2,
+                  "sport_id": 5,
+                  "name": "Southwestern Athletic Conference"
+                },
+                "division": {
+                  "division_id": 2,
+                  "sport_id": 5,
+                  "name": "NCAA Division I"
+                }
+              }
+            ],
+            "teams_normalized": [
+              {
+                "team_id": 2599,
+                "name": "Southern-New Orleans",
+                "mascot": "Knights",
+                "abbreviation": "SU",
+                "conference_id": 0,
+                "division_id": 0,
+                "ranking": 99,
+                "record": "",
+                "is_away": true,
+                "is_home": false
+              },
+              {
+                "team_id": 1572,
+                "name": "Southern",
+                "mascot": "Jaguars",
+                "abbreviation": "SOU",
+                "conference_id": 29,
+                "division_id": 2,
+                "ranking": 99,
+                "record": "2-11",
+                "is_away": false,
+                "is_home": true,
+                "conference": {
+                  "conference_id": 29,
+                  "division_id": 2,
+                  "sport_id": 5,
+                  "name": "Southwestern Athletic Conference"
+                },
+                "division": {
+                  "division_id": 2,
+                  "sport_id": 5,
+                  "name": "NCAA Division I"
+                }
+              }
+            ],
+            "schedule": {
+              "league_name": "NCAA Men's Basketball",
+              "conference_competition": false,
+              "season_type": "Regular Season",
+              "season_year": 2027,
+              "event_name": "Southern New Orleans at Southern - 2026-12-28T20:00:00Z",
+              "attendance": "0"
+            },
+            "markets": [],
+            "affiliate_source_ids": {
+              "26": "1558552"
+            },
+            "affiliate_deep_links": {
+              "26": "https://polymarket.com/event/cbb-snok-south-2026-12-28"
+            }
+          },
+          {
+            "event_id": "fb6767b0163667f860c433bed5471ee5",
+            "event_uuid": "11f2-02f9-433ba000-8d41-f6b6afe25e0d",
+            "sport_id": 5,
+            "event_date": "2026-12-28T20:00:00Z",
+            "score": {
+              "event_id": "fb6767b0163667f860c433bed5471ee5",
+              "event_status": "STATUS_SCHEDULED",
+              "team_id_away": 3821,
+              "team_id_home": 1679,
+              "winner_away": 0,
+              "winner_home": 0,
+              "score_away": 0,
+              "score_home": 0,
+              "score_away_by_period": [],
+              "score_home_by_period": [],
+              "venue_name": "Winthrop Coliseum",
+              "venue_location": "Rock Hill, SC",
+              "game_clock": 0,
+              "display_clock": "0.00",
+              "game_period": 0,
+              "broadcast": "ESPN+",
+              "event_status_detail": "12/28 - 3:00 PM EST",
+              "updated_at": "2026-10-30T23:16:49Z"
+            },
+            "teams": [
+              {
+                "team_id": 3821,
+                "name": "Morris College",
+                "mascot": "Hornets",
+                "abbreviation": "MOR",
+                "conference_id": 0,
+                "division_id": 0,
+                "ranking": 99,
+                "record": "",
+                "is_away": true,
+                "is_home": false
+              },
+              {
+                "team_id": 1679,
+                "name": "Winthrop",
+                "mascot": "Eagles",
+                "abbreviation": "WIN",
+                "conference_id": 24,
+                "division_id": 2,
+                "ranking": 99,
+                "record": "4-11",
+                "is_away": false,
+                "is_home": true,
+                "conference": {
+                  "conference_id": 24,
+                  "division_id": 2,
+                  "sport_id": 5,
+                  "name": "Big South Conference"
+                },
+                "division": {
+                  "division_id": 2,
+                  "sport_id": 5,
+                  "name": "NCAA Division I"
+                }
+              }
+            ],
+            "teams_normalized": [
+              {
+                "team_id": 3821,
+                "name": "Morris College",
+                "mascot": "Hornets",
+                "abbreviation": "MOR",
+                "conference_id": 0,
+                "division_id": 0,
+                "ranking": 99,
+                "record": "",
+                "is_away": true,
+                "is_home": false
+              },
+              {
+                "team_id": 1679,
+                "name": "Winthrop",
+                "mascot": "Eagles",
+                "abbreviation": "WIN",
+                "conference_id": 24,
+                "division_id": 2,
+                "ranking": 99,
+                "record": "4-11",
+                "is_away": false,
+                "is_home": true,
+                "conference": {
+                  "conference_id": 24,
+                  "division_id": 2,
+                  "sport_id": 5,
+                  "name": "Big South Conference"
+                },
+                "division": {
+                  "division_id": 2,
+                  "sport_id": 5,
+                  "name": "NCAA Division I"
+                }
+              }
+            ],
+            "schedule": {
+              "league_name": "NCAA Men's Basketball",
+              "conference_competition": false,
+              "season_type": "Regular Season",
+              "season_year": 2027,
+              "event_name": "Morris at Winthrop - 2026-12-28T20:00:00Z",
+              "attendance": "0"
+            },
+            "markets": [],
+            "affiliate_source_ids": {
+              "25": "26DEC28MCWIN",
+              "26": "1558548"
+            },
+            "affiliate_deep_links": {
+              "26": "https://polymarket.com/event/cbb-morri-winth-2026-12-28",
+              "25": "https://kalshi.com/markets/kxncaambgame/kxncaambgame-26dec28mcwin"
+            }
+          },
+          {
+            "event_id": "fe8b6b2e487cef61c7fa5a1ff7b7a695",
+            "event_uuid": "11f2-027b-88b98800-8ed9-946f96a59eb5",
+            "sport_id": 5,
+            "event_date": "2026-12-28T20:00:00Z",
+            "score": {
+              "event_id": "fe8b6b2e487cef61c7fa5a1ff7b7a695",
+              "event_status": "STATUS_SCHEDULED",
+              "team_id_away": 10363,
+              "team_id_home": 1453,
+              "winner_away": 0,
+              "winner_home": 0,
+              "score_away": 0,
+              "score_home": 0,
+              "score_away_by_period": [],
+              "score_home_by_period": [],
+              "venue_name": "Fredrick C. Hobdy Assembly Center",
+              "venue_location": "Grambling, LA",
+              "game_clock": 0,
+              "display_clock": "0.00",
+              "game_period": 0,
+              "broadcast": "",
+              "event_status_detail": "12/28 - 3:00 PM EST",
+              "updated_at": "2026-12-06T16:21:10Z"
+            },
+            "teams": [
+              {
+                "team_id": 10363,
+                "name": "College Of Biblical Studies",
+                "mascot": "Ambassadors",
+                "abbreviation": "CBSH",
+                "conference_id": 0,
+                "ranking": 99,
+                "record": "",
+                "is_away": true,
+                "is_home": false
+              },
+              {
+                "team_id": 1453,
+                "name": "Grambling State",
+                "mascot": "Tigers",
+                "abbreviation": "GRAM",
+                "conference_id": 29,
+                "division_id": 2,
+                "ranking": 99,
+                "record": "7-6",
+                "is_away": false,
+                "is_home": true,
+                "conference": {
+                  "conference_id": 29,
+                  "division_id": 2,
+                  "sport_id": 5,
+                  "name": "Southwestern Athletic Conference"
+                },
+                "division": {
+                  "division_id": 2,
+                  "sport_id": 5,
+                  "name": "NCAA Division I"
+                }
+              }
+            ],
+            "teams_normalized": [
+              {
+                "team_id": 10363,
+                "name": "College Of Biblical Studies",
+                "mascot": "Ambassadors",
+                "abbreviation": "CBSH",
+                "conference_id": 0,
+                "ranking": 99,
+                "record": "",
+                "is_away": true,
+                "is_home": false
+              },
+              {
+                "team_id": 1453,
+                "name": "Grambling State",
+                "mascot": "Tigers",
+                "abbreviation": "GRAM",
+                "conference_id": 29,
+                "division_id": 2,
+                "ranking": 99,
+                "record": "7-6",
+                "is_away": false,
+                "is_home": true,
+                "conference": {
+                  "conference_id": 29,
+                  "division_id": 2,
+                  "sport_id": 5,
+                  "name": "Southwestern Athletic Conference"
+                },
+                "division": {
+                  "division_id": 2,
+                  "sport_id": 5,
+                  "name": "NCAA Division I"
+                }
+              }
+            ],
+            "schedule": {
+              "league_name": "NCAA Men's Basketball",
+              "conference_competition": false,
+              "season_type": "Regular Season",
+              "season_year": 2027,
+              "event_name": "College of Biblical Studies at Grambling - 2026-12-28T20:00:00Z",
+              "attendance": "0"
+            },
+            "markets": [],
+            "affiliate_source_ids": {
+              "25": "26DEC28COBSGRAM",
+              "26": "1558554"
+            },
+            "affiliate_deep_links": {
+              "25": "https://kalshi.com/markets/kxncaambgame/kxncaambgame-26dec28cobsgram",
+              "26": "https://polymarket.com/event/cbb-bibl-grmbst-2026-12-28"
+            }
+          },
+          {
+            "event_id": "3dcb4cc9522edddedb33545207118aa9",
+            "event_uuid": "11f2-030a-06c47000-89dc-2b3f6aa0e7a3",
+            "sport_id": 5,
+            "event_date": "2026-12-28T22:00:00Z",
+            "score": {
+              "event_id": "3dcb4cc9522edddedb33545207118aa9",
+              "event_status": "STATUS_SCHEDULED",
+              "team_id_away": 3791,
+              "team_id_home": 1699,
+              "winner_away": 0,
+              "winner_home": 0,
+              "score_away": 0,
+              "score_home": 0,
+              "score_away_by_period": [],
+              "score_home_by_period": [],
+              "venue_name": "Joan Perry Brock Center",
+              "venue_location": "Farmville, VA",
+              "game_clock": 0,
+              "display_clock": "0.00",
+              "game_period": 0,
+              "broadcast": "ESPN+",
+              "event_status_detail": "12/28 - 5:00 PM EST",
+              "updated_at": "2026-10-31T09:12:44Z"
+            },
+            "teams": [
+              {
+                "team_id": 3791,
+                "name": "VU of Lynchburg",
+                "mascot": "Dragons",
+                "abbreviation": "VULYN",
+                "conference_id": 0,
+                "division_id": 0,
+                "ranking": 99,
+                "record": "",
+                "is_away": true,
+                "is_home": false
+              },
+              {
+                "team_id": 1699,
+                "name": "Longwood",
+                "mascot": "Lancers",
+                "abbreviation": "LONG",
+                "conference_id": 24,
+                "division_id": 2,
+                "ranking": 99,
+                "record": "8-7",
+                "is_away": false,
+                "is_home": true,
+                "conference": {
+                  "conference_id": 24,
+                  "division_id": 2,
+                  "sport_id": 5,
+                  "name": "Big South Conference"
+                },
+                "division": {
+                  "division_id": 2,
+                  "sport_id": 5,
+                  "name": "NCAA Division I"
+                }
+              }
+            ],
+            "teams_normalized": [
+              {
+                "team_id": 3791,
+                "name": "VU of Lynchburg",
+                "mascot": "Dragons",
+                "abbreviation": "VULYN",
+                "conference_id": 0,
+                "division_id": 0,
+                "ranking": 99,
+                "record": "",
+                "is_away": true,
+                "is_home": false
+              },
+              {
+                "team_id": 1699,
+                "name": "Longwood",
+                "mascot": "Lancers",
+                "abbreviation": "LONG",
+                "conference_id": 24,
+                "division_id": 2,
+                "ranking": 99,
+                "record": "8-7",
+                "is_away": false,
+                "is_home": true,
+                "conference": {
+                  "conference_id": 24,
+                  "division_id": 2,
+                  "sport_id": 5,
+                  "name": "Big South Conference"
+                },
+                "division": {
+                  "division_id": 2,
+                  "sport_id": 5,
+                  "name": "NCAA Division I"
+                }
+              }
+            ],
+            "schedule": {
+              "league_name": "NCAA Men's Basketball",
+              "conference_competition": false,
+              "season_type": "Regular Season",
+              "season_year": 2027,
+              "event_name": "Lynchburg at Longwood - 2026-12-28T22:00:00Z",
+              "attendance": "0"
+            },
+            "markets": []
+          },
+          {
+            "event_id": "7b3b75b796fe34b1c672d6521c8c9eb0",
+            "event_uuid": "11f2-030a-06c47000-8885-99a72517fcc7",
+            "sport_id": 5,
+            "event_date": "2026-12-28T22:00:00Z",
+            "score": {
+              "event_id": "7b3b75b796fe34b1c672d6521c8c9eb0",
+              "event_status": "STATUS_SCHEDULED",
+              "team_id_away": 2634,
+              "team_id_home": 1703,
+              "winner_away": 0,
+              "winner_home": 0,
+              "score_away": 0,
+              "score_home": 0,
+              "score_away_by_period": [],
+              "score_home_by_period": [],
+              "venue_name": "Chiles Center",
+              "venue_location": "Portland, OR",
+              "game_clock": 0,
+              "display_clock": "0.00",
+              "game_period": 0,
+              "broadcast": "ESPN+",
+              "event_status_detail": "12/28 - 5:00 PM EST",
+              "updated_at": "2026-10-30T20:04:36Z"
+            },
+            "teams": [
+              {
+                "team_id": 2634,
+                "name": "Evergreen State",
+                "mascot": "Geoducks",
+                "abbreviation": "EVG",
+                "conference_id": 0,
+                "division_id": 0,
+                "ranking": 99,
+                "record": "",
+                "is_away": true,
+                "is_home": false
+              },
+              {
+                "team_id": 1703,
+                "name": "Portland",
+                "mascot": "Pilots",
+                "abbreviation": "PORT",
+                "conference_id": 15,
+                "division_id": 2,
+                "ranking": 99,
+                "record": "7-8",
+                "is_away": false,
+                "is_home": true,
+                "conference": {
+                  "conference_id": 15,
+                  "division_id": 2,
+                  "sport_id": 5,
+                  "name": "West Coast Conference"
+                },
+                "division": {
+                  "division_id": 2,
+                  "sport_id": 5,
+                  "name": "NCAA Division I"
+                }
+              }
+            ],
+            "teams_normalized": [
+              {
+                "team_id": 2634,
+                "name": "Evergreen State",
+                "mascot": "Geoducks",
+                "abbreviation": "EVG",
+                "conference_id": 0,
+                "division_id": 0,
+                "ranking": 99,
+                "record": "",
+                "is_away": true,
+                "is_home": false
+              },
+              {
+                "team_id": 1703,
+                "name": "Portland",
+                "mascot": "Pilots",
+                "abbreviation": "PORT",
+                "conference_id": 15,
+                "division_id": 2,
+                "ranking": 99,
+                "record": "7-8",
+                "is_away": false,
+                "is_home": true,
+                "conference": {
+                  "conference_id": 15,
+                  "division_id": 2,
+                  "sport_id": 5,
+                  "name": "West Coast Conference"
+                },
+                "division": {
+                  "division_id": 2,
+                  "sport_id": 5,
+                  "name": "NCAA Division I"
+                }
+              }
+            ],
+            "schedule": {
+              "league_name": "NCAA Men's Basketball",
+              "conference_competition": false,
+              "season_type": "Regular Season",
+              "season_year": 2027,
+              "event_name": "Evergreen State at Portland - 2026-12-28T22:00:00Z",
+              "attendance": "0"
+            },
+            "markets": [],
+            "affiliate_source_ids": {
+              "26": "1558532"
+            },
+            "affiliate_deep_links": {
+              "26": "https://polymarket.com/event/cbb-ever-port-2026-12-28"
+            }
+          },
+          {
+            "event_id": "adb496bcbdc07cfb7b711c525c22441a",
+            "event_uuid": "11f2-027b-88b98800-8824-5d02143aa986",
+            "sport_id": 5,
+            "event_date": "2026-12-28T22:00:00Z",
+            "rotation_number_away": 1078,
+            "rotation_number_home": 1079,
+            "score": {
+              "event_id": "adb496bcbdc07cfb7b711c525c22441a",
+              "event_status": "STATUS_SCHEDULED",
+              "team_id_away": 1413,
+              "team_id_home": 1538,
+              "winner_away": 0,
+              "winner_home": 0,
+              "score_away": 0,
+              "score_home": 0,
+              "score_away_by_period": [],
+              "score_home_by_period": [],
+              "venue_name": "Chartway Arena",
+              "venue_location": "Norfolk, VA",
+              "game_clock": 0,
+              "display_clock": "0.00",
+              "game_period": 0,
+              "broadcast": "ESPN+",
+              "event_status_detail": "12/28 - 5:00 PM EST",
+              "updated_at": "2026-10-30T18:38:09Z"
+            },
+            "teams": [
+              {
+                "team_id": 1413,
+                "name": "Charleston Southern",
+                "mascot": "Buccaneers",
+                "abbreviation": "CHSO",
+                "conference_id": 24,
+                "division_id": 2,
+                "ranking": 99,
+                "record": "7-8",
+                "is_away": true,
+                "is_home": false,
+                "conference": {
+                  "conference_id": 24,
+                  "division_id": 2,
+                  "sport_id": 5,
+                  "name": "Big South Conference"
+                },
+                "division": {
+                  "division_id": 2,
+                  "sport_id": 5,
+                  "name": "NCAA Division I"
+                }
+              },
+              {
+                "team_id": 1538,
+                "name": "Old Dominion",
+                "mascot": "Monarchs",
+                "abbreviation": "ODU",
+                "conference_id": 8,
+                "division_id": 2,
+                "ranking": 99,
+                "record": "10-4",
+                "is_away": false,
+                "is_home": true,
+                "conference": {
+                  "conference_id": 8,
+                  "division_id": 2,
+                  "sport_id": 5,
+                  "name": "Sun Belt Conference"
+                },
+                "division": {
+                  "division_id": 2,
+                  "sport_id": 5,
+                  "name": "NCAA Division I"
+                }
+              }
+            ],
+            "teams_normalized": [
+              {
+                "team_id": 1413,
+                "name": "Charleston Southern",
+                "mascot": "Buccaneers",
+                "abbreviation": "CHSO",
+                "conference_id": 24,
+                "division_id": 2,
+                "ranking": 99,
+                "record": "7-8",
+                "is_away": true,
+                "is_home": false,
+                "conference": {
+                  "conference_id": 24,
+                  "division_id": 2,
+                  "sport_id": 5,
+                  "name": "Big South Conference"
+                },
+                "division": {
+                  "division_id": 2,
+                  "sport_id": 5,
+                  "name": "NCAA Division I"
+                }
+              },
+              {
+                "team_id": 1538,
+                "name": "Old Dominion",
+                "mascot": "Monarchs",
+                "abbreviation": "ODU",
+                "conference_id": 8,
+                "division_id": 2,
+                "ranking": 99,
+                "record": "10-4",
+                "is_away": false,
+                "is_home": true,
+                "conference": {
+                  "conference_id": 8,
+                  "division_id": 2,
+                  "sport_id": 5,
+                  "name": "Sun Belt Conference"
+                },
+                "division": {
+                  "division_id": 2,
+                  "sport_id": 5,
+                  "name": "NCAA Division I"
+                }
+              }
+            ],
+            "schedule": {
+              "league_name": "NCAA Men's Basketball",
+              "conference_competition": false,
+              "season_type": "Regular Season",
+              "season_year": 2027,
+              "event_name": "Charleston Southern at Old Dominion - 2026-12-28T22:00:00Z",
+              "attendance": "0"
+            },
+            "markets": [
+              {
+                "id": 9990914,
+                "market_id": 1,
+                "period_id": 0,
+                "name": "moneyline",
+                "market_description": "Win the game outright.",
+                "participants": [
+                  {
+                    "id": 1413,
+                    "type": "TYPE_TEAM",
+                    "name": "Charleston Southern Buccaneers",
+                    "lines": [
+                      {
+                        "id": "805cb2fcba0c2897f06603a42a5822b1",
+                        "prices": {
+                          "19": {
+                            "id": "757346505",
+                            "price": 690,
+                            "price_delta": -40,
+                            "is_main_line": true,
+                            "updated_at": "2026-12-27T22:02:55Z",
+                            "source_id": "0ML87806825_3"
+                          }
+                        }
+                      }
+                    ]
+                  },
+                  {
+                    "id": 1538,
+                    "type": "TYPE_TEAM",
+                    "name": "Old Dominion Monarchs",
+                    "lines": [
+                      {
+                        "id": "fbe0ebb8b0904b23fe2d3024c58332eb",
+                        "prices": {
+                          "19": {
+                            "id": "757346504",
+                            "price": -980,
+                            "price_delta": 60,
+                            "is_main_line": true,
+                            "updated_at": "2026-12-27T22:02:55Z",
+                            "source_id": "0ML87806825_1"
+                          }
+                        }
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": 9936314,
+                "market_id": 2,
+                "period_id": 0,
+                "name": "handicap",
+                "market_description": "Win or lose by a specified margin.",
+                "participants": [
+                  {
+                    "id": 1413,
+                    "type": "TYPE_TEAM",
+                    "name": "Charleston Southern Buccaneers",
+                    "lines": [
+                      {
+                        "id": "4051fcf6936bffec04724e4008b7279b",
+                        "value": "+12.5",
+                        "prices": {
+                          "19": {
+                            "id": "757154365",
+                            "price": -102,
+                            "price_delta": 2,
+                            "is_main_line": true,
+                            "updated_at": "2026-12-27T22:02:55Z",
+                            "source_id": "0HC87806825P1250_3"
+                          }
+                        }
+                      }
+                    ]
+                  },
+                  {
+                    "id": 1538,
+                    "type": "TYPE_TEAM",
+                    "name": "Old Dominion Monarchs",
+                    "lines": [
+                      {
+                        "id": "16fb2509ed933e9850eced790d326d82",
+                        "value": "-12.5",
+                        "prices": {
+                          "19": {
+                            "id": "757154344",
+                            "price": -118,
+                            "price_delta": 13,
+                            "is_main_line": true,
+                            "updated_at": "2026-12-27T22:02:55Z",
+                            "source_id": "0HC87806825N1250_1"
+                          }
+                        }
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": 9936322,
+                "market_id": 3,
+                "period_id": 0,
+                "name": "totals",
+                "market_description": "Over/under on the combined score.",
+                "participants": [
+                  {
+                    "id": 9,
+                    "type": "TYPE_RESULT",
+                    "name": "Over",
+                    "lines": [
+                      {
+                        "id": "478bd9764c6c953b2c39d8d96a0fe79d",
+                        "value": "144.5",
+                        "prices": {
+                          "19": {
+                            "id": "756598337",
+                            "price": -113,
+                            "price_delta": 2,
+                            "is_main_line": true,
+                            "updated_at": "2026-12-27T04:47:11Z",
+                            "source_id": "0OU87806825O14450_1"
+                          }
+                        }
+                      }
+                    ]
+                  },
+                  {
+                    "id": 10,
+                    "type": "TYPE_RESULT",
+                    "name": "Under",
+                    "lines": [
+                      {
+                        "id": "53038fc6b5c566335c83130a5e973518",
+                        "value": "144.5",
+                        "prices": {
+                          "19": {
+                            "id": "756598338",
+                            "price": -107,
+                            "price_delta": -2,
+                            "is_main_line": true,
+                            "updated_at": "2026-12-27T04:47:11Z",
+                            "source_id": "0OU87806825U14450_3"
+                          }
+                        }
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "affiliate_source_ids": {
+              "28": "726703280413082017",
+              "31": "384552",
+              "21": "1028541750",
+              "23": "36475947",
+              "26": "cbb-chsou-old-2026-12-28",
+              "35": "edbac579-37ab-4976-a102-17aabd6ea440",
+              "37": "308a8d2a-4b66-4a20-90fa-550eeee72b7e",
+              "2": "35249795",
+              "22": "20213826",
+              "38": "176206",
+              "39": "12394085",
+              "30": "01a2af50-bc4f-74e0-9e82-47a4ce61239a",
+              "34": "213585551",
+              "36": "1028541750",
+              "19": "87806825",
+              "25": "26DEC28CHSOODU"
+            },
+            "affiliate_deep_links": {
+              "22": "https://sports.nj.betmgm.com/en/sports/events/20213826",
+              "2": "https://www.bovada.lv/sports/basketball/college-basketball/charleston-southern-old-dominion-202612281700",
+              "36": "https://www.betrivers.com/?page=sportsbook#event/1028541750",
+              "38": "https://app.onyxodds.com/predictions/game/176206",
+              "39": "https://fanaticsmarkets.com/sports/basketball/cbb-m/charleston-southern-buccaneers-vs-old-dominion-monarchs",
+              "21": "https://www.unibet.com/",
+              "23": "https://sportsbook.fanduel.com/basketball/ncaa-basketball-mens-games/charleston-southern-@-old-dominion-36475947",
+              "19": "https://sportsbook.draftkings.com/event/charleston-southern-%40-old-dominion/35247053",
+              "35": "https://sportsbook.caesars.com/",
+              "37": "https://www.gemini.com/predictions/NCAAM-2612282200-CHSO-ODU-M",
+              "34": "https://ppm.heritage.linepros.com/live/#!/event/213585551",
+              "25": "https://kalshi.com/markets/kxncaambgame/kxncaambgame-26dec28chsoodu",
+              "31": "https://polymarket.us/event/cbb-chsou-old-2026-12-28",
+              "26": "https://polymarket.com/event/cbb-chsou-old-2026-12-28",
+              "30": "https://novig.com/event-markets/01a2af50-bc4f-74e0-9e82-47a4ce61239a",
+              "28": "https://app.hardrock.bet/competition/ncaam/726703280413082017"
+            },
+            "affiliate_deep_link_types": {
+              "21": "catalog",
+              "35": "catalog"
+            }
+          },
+          {
+            "event_id": "effb649a99b04943b791859600d8b767",
+            "event_uuid": "11f2-030a-06c47000-8011-8c6a34a1646c",
+            "sport_id": 5,
+            "event_date": "2026-12-28T22:00:00Z",
+            "score": {
+              "event_id": "effb649a99b04943b791859600d8b767",
+              "event_status": "STATUS_SCHEDULED",
+              "team_id_away": 308497,
+              "team_id_home": 1641,
+              "winner_away": 0,
+              "winner_home": 0,
+              "score_away": 0,
+              "score_home": 0,
+              "score_away_by_period": [],
+              "score_home_by_period": [],
+              "venue_name": "Trask Coliseum",
+              "venue_location": "Wilmington, NC",
+              "game_clock": 0,
+              "display_clock": "0.00",
+              "game_period": 0,
+              "broadcast": "FloSports",
+              "event_status_detail": "12/28 - 5:00 PM EST",
+              "updated_at": "2026-12-15T17:00:32Z"
+            },
+            "teams": [
+              {
+                "team_id": 308497,
+                "name": "Columbia (SC)",
+                "mascot": "Fighting Koalas",
+                "abbreviation": "CCSC",
+                "ranking": 99,
+                "record": "",
+                "is_away": true,
+                "is_home": false
+              },
+              {
+                "team_id": 1641,
+                "name": "UNC Wilmington",
+                "mascot": "Seahawks",
+                "abbreviation": "UNCW",
+                "conference_id": 12,
+                "division_id": 2,
+                "ranking": 99,
+                "record": "12-1",
+                "is_away": false,
+                "is_home": true,
+                "conference": {
+                  "conference_id": 12,
+                  "division_id": 2,
+                  "sport_id": 5,
+                  "name": "Coastal Athletic Association"
+                },
+                "division": {
+                  "division_id": 2,
+                  "sport_id": 5,
+                  "name": "NCAA Division I"
+                }
+              }
+            ],
+            "teams_normalized": [
+              {
+                "team_id": 308497,
+                "name": "Columbia (SC)",
+                "mascot": "Fighting Koalas",
+                "abbreviation": "CCSC",
+                "ranking": 99,
+                "record": "",
+                "is_away": true,
+                "is_home": false
+              },
+              {
+                "team_id": 1641,
+                "name": "UNC Wilmington",
+                "mascot": "Seahawks",
+                "abbreviation": "UNCW",
+                "conference_id": 12,
+                "division_id": 2,
+                "ranking": 99,
+                "record": "12-1",
+                "is_away": false,
+                "is_home": true,
+                "conference": {
+                  "conference_id": 12,
+                  "division_id": 2,
+                  "sport_id": 5,
+                  "name": "Coastal Athletic Association"
+                },
+                "division": {
+                  "division_id": 2,
+                  "sport_id": 5,
+                  "name": "NCAA Division I"
+                }
+              }
+            ],
+            "schedule": {
+              "league_name": "NCAA Men's Basketball",
+              "conference_competition": false,
+              "season_type": "Regular Season",
+              "season_year": 2027,
+              "event_name": "Columbia (SC) at UNC Wilmington - 2026-12-28T22:00:00Z",
+              "attendance": "0"
+            },
+            "markets": []
+          },
+          {
+            "event_id": "02be07bd4513181792fc77b269d160f6",
+            "event_uuid": "11f2-027b-88b98800-867a-a928e99d6370",
+            "sport_id": 5,
+            "event_date": "2026-12-28T23:00:00Z",
+            "score": {
+              "event_id": "02be07bd4513181792fc77b269d160f6",
+              "event_status": "STATUS_SCHEDULED",
+              "team_id_away": 308496,
+              "team_id_home": 1596,
+              "winner_away": 0,
+              "winner_home": 0,
+              "score_away": 0,
+              "score_home": 0,
+              "score_away_by_period": [],
+              "score_home_by_period": [],
+              "venue_name": "SECU Arena",
+              "venue_location": "Towson, MD",
+              "game_clock": 0,
+              "display_clock": "0.00",
+              "game_period": 0,
+              "broadcast": "FloSports",
+              "event_status_detail": "12/28 - 6:00 PM EST",
+              "updated_at": "2026-12-15T17:00:32Z"
+            },
+            "teams": [
+              {
+                "team_id": 308496,
+                "name": "Johns Hopkins",
+                "mascot": "Blue Jays",
+                "abbreviation": "JHU",
+                "ranking": 99,
+                "record": "",
+                "is_away": true,
+                "is_home": false
+              },
+              {
+                "team_id": 1596,
+                "name": "Towson",
+                "mascot": "Tigers",
+                "abbreviation": "TOWS",
+                "conference_id": 12,
+                "division_id": 2,
+                "ranking": 99,
+                "record": "7-6",
+                "is_away": false,
+                "is_home": true,
+                "conference": {
+                  "conference_id": 12,
+                  "division_id": 2,
+                  "sport_id": 5,
+                  "name": "Coastal Athletic Association"
+                },
+                "division": {
+                  "division_id": 2,
+                  "sport_id": 5,
+                  "name": "NCAA Division I"
+                }
+              }
+            ],
+            "teams_normalized": [
+              {
+                "team_id": 308496,
+                "name": "Johns Hopkins",
+                "mascot": "Blue Jays",
+                "abbreviation": "JHU",
+                "ranking": 99,
+                "record": "",
+                "is_away": true,
+                "is_home": false
+              },
+              {
+                "team_id": 1596,
+                "name": "Towson",
+                "mascot": "Tigers",
+                "abbreviation": "TOWS",
+                "conference_id": 12,
+                "division_id": 2,
+                "ranking": 99,
+                "record": "7-6",
+                "is_away": false,
+                "is_home": true,
+                "conference": {
+                  "conference_id": 12,
+                  "division_id": 2,
+                  "sport_id": 5,
+                  "name": "Coastal Athletic Association"
+                },
+                "division": {
+                  "division_id": 2,
+                  "sport_id": 5,
+                  "name": "NCAA Division I"
+                }
+              }
+            ],
+            "schedule": {
+              "league_name": "NCAA Men's Basketball",
+              "conference_competition": false,
+              "season_type": "Regular Season",
+              "season_year": 2027,
+              "event_name": "Johns Hopkins at Towson - 2026-12-28T23:00:00Z",
+              "attendance": "0"
+            },
+            "markets": [],
+            "affiliate_source_ids": {
+              "25": "26DEC28JHUTOWS",
+              "26": "1558546"
+            },
+            "affiliate_deep_links": {
+              "26": "https://polymarket.com/event/cbb-johns-tows-2026-12-28",
+              "25": "https://kalshi.com/markets/kxncaambgame/kxncaambgame-26dec28jhutows"
+            }
+          }
+        ]
+      }
+    }
+  ]
+}
