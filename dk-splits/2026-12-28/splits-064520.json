@@ -1,0 +1,184 @@
+{
+  "collected_at_central": "2026-12-28T06:45:20.409960-06:00",
+  "source": "https://dknetwork.draftkings.com/draftkings-sportsbook-betting-splits/",
+  "sport_id": "92483",
+  "moneyline_games": 5,
+  "spread_games": 10,
+  "games": [
+    {
+      "away": "Campbell",
+      "home": "Mississippi State",
+      "moneyline": {
+        "away": "Campbell",
+        "home": "Mississippi State",
+        "line": "-2500",
+        "handle_pct": 100,
+        "bets_pct": 100,
+        "difference": 0
+      },
+      "spread": {
+        "away": "Campbell",
+        "home": "Mississippi State",
+        "line": "-18.5",
+        "handle_pct": 94,
+        "bets_pct": 73,
+        "difference": 21
+      },
+      "status": "PASS"
+    },
+    {
+      "away": "Charleston Southern",
+      "home": "Old Dominion",
+      "moneyline": {
+        "away": "Charleston Southern",
+        "home": "Old Dominion",
+        "line": "-850",
+        "handle_pct": 100,
+        "bets_pct": 100,
+        "difference": 0
+      },
+      "spread": {
+        "away": "Charleston Southern",
+        "home": "Old Dominion",
+        "line": "-12.5",
+        "handle_pct": 9,
+        "bets_pct": 50,
+        "difference": -41
+      },
+      "status": "FAIL"
+    },
+    {
+      "away": "Cornell",
+      "home": "Washington",
+      "moneyline": {
+        "away": "Cornell",
+        "home": "Washington",
+        "line": "-1220",
+        "handle_pct": 100,
+        "bets_pct": 100,
+        "difference": 0
+      },
+      "spread": {
+        "away": "Cornell",
+        "home": "Washington",
+        "line": "-14.5",
+        "handle_pct": 94,
+        "bets_pct": 71,
+        "difference": 23
+      },
+      "status": "PASS"
+    },
+    {
+      "away": "Gardner-Webb",
+      "home": "Kentucky",
+      "moneyline": null,
+      "spread": {
+        "away": "Gardner-Webb",
+        "home": "Kentucky",
+        "line": "-30.5",
+        "handle_pct": 57,
+        "bets_pct": 73,
+        "difference": -16
+      },
+      "status": "PENDING"
+    },
+    {
+      "away": "Incarnate Word",
+      "home": "Arizona",
+      "moneyline": null,
+      "spread": {
+        "away": "Incarnate Word",
+        "home": "Arizona",
+        "line": "-36.5",
+        "handle_pct": 86,
+        "bets_pct": 79,
+        "difference": 7
+      },
+      "status": "PENDING"
+    },
+    {
+      "away": "Jackson State",
+      "home": "Ole Miss",
+      "moneyline": null,
+      "spread": {
+        "away": "Jackson State",
+        "home": "Ole Miss",
+        "line": "-34.5",
+        "handle_pct": 100,
+        "bets_pct": 88,
+        "difference": 12
+      },
+      "status": "PENDING"
+    },
+    {
+      "away": "Mississippi Valley",
+      "home": "Texas Tech",
+      "moneyline": null,
+      "spread": {
+        "away": "Mississippi Valley",
+        "home": "Texas Tech",
+        "line": "-37.5",
+        "handle_pct": 100,
+        "bets_pct": 93,
+        "difference": 7
+      },
+      "status": "PENDING"
+    },
+    {
+      "away": "Stetson",
+      "home": "Central Arkansas",
+      "moneyline": {
+        "away": "Stetson",
+        "home": "Central Arkansas",
+        "line": "-1060",
+        "handle_pct": 100,
+        "bets_pct": 100,
+        "difference": 0
+      },
+      "spread": {
+        "away": "Stetson",
+        "home": "Central Arkansas",
+        "line": "-14.5",
+        "handle_pct": 100,
+        "bets_pct": 50,
+        "difference": 50
+      },
+      "status": "PASS"
+    },
+    {
+      "away": "ULM",
+      "home": "Oklahoma",
+      "moneyline": null,
+      "spread": {
+        "away": "ULM",
+        "home": "Oklahoma",
+        "line": "-27.5",
+        "handle_pct": 100,
+        "bets_pct": 78,
+        "difference": 22
+      },
+      "status": "PENDING"
+    },
+    {
+      "away": "Washington State",
+      "home": "LSU",
+      "moneyline": {
+        "away": "Washington State",
+        "home": "LSU",
+        "line": "-3500",
+        "handle_pct": 30,
+        "bets_pct": 95,
+        "difference": -65
+      },
+      "spread": {
+        "away": "Washington State",
+        "home": "LSU",
+        "line": "-20.5",
+        "handle_pct": 100,
+        "bets_pct": 90,
+        "difference": 10
+      },
+      "status": "FAIL"
+    }
+  ]
+}
