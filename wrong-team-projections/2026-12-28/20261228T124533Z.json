@@ -1,0 +1,112 @@
+{
+  "date": "2026-12-28",
+  "generated_at_utc": "2026-12-28T12:45:33.569Z",
+  "torvik": [],
+  "torvik_retrieved_at_utc": null,
+  "torvik_source": null,
+  "torvik_collection_status": "unavailable",
+  "haslam": [
+    {
+      "date": "2026-12-28",
+      "away": "Incarnate Word",
+      "home": "Arizona",
+      "neutral": false,
+      "away_score": 52.54,
+      "home_score": 95.65,
+      "home_margin": 43.11
+    },
+    {
+      "date": "2026-12-28",
+      "away": "Jackson State",
+      "home": "Ole Miss",
+      "neutral": false,
+      "away_score": 49.87,
+      "home_score": 87.22,
+      "home_margin": 37.35
+    },
+    {
+      "date": "2026-12-28",
+      "away": "Washington St.",
+      "home": "LSU",
+      "neutral": false,
+      "away_score": 64.66,
+      "home_score": 87.95,
+      "home_margin": 23.29
+    },
+    {
+      "date": "2026-12-28",
+      "away": "Miss. Valley St.",
+      "home": "Texas Tech",
+      "neutral": false,
+      "away_score": 47.44,
+      "home_score": 76.5,
+      "home_margin": 29.06
+    },
+    {
+      "date": "2026-12-28",
+      "away": "Gardner-Webb",
+      "home": "Kentucky",
+      "neutral": false,
+      "away_score": 57.48,
+      "home_score": 86.58,
+      "home_margin": 29.1
+    },
+    {
+      "date": "2026-12-28",
+      "away": "Campbell",
+      "home": "Mississippi St.",
+      "neutral": false,
+      "away_score": 68.21,
+      "home_score": 84.46,
+      "home_margin": 16.25
+    },
+    {
+      "date": "2026-12-28",
+      "away": "UL Monroe",
+      "home": "Oklahoma",
+      "neutral": false,
+      "away_score": 58.46,
+      "home_score": 79.01,
+      "home_margin": 20.56
+    },
+    {
+      "date": "2026-12-28",
+      "away": "Cornell",
+      "home": "Washington",
+      "neutral": false,
+      "away_score": 74.04,
+      "home_score": 86.41,
+      "home_margin": 12.37
+    },
+    {
+      "date": "2026-12-28",
+      "away": "Stetson",
+      "home": "Cent. Arkansas",
+      "neutral": false,
+      "away_score": 69.24,
+      "home_score": 87.2,
+      "home_margin": 17.96
+    },
+    {
+      "date": "2026-12-28",
+      "away": "Charleston So.",
+      "home": "Old Dominion",
+      "neutral": false,
+      "away_score": 62.19,
+      "home_score": 77.76,
+      "home_margin": 15.57
+    },
+    {
+      "date": "2026-12-28",
+      "away": "West Florida",
+      "home": "Tarleton",
+      "neutral": false,
+      "away_score": 64.68,
+      "home_score": 74.47,
+      "home_margin": 9.79
+    }
+  ],
+  "haslam_retrieved_at_utc": "2026-12-28T12:45:27.370Z",
+  "haslam_source": "automated",
+  "haslam_collection_status": "fresh"
+}
