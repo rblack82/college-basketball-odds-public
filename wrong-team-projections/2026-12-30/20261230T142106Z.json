@@ -1,0 +1,400 @@
+{
+  "date": "2026-12-30",
+  "generated_at_utc": "2026-12-30T14:21:06.906Z",
+  "torvik": [],
+  "torvik_retrieved_at_utc": null,
+  "torvik_source": null,
+  "torvik_collection_status": "unavailable",
+  "haslam": [
+    {
+      "date": "2026-12-30",
+      "away": "New Haven",
+      "home": "Nebraska",
+      "neutral": false,
+      "away_score": 49.23,
+      "home_score": 86.2,
+      "home_margin": 36.97
+    },
+    {
+      "date": "2026-12-30",
+      "away": "St. John's",
+      "home": "Providence",
+      "neutral": false,
+      "away_score": 78.65,
+      "home_score": 69.32,
+      "home_margin": -9.33
+    },
+    {
+      "date": "2026-12-30",
+      "away": "Duke",
+      "home": "Georgia Tech",
+      "neutral": false,
+      "away_score": 86.93,
+      "home_score": 65.19,
+      "home_margin": -21.75
+    },
+    {
+      "date": "2026-12-30",
+      "away": "USC",
+      "home": "Purdue",
+      "neutral": false,
+      "away_score": 73.49,
+      "home_score": 69.18,
+      "home_margin": -4.31
+    },
+    {
+      "date": "2026-12-30",
+      "away": "ECU",
+      "home": "Memphis",
+      "neutral": false,
+      "away_score": 63.91,
+      "home_score": 90.24,
+      "home_margin": 26.33
+    },
+    {
+      "date": "2026-12-30",
+      "away": "Louisville",
+      "home": "Virginia Tech",
+      "neutral": false,
+      "away_score": 73.57,
+      "home_score": 75.06,
+      "home_margin": 1.49
+    },
+    {
+      "date": "2026-12-30",
+      "away": "Oregon",
+      "home": "Ohio State",
+      "neutral": false,
+      "away_score": 78.1,
+      "home_score": 83.27,
+      "home_margin": 5.17
+    },
+    {
+      "date": "2026-12-30",
+      "away": "Toledo",
+      "home": "Michigan",
+      "neutral": false,
+      "away_score": 70.67,
+      "home_score": 92.67,
+      "home_margin": 22
+    },
+    {
+      "date": "2026-12-30",
+      "away": "Stanford",
+      "home": "Notre Dame",
+      "neutral": false,
+      "away_score": 66.07,
+      "home_score": 72.72,
+      "home_margin": 6.65
+    },
+    {
+      "date": "2026-12-30",
+      "away": "G. Washington",
+      "home": "Loyola-Chicago",
+      "neutral": false,
+      "away_score": 70.21,
+      "home_score": 66.99,
+      "home_margin": -3.22
+    },
+    {
+      "date": "2026-12-30",
+      "away": "California",
+      "home": "North Carolina",
+      "neutral": false,
+      "away_score": 75.07,
+      "home_score": 77.63,
+      "home_margin": 2.57
+    },
+    {
+      "date": "2026-12-30",
+      "away": "VCU",
+      "home": "St. Bonaventure",
+      "neutral": false,
+      "away_score": 75.99,
+      "home_score": 68.94,
+      "home_margin": -7.05
+    },
+    {
+      "date": "2026-12-30",
+      "away": "Xavier",
+      "home": "Georgetown",
+      "neutral": false,
+      "away_score": 78.83,
+      "home_score": 77.17,
+      "home_margin": -1.67
+    },
+    {
+      "date": "2026-12-30",
+      "away": "Seton Hall",
+      "home": "DePaul",
+      "neutral": false,
+      "away_score": 60.76,
+      "home_score": 62.24,
+      "home_margin": 1.47
+    },
+    {
+      "date": "2026-12-30",
+      "away": "Colorado State",
+      "home": "Wisconsin",
+      "neutral": false,
+      "away_score": 66.68,
+      "home_score": 75.29,
+      "home_margin": 8.61
+    },
+    {
+      "date": "2026-12-30",
+      "away": "USF",
+      "home": "Tulsa",
+      "neutral": false,
+      "away_score": 73.83,
+      "home_score": 79.83,
+      "home_margin": 6
+    },
+    {
+      "date": "2026-12-30",
+      "away": "Saint Louis",
+      "home": "Fordham",
+      "neutral": false,
+      "away_score": 79.31,
+      "home_score": 76.81,
+      "home_margin": -2.5
+    },
+    {
+      "date": "2026-12-30",
+      "away": "Tenn. Tech",
+      "home": "Wofford",
+      "neutral": false,
+      "away_score": 94.37,
+      "home_score": 82.75,
+      "home_margin": -11.62
+    },
+    {
+      "date": "2026-12-30",
+      "away": "Davidson",
+      "home": "Duquesne",
+      "neutral": false,
+      "away_score": 70.55,
+      "home_score": 64.56,
+      "home_margin": -6
+    },
+    {
+      "date": "2026-12-30",
+      "away": "Wright State",
+      "home": "Cleveland State",
+      "neutral": false,
+      "away_score": 79.38,
+      "home_score": 65.13,
+      "home_margin": -14.25
+    },
+    {
+      "date": "2026-12-30",
+      "away": "Richmond",
+      "home": "George Mason",
+      "neutral": false,
+      "away_score": 68.15,
+      "home_score": 71.43,
+      "home_margin": 3.28
+    },
+    {
+      "date": "2026-12-30",
+      "away": "URI",
+      "home": "Saint Joe's",
+      "neutral": false,
+      "away_score": 67.35,
+      "home_score": 72.09,
+      "home_margin": 4.74
+    },
+    {
+      "date": "2026-12-30",
+      "away": "La Salle",
+      "home": "Dayton",
+      "neutral": false,
+      "away_score": 66.86,
+      "home_score": 78.35,
+      "home_margin": 11.48
+    },
+    {
+      "date": "2026-12-30",
+      "away": "Akron",
+      "home": "UMass",
+      "neutral": false,
+      "away_score": 68.79,
+      "home_score": 69.02,
+      "home_margin": 0.22
+    },
+    {
+      "date": "2026-12-30",
+      "away": "Boston U",
+      "home": "Loyola (MD)",
+      "neutral": false,
+      "away_score": 75.8,
+      "home_score": 58.52,
+      "home_margin": -17.27
+    },
+    {
+      "date": "2026-12-30",
+      "away": "Furman",
+      "home": "VMI",
+      "neutral": false,
+      "away_score": 78.83,
+      "home_score": 72.31,
+      "home_margin": -6.52
+    },
+    {
+      "date": "2026-12-30",
+      "away": "Temple",
+      "home": "Rice",
+      "neutral": false,
+      "away_score": 76.2,
+      "home_score": 76.04,
+      "home_margin": -0.16
+    },
+    {
+      "date": "2026-12-30",
+      "away": "N. Illinois",
+      "home": "Youngstown St.",
+      "neutral": false,
+      "away_score": 73.61,
+      "home_score": 69.75,
+      "home_margin": -3.85
+    },
+    {
+      "date": "2026-12-30",
+      "away": "Morehead State",
+      "home": "UT Martin",
+      "neutral": false,
+      "away_score": 66.48,
+      "home_score": 79.49,
+      "home_margin": 13
+    },
+    {
+      "date": "2026-12-30",
+      "away": "Colgate",
+      "home": "Bucknell",
+      "neutral": false,
+      "away_score": 69.24,
+      "home_score": 62.54,
+      "home_margin": -6.7
+    },
+    {
+      "date": "2026-12-30",
+      "away": "ETSU",
+      "home": "Mercer",
+      "neutral": false,
+      "away_score": 72.2,
+      "home_score": 75.1,
+      "home_margin": 2.9
+    },
+    {
+      "date": "2026-12-30",
+      "away": "Tulane",
+      "home": "UAB",
+      "neutral": false,
+      "away_score": 78.14,
+      "home_score": 77.48,
+      "home_margin": -0.66
+    },
+    {
+      "date": "2026-12-30",
+      "away": "Green Bay",
+      "home": "Oakland",
+      "neutral": false,
+      "away_score": 76.5,
+      "home_score": 74.05,
+      "home_margin": -2.45
+    },
+    {
+      "date": "2026-12-30",
+      "away": "Chattanooga",
+      "home": "W. Carolina",
+      "neutral": false,
+      "away_score": 72.4,
+      "home_score": 72.44,
+      "home_margin": 0.04
+    },
+    {
+      "date": "2026-12-30",
+      "away": "American",
+      "home": "Lehigh",
+      "neutral": false,
+      "away_score": 73.36,
+      "home_score": 71.35,
+      "home_margin": -2.01
+    },
+    {
+      "date": "2026-12-30",
+      "away": "IU Indianapolis",
+      "home": "N. Kentucky",
+      "neutral": false,
+      "away_score": 77.81,
+      "home_score": 76.97,
+      "home_margin": -0.85
+    },
+    {
+      "date": "2026-12-30",
+      "away": "Stetson",
+      "home": "Little Rock",
+      "neutral": false,
+      "away_score": 76.14,
+      "home_score": 83.45,
+      "home_margin": 7.31
+    },
+    {
+      "date": "2026-12-30",
+      "away": "Milwaukee",
+      "home": "Detroit Mercy",
+      "neutral": false,
+      "away_score": 79.76,
+      "home_score": 72.96,
+      "home_margin": -6.8
+    },
+    {
+      "date": "2026-12-30",
+      "away": "The Citadel",
+      "home": "UNCG",
+      "neutral": false,
+      "away_score": 68.25,
+      "home_score": 73.27,
+      "home_margin": 5.02
+    },
+    {
+      "date": "2026-12-30",
+      "away": "Lindenwood",
+      "home": "SIUE",
+      "neutral": false,
+      "away_score": 63.03,
+      "home_score": 68.03,
+      "home_margin": 5
+    },
+    {
+      "date": "2026-12-30",
+      "away": "Lafayette",
+      "home": "Navy",
+      "neutral": false,
+      "away_score": 72.68,
+      "home_score": 65.39,
+      "home_margin": -7.29
+    },
+    {
+      "date": "2026-12-30",
+      "away": "Army",
+      "home": "Holy Cross",
+      "neutral": false,
+      "away_score": 67.16,
+      "home_score": 68.21,
+      "home_margin": 1.05
+    },
+    {
+      "date": "2026-12-30",
+      "away": "Robert Morris",
+      "home": "Fort Wayne",
+      "neutral": false,
+      "away_score": 64.97,
+      "home_score": 67.54,
+      "home_margin": 2.56
+    }
+  ],
+  "haslam_retrieved_at_utc": "2026-12-30T14:21:00.709Z",
+  "haslam_source": "automated",
+  "haslam_collection_status": "fresh"
+}
