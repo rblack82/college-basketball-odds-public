@@ -51,6 +51,8 @@ async function raw(path,fresh=false){const r=await fetch(`https://raw.githubuser
 const alias={'liu':'longisland','longislanduniversity':'longisland','longisland':'longisland','liusharks':'longisland','stthomasminnesota':'stthomas','westmichigan':'westernmichigan','westkentucky':'westernkentucky','nodakotast':'northdakotast','kansascity':'umkc','tarleton':'tarletonst','tarletonstate':'tarletonst','californiabaptist':'californiabaptist','ut arlington':'utarlington','oregonstate':'oregonst','sanfrancisco':'sanfrancisco','wrightstate':'wrightst','westvirginia':'westvirginia','georgemason':'georgemason','southernillinois':'southernillinois','louisiana':'louisiana','presbyteriancollege':'presbyterian','presbyterian':'presbyterian'};
 // Cross-source NCAA school aliases: only confirmed equivalents; never fuzzy-match unrelated schools.
 const teamAliases={
+  // Confirmed Greg Peterson short names and December 31 spelling variant.
+  'willmary':'williammary','willandmary':'williammary','ncwilimgton':'uncwilmington','northarizona':'northernarizona',
   // Confirmed DraftKings odds / DK Network betting-splits school names.
   'fiu':'floridainternational','floridainternational':'floridainternational','csun':'csunorthridge',
   'connecticut':'uconn','uconn':'uconn',
