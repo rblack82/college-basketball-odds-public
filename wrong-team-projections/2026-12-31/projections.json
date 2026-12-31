@@ -1,159 +1,24 @@
 {
   "date": "2026-12-31",
-  "generated_at_utc": "2026-12-31T13:39:57.873Z",
+  "generated_at_utc": "2026-12-31T17:00:33.283Z",
   "torvik": [
     {
       "date": "2026-12-31",
-      "away": "Marquette",
-      "home": "Creighton",
+      "away": "UC Santa Barbara",
+      "home": "Cal Baptist",
       "neutral": false,
-      "projected_favorite": "Marquette",
-      "home_margin": -1.8,
-      "win_probability": 0.57
+      "projected_favorite": "UC Santa Barbara",
+      "home_margin": -9.8,
+      "win_probability": 0.84
     },
     {
       "date": "2026-12-31",
-      "away": "UConn",
-      "home": "Butler",
+      "away": "UC San Diego",
+      "home": "Cal St. Fullerton",
       "neutral": false,
-      "projected_favorite": "UConn",
-      "home_margin": -6.3,
-      "win_probability": 0.73
-    },
-    {
-      "date": "2026-12-31",
-      "away": "Western Kentucky",
-      "home": "Kennesaw State",
-      "neutral": false,
-      "projected_favorite": "Western Kentucky",
-      "home_margin": -1,
-      "win_probability": 0.54
-    },
-    {
-      "date": "2026-12-31",
-      "away": "Charlotte",
-      "home": "Florida Atlantic",
-      "neutral": false,
-      "projected_favorite": "Charlotte",
-      "home_margin": -1.8,
-      "win_probability": 0.57
-    },
-    {
-      "date": "2026-12-31",
-      "away": "CSU Northridge",
-      "home": "Sacramento State",
-      "neutral": false,
-      "projected_favorite": "Sacramento State",
-      "home_margin": 1.9,
-      "win_probability": 0.56
-    },
-    {
-      "date": "2026-12-31",
-      "away": "North Texas",
-      "home": "Wichita State",
-      "neutral": false,
-      "projected_favorite": "Wichita State",
-      "home_margin": 7.3,
-      "win_probability": 0.76
-    },
-    {
-      "date": "2026-12-31",
-      "away": "Florida International",
-      "home": "New Mexico State",
-      "neutral": false,
-      "projected_favorite": "New Mexico State",
-      "home_margin": 2.8,
-      "win_probability": 0.6
-    },
-    {
-      "date": "2026-12-31",
-      "away": "Middle Tennessee",
-      "home": "Jacksonville State",
-      "neutral": false,
-      "projected_favorite": "Middle Tennessee",
-      "home_margin": -0.2,
-      "win_probability": 0.51
-    },
-    {
-      "date": "2026-12-31",
-      "away": "Cal Poly",
-      "home": "UC Riverside",
-      "neutral": false,
-      "projected_favorite": "Cal Poly",
-      "home_margin": -0.9,
-      "win_probability": 0.53
-    },
-    {
-      "date": "2026-12-31",
-      "away": "Arkansas State",
-      "home": "James Madison",
-      "neutral": false,
-      "projected_favorite": "James Madison",
-      "home_margin": 6.2,
-      "win_probability": 0.71
-    },
-    {
-      "date": "2026-12-31",
-      "away": "Louisiana Tech",
-      "home": "Coastal Carolina",
-      "neutral": false,
-      "projected_favorite": "Coastal Carolina",
-      "home_margin": 1.3,
-      "win_probability": 0.55
-    },
-    {
-      "date": "2026-12-31",
-      "away": "Cornell",
-      "home": "Gonzaga",
-      "neutral": false,
-      "projected_favorite": "Gonzaga",
-      "home_margin": 30.9,
-      "win_probability": 0.98
-    },
-    {
-      "date": "2026-12-31",
-      "away": "Portland State",
-      "home": "Montana State",
-      "neutral": false,
-      "projected_favorite": "Montana State",
-      "home_margin": 8.1,
-      "win_probability": 0.78
-    },
-    {
-      "date": "2026-12-31",
-      "away": "Northeastern",
-      "home": "Charleston",
-      "neutral": false,
-      "projected_favorite": "Charleston",
-      "home_margin": 8,
-      "win_probability": 0.75
-    },
-    {
-      "date": "2026-12-31",
-      "away": "Northern Arizona",
-      "home": "Weber State",
-      "neutral": false,
-      "projected_favorite": "Northern Arizona",
-      "home_margin": -1.4,
-      "win_probability": 0.55
-    },
-    {
-      "date": "2026-12-31",
-      "away": "Campbell",
-      "home": "UNC Wilmington",
-      "neutral": false,
-      "projected_favorite": "UNC Wilmington",
-      "home_margin": 9.4,
+      "projected_favorite": "Cal St. Fullerton",
+      "home_margin": 10.1,
       "win_probability": 0.8
-    },
-    {
-      "date": "2026-12-31",
-      "away": "CSU Bakersfield",
-      "home": "Utah Valley",
-      "neutral": false,
-      "projected_favorite": "Utah Valley",
-      "home_margin": 7.9,
-      "win_probability": 0.76
     },
     {
       "date": "2026-12-31",
@@ -166,69 +31,6 @@
     },
     {
       "date": "2026-12-31",
-      "away": "Jacksonville",
-      "home": "UT Arlington",
-      "neutral": false,
-      "projected_favorite": "UT Arlington",
-      "home_margin": 3.9,
-      "win_probability": 0.64
-    },
-    {
-      "date": "2026-12-31",
-      "away": "Austin Peay",
-      "home": "Queens University",
-      "neutral": false,
-      "projected_favorite": "Queens University",
-      "home_margin": 8.3,
-      "win_probability": 0.77
-    },
-    {
-      "date": "2026-12-31",
-      "away": "North Florida",
-      "home": "Abilene Christian",
-      "neutral": false,
-      "projected_favorite": "Abilene Christian",
-      "home_margin": 5.6,
-      "win_probability": 0.69
-    },
-    {
-      "date": "2026-12-31",
-      "away": "UC San Diego",
-      "home": "Cal State Fullerton",
-      "neutral": false,
-      "projected_favorite": "Cal State Fullerton",
-      "home_margin": 10.1,
-      "win_probability": 0.8
-    },
-    {
-      "date": "2026-12-31",
-      "away": "Florida Gulf Coast",
-      "home": "Central Arkansas",
-      "neutral": false,
-      "projected_favorite": "Central Arkansas",
-      "home_margin": 8.4,
-      "win_probability": 0.78
-    },
-    {
-      "date": "2026-12-31",
-      "away": "Cal Irvine",
-      "home": "Long Beach State",
-      "neutral": false,
-      "projected_favorite": "Cal Irvine",
-      "home_margin": -11.9,
-      "win_probability": 0.86
-    },
-    {
-      "date": "2026-12-31",
-      "away": "North Carolina A&T",
-      "home": "Elon",
-      "neutral": false,
-      "projected_favorite": "Elon",
-      "home_margin": 4.4,
-      "win_probability": 0.67
-    },
-    {
-      "date": "2026-12-31",
       "away": "Eastern Kentucky",
       "home": "West Florida",
       "neutral": false,
@@ -238,39 +40,39 @@
     },
     {
       "date": "2026-12-31",
-      "away": "Drexel",
-      "home": "William & Mary",
+      "away": "Arkansas St.",
+      "home": "James Madison",
       "neutral": false,
-      "projected_favorite": "William & Mary",
+      "projected_favorite": "James Madison",
+      "home_margin": 6.2,
+      "win_probability": 0.71
+    },
+    {
+      "date": "2026-12-31",
+      "away": "Austin Peay",
+      "home": "Queens",
+      "neutral": false,
+      "projected_favorite": "Queens",
+      "home_margin": 8.3,
+      "win_probability": 0.77
+    },
+    {
+      "date": "2026-12-31",
+      "away": "Cornell",
+      "home": "Gonzaga",
+      "neutral": false,
+      "projected_favorite": "Gonzaga",
+      "home_margin": 30.9,
+      "win_probability": 0.98
+    },
+    {
+      "date": "2026-12-31",
+      "away": "Southern Miss",
+      "home": "Georgia St.",
+      "neutral": false,
+      "projected_favorite": "Georgia St.",
       "home_margin": 8.6,
       "win_probability": 0.78
-    },
-    {
-      "date": "2026-12-31",
-      "away": "Utah Tech",
-      "home": "Idaho",
-      "neutral": false,
-      "projected_favorite": "Idaho",
-      "home_margin": 6.2,
-      "win_probability": 0.72
-    },
-    {
-      "date": "2026-12-31",
-      "away": "Northern Colorado",
-      "home": "Montana",
-      "neutral": false,
-      "projected_favorite": "Montana",
-      "home_margin": 4.4,
-      "win_probability": 0.68
-    },
-    {
-      "date": "2026-12-31",
-      "away": "UC Santa Barbara",
-      "home": "California Baptist",
-      "neutral": false,
-      "projected_favorite": "UC Santa Barbara",
-      "home_margin": -9.8,
-      "win_probability": 0.84
     },
     {
       "date": "2026-12-31",
@@ -283,12 +85,156 @@
     },
     {
       "date": "2026-12-31",
-      "away": "Southern Mississippi",
-      "home": "Georgia State",
+      "away": "Connecticut",
+      "home": "Butler",
       "neutral": false,
-      "projected_favorite": "Georgia State",
+      "projected_favorite": "Connecticut",
+      "home_margin": -6.3,
+      "win_probability": 0.73
+    },
+    {
+      "date": "2026-12-31",
+      "away": "Cal St. Northridge",
+      "home": "Sacramento St.",
+      "neutral": false,
+      "projected_favorite": "Sacramento St.",
+      "home_margin": 1.9,
+      "win_probability": 0.56
+    },
+    {
+      "date": "2026-12-31",
+      "away": "Drexel",
+      "home": "William & Mary",
+      "neutral": false,
+      "projected_favorite": "William & Mary",
       "home_margin": 8.6,
       "win_probability": 0.78
+    },
+    {
+      "date": "2026-12-31",
+      "away": "Southeast Missouri St.",
+      "home": "Eastern Illinois",
+      "neutral": false,
+      "projected_favorite": "Southeast Missouri St.",
+      "home_margin": -3,
+      "win_probability": 0.62
+    },
+    {
+      "date": "2026-12-31",
+      "away": "Campbell",
+      "home": "UNC Wilmington",
+      "neutral": false,
+      "projected_favorite": "UNC Wilmington",
+      "home_margin": 9.4,
+      "win_probability": 0.8
+    },
+    {
+      "date": "2026-12-31",
+      "away": "Tennessee St.",
+      "home": "Southern Indiana",
+      "neutral": false,
+      "projected_favorite": "Tennessee St.",
+      "home_margin": -9.5,
+      "win_probability": 0.82
+    },
+    {
+      "date": "2026-12-31",
+      "away": "UC Irvine",
+      "home": "Long Beach St.",
+      "neutral": false,
+      "projected_favorite": "UC Irvine",
+      "home_margin": -11.9,
+      "win_probability": 0.86
+    },
+    {
+      "date": "2026-12-31",
+      "away": "Cal St. Bakersfield",
+      "home": "Utah Valley",
+      "neutral": false,
+      "projected_favorite": "Utah Valley",
+      "home_margin": 7.9,
+      "win_probability": 0.76
+    },
+    {
+      "date": "2026-12-31",
+      "away": "North Carolina A&T",
+      "home": "Elon",
+      "neutral": false,
+      "projected_favorite": "Elon",
+      "home_margin": 4.4,
+      "win_probability": 0.67
+    },
+    {
+      "date": "2026-12-31",
+      "away": "Florida Gulf Coast",
+      "home": "Central Arkansas",
+      "neutral": false,
+      "projected_favorite": "Central Arkansas",
+      "home_margin": 8.4,
+      "win_probability": 0.78
+    },
+    {
+      "date": "2026-12-31",
+      "away": "Middle Tennessee",
+      "home": "Jacksonville St.",
+      "neutral": false,
+      "projected_favorite": "Middle Tennessee",
+      "home_margin": -0.2,
+      "win_probability": 0.51
+    },
+    {
+      "date": "2026-12-31",
+      "away": "Marquette",
+      "home": "Creighton",
+      "neutral": false,
+      "projected_favorite": "Marquette",
+      "home_margin": -1.8,
+      "win_probability": 0.57
+    },
+    {
+      "date": "2026-12-31",
+      "away": "Jacksonville",
+      "home": "UT Arlington",
+      "neutral": false,
+      "projected_favorite": "UT Arlington",
+      "home_margin": 3.9,
+      "win_probability": 0.64
+    },
+    {
+      "date": "2026-12-31",
+      "away": "Northeastern",
+      "home": "Charleston",
+      "neutral": false,
+      "projected_favorite": "Charleston",
+      "home_margin": 8,
+      "win_probability": 0.75
+    },
+    {
+      "date": "2026-12-31",
+      "away": "Louisiana Monroe",
+      "home": "Old Dominion",
+      "neutral": false,
+      "projected_favorite": "Old Dominion",
+      "home_margin": 13,
+      "win_probability": 0.9
+    },
+    {
+      "date": "2026-12-31",
+      "away": "Louisiana Tech",
+      "home": "Coastal Carolina",
+      "neutral": false,
+      "projected_favorite": "Coastal Carolina",
+      "home_margin": 1.3,
+      "win_probability": 0.55
+    },
+    {
+      "date": "2026-12-31",
+      "away": "Troy",
+      "home": "Appalachian St.",
+      "neutral": false,
+      "projected_favorite": "Appalachian St.",
+      "home_margin": 9.7,
+      "win_probability": 0.85
     },
     {
       "date": "2026-12-31",
@@ -301,48 +247,84 @@
     },
     {
       "date": "2026-12-31",
-      "away": "South Alabama",
-      "home": "Marshall",
+      "away": "Cal Poly",
+      "home": "UC Riverside",
       "neutral": false,
-      "projected_favorite": "Marshall",
-      "home_margin": 8.5,
-      "win_probability": 0.79
+      "projected_favorite": "Cal Poly",
+      "home_margin": -0.9,
+      "win_probability": 0.53
     },
     {
       "date": "2026-12-31",
-      "away": "Southern Utah",
-      "home": "Eastern Washington",
+      "away": "FIU",
+      "home": "New Mexico St.",
       "neutral": false,
-      "projected_favorite": "Eastern Washington",
-      "home_margin": 6.4,
-      "win_probability": 0.73
+      "projected_favorite": "New Mexico St.",
+      "home_margin": 2.8,
+      "win_probability": 0.6
     },
     {
       "date": "2026-12-31",
-      "away": "Tennessee State",
-      "home": "Southern Indiana",
+      "away": "North Texas",
+      "home": "Wichita St.",
       "neutral": false,
-      "projected_favorite": "Tennessee State",
-      "home_margin": -9.5,
-      "win_probability": 0.82
+      "projected_favorite": "Wichita St.",
+      "home_margin": 7.3,
+      "win_probability": 0.76
     },
     {
       "date": "2026-12-31",
-      "away": "SE Missouri State",
-      "home": "Eastern Illinois",
+      "away": "Northern Colorado",
+      "home": "Montana",
       "neutral": false,
-      "projected_favorite": "SE Missouri State",
-      "home_margin": -3,
-      "win_probability": 0.62
+      "projected_favorite": "Montana",
+      "home_margin": 4.4,
+      "win_probability": 0.68
     },
     {
       "date": "2026-12-31",
-      "away": "Troy",
-      "home": "Appalachian State",
+      "away": "Portland St.",
+      "home": "Montana St.",
       "neutral": false,
-      "projected_favorite": "Appalachian State",
-      "home_margin": 9.7,
-      "win_probability": 0.85
+      "projected_favorite": "Montana St.",
+      "home_margin": 8.1,
+      "win_probability": 0.78
+    },
+    {
+      "date": "2026-12-31",
+      "away": "Northern Arizona",
+      "home": "Weber St.",
+      "neutral": false,
+      "projected_favorite": "Northern Arizona",
+      "home_margin": -1.4,
+      "win_probability": 0.55
+    },
+    {
+      "date": "2026-12-31",
+      "away": "Western Kentucky",
+      "home": "Kennesaw St.",
+      "neutral": false,
+      "projected_favorite": "Western Kentucky",
+      "home_margin": -1,
+      "win_probability": 0.54
+    },
+    {
+      "date": "2026-12-31",
+      "away": "Missouri St.",
+      "home": "Sam Houston St.",
+      "neutral": false,
+      "projected_favorite": "Sam Houston St.",
+      "home_margin": 17,
+      "win_probability": 0.94
+    },
+    {
+      "date": "2026-12-31",
+      "away": "North Florida",
+      "home": "Abilene Christian",
+      "neutral": false,
+      "projected_favorite": "Abilene Christian",
+      "home_margin": 5.6,
+      "win_probability": 0.69
     },
     {
       "date": "2026-12-31",
@@ -355,25 +337,43 @@
     },
     {
       "date": "2026-12-31",
-      "away": "Missouri State",
-      "home": "Sam Houston State",
+      "away": "Southern Utah",
+      "home": "Eastern Washington",
       "neutral": false,
-      "projected_favorite": "Sam Houston State",
-      "home_margin": 17,
-      "win_probability": 0.94
+      "projected_favorite": "Eastern Washington",
+      "home_margin": 6.4,
+      "win_probability": 0.73
     },
     {
       "date": "2026-12-31",
-      "away": "UL Monroe",
-      "home": "Old Dominion",
+      "away": "Charlotte",
+      "home": "Florida Atlantic",
       "neutral": false,
-      "projected_favorite": "Old Dominion",
-      "home_margin": 13,
-      "win_probability": 0.9
+      "projected_favorite": "Charlotte",
+      "home_margin": -1.8,
+      "win_probability": 0.57
+    },
+    {
+      "date": "2026-12-31",
+      "away": "Utah Tech",
+      "home": "Idaho",
+      "neutral": false,
+      "projected_favorite": "Idaho",
+      "home_margin": 6.2,
+      "win_probability": 0.72
+    },
+    {
+      "date": "2026-12-31",
+      "away": "South Alabama",
+      "home": "Marshall",
+      "neutral": false,
+      "projected_favorite": "Marshall",
+      "home_margin": 8.5,
+      "win_probability": 0.79
     }
   ],
-  "torvik_retrieved_at_utc": "2026-12-31T13:39:57.873Z",
-  "torvik_source": "manual",
+  "torvik_retrieved_at_utc": "2026-12-31T17:00:33.020Z",
+  "torvik_source": "automated",
   "torvik_collection_status": "fresh",
   "haslam": [
     {
@@ -746,7 +746,7 @@
       "home_margin": -1.59
     }
   ],
-  "haslam_retrieved_at_utc": "2026-12-31T13:00:25.696Z",
+  "haslam_retrieved_at_utc": "2026-12-31T17:00:33.169Z",
   "haslam_source": "automated",
   "haslam_collection_status": "fresh"
 }
