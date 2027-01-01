@@ -1,0 +1,261 @@
+{
+  "collected_at_central": "2027-01-01T09:06:07.872747-06:00",
+  "source": "https://dknetwork.draftkings.com/draftkings-sportsbook-betting-splits/",
+  "sport_id": "92483",
+  "moneyline_games": 12,
+  "spread_games": 12,
+  "games": [
+    {
+      "away": "Canisius",
+      "home": "Marist",
+      "moneyline": {
+        "away": "Canisius",
+        "home": "Marist",
+        "line": "-930",
+        "handle_pct": 94,
+        "bets_pct": 84,
+        "difference": 10
+      },
+      "spread": {
+        "away": "Canisius",
+        "home": "Marist",
+        "line": "-13.5",
+        "handle_pct": 100,
+        "bets_pct": 80,
+        "difference": 20
+      },
+      "status": "PASS"
+    },
+    {
+      "away": "Charleston Southern",
+      "home": "Longwood",
+      "moneyline": {
+        "away": "Charleston Southern",
+        "home": "Longwood",
+        "line": "-170",
+        "handle_pct": 98,
+        "bets_pct": 66,
+        "difference": 32
+      },
+      "spread": {
+        "away": "Charleston Southern",
+        "home": "Longwood",
+        "line": "-3.5",
+        "handle_pct": 94,
+        "bets_pct": 71,
+        "difference": 23
+      },
+      "status": "PASS"
+    },
+    {
+      "away": "Drake",
+      "home": "Murray State",
+      "moneyline": {
+        "away": "Drake",
+        "home": "Murray State",
+        "line": "-1760",
+        "handle_pct": 9,
+        "bets_pct": 85,
+        "difference": -76
+      },
+      "spread": {
+        "away": "Drake",
+        "home": "Murray State",
+        "line": "-16.5",
+        "handle_pct": 96,
+        "bets_pct": 82,
+        "difference": 14
+      },
+      "status": "FAIL"
+    },
+    {
+      "away": "Fairfield",
+      "home": "Rider",
+      "moneyline": {
+        "away": "Fairfield",
+        "home": "Rider",
+        "line": "+336",
+        "handle_pct": 16,
+        "bets_pct": 11,
+        "difference": 5
+      },
+      "spread": {
+        "away": "Fairfield",
+        "home": "Rider",
+        "line": "+8.5",
+        "handle_pct": 44,
+        "bets_pct": 22,
+        "difference": 22
+      },
+      "status": "PASS"
+    },
+    {
+      "away": "Gardner-Webb",
+      "home": "Winthrop",
+      "moneyline": {
+        "away": "Gardner-Webb",
+        "home": "Winthrop",
+        "line": "-256",
+        "handle_pct": 88,
+        "bets_pct": 83,
+        "difference": 5
+      },
+      "spread": {
+        "away": "Gardner-Webb",
+        "home": "Winthrop",
+        "line": "-5.5",
+        "handle_pct": 83,
+        "bets_pct": 80,
+        "difference": 3
+      },
+      "status": "PASS"
+    },
+    {
+      "away": "Illinois Chicago",
+      "home": "Belmont",
+      "moneyline": {
+        "away": "Illinois Chicago",
+        "home": "Belmont",
+        "line": "-101",
+        "handle_pct": 96,
+        "bets_pct": 71,
+        "difference": 25
+      },
+      "spread": {
+        "away": "Illinois Chicago",
+        "home": "Belmont",
+        "line": "+1.5",
+        "handle_pct": 100,
+        "bets_pct": 92,
+        "difference": 8
+      },
+      "status": "PASS"
+    },
+    {
+      "away": "Iona",
+      "home": "Siena",
+      "moneyline": {
+        "away": "Iona",
+        "home": "Siena",
+        "line": "-375",
+        "handle_pct": 94,
+        "bets_pct": 97,
+        "difference": -3
+      },
+      "spread": {
+        "away": "Iona",
+        "home": "Siena",
+        "line": "-8.5",
+        "handle_pct": 90,
+        "bets_pct": 82,
+        "difference": 8
+      },
+      "status": "FAIL"
+    },
+    {
+      "away": "Merrimack",
+      "home": "Manhattan",
+      "moneyline": {
+        "away": "Merrimack",
+        "home": "Manhattan",
+        "line": "+147",
+        "handle_pct": 56,
+        "bets_pct": 40,
+        "difference": 16
+      },
+      "spread": {
+        "away": "Merrimack",
+        "home": "Manhattan",
+        "line": "+4.5",
+        "handle_pct": 42,
+        "bets_pct": 50,
+        "difference": -8
+      },
+      "status": "FAIL"
+    },
+    {
+      "away": "Niagara",
+      "home": "Sacred Heart",
+      "moneyline": {
+        "away": "Niagara",
+        "home": "Sacred Heart",
+        "line": "-223",
+        "handle_pct": 69,
+        "bets_pct": 63,
+        "difference": 6
+      },
+      "spread": {
+        "away": "Niagara",
+        "home": "Sacred Heart",
+        "line": "-5.5",
+        "handle_pct": 57,
+        "bets_pct": 81,
+        "difference": -24
+      },
+      "status": "FAIL"
+    },
+    {
+      "away": "Presbyterian",
+      "home": "Radford",
+      "moneyline": {
+        "away": "Presbyterian",
+        "home": "Radford",
+        "line": "-121",
+        "handle_pct": 67,
+        "bets_pct": 40,
+        "difference": 27
+      },
+      "spread": {
+        "away": "Presbyterian",
+        "home": "Radford",
+        "line": "-1.5",
+        "handle_pct": 90,
+        "bets_pct": 44,
+        "difference": 46
+      },
+      "status": "PASS"
+    },
+    {
+      "away": "Saint Peters",
+      "home": "Quinnipiac",
+      "moneyline": {
+        "away": "Saint Peters",
+        "home": "Quinnipiac",
+        "line": "-178",
+        "handle_pct": 100,
+        "bets_pct": 86,
+        "difference": 14
+      },
+      "spread": {
+        "away": "Saint Peters",
+        "home": "Quinnipiac",
+        "line": "-3.5",
+        "handle_pct": 100,
+        "bets_pct": 92,
+        "difference": 8
+      },
+      "status": "PASS"
+    },
+    {
+      "away": "UNC Asheville",
+      "home": "USC Upstate",
+      "moneyline": {
+        "away": "UNC Asheville",
+        "home": "USC Upstate",
+        "line": "-110",
+        "handle_pct": 60,
+        "bets_pct": 43,
+        "difference": 17
+      },
+      "spread": {
+        "away": "UNC Asheville",
+        "home": "USC Upstate",
+        "line": "+1.5",
+        "handle_pct": 37,
+        "bets_pct": 11,
+        "difference": 26
+      },
+      "status": "PASS"
+    }
+  ]
+}
