@@ -1,0 +1,230 @@
+{
+  "date": "2027-01-01",
+  "generated_at_utc": "2027-01-02T00:28:51.288Z",
+  "torvik": [
+    {
+      "date": "2027-01-01",
+      "away": "Canisius",
+      "home": "Marist",
+      "neutral": false,
+      "projected_favorite": "Marist",
+      "home_margin": 9.4,
+      "win_probability": 0.84
+    },
+    {
+      "date": "2027-01-01",
+      "away": "Saint Peter's",
+      "home": "Quinnipiac",
+      "neutral": false,
+      "projected_favorite": "Quinnipiac",
+      "home_margin": 4.4,
+      "win_probability": 0.69
+    },
+    {
+      "date": "2027-01-01",
+      "away": "Illinois Chicago",
+      "home": "Belmont",
+      "neutral": false,
+      "projected_favorite": "Belmont",
+      "home_margin": 1.9,
+      "win_probability": 0.58
+    },
+    {
+      "date": "2027-01-01",
+      "away": "Drake",
+      "home": "Murray St.",
+      "neutral": false,
+      "projected_favorite": "Murray St.",
+      "home_margin": 16.9,
+      "win_probability": 0.92
+    },
+    {
+      "date": "2027-01-01",
+      "away": "Merrimack",
+      "home": "Manhattan",
+      "neutral": false,
+      "projected_favorite": "Merrimack",
+      "home_margin": -4,
+      "win_probability": 0.67
+    },
+    {
+      "date": "2027-01-01",
+      "away": "Charleston Southern",
+      "home": "Longwood",
+      "neutral": false,
+      "projected_favorite": "Longwood",
+      "home_margin": 7,
+      "win_probability": 0.73
+    },
+    {
+      "date": "2027-01-01",
+      "away": "Fairfield",
+      "home": "Rider",
+      "neutral": false,
+      "projected_favorite": "Fairfield",
+      "home_margin": -7.5,
+      "win_probability": 0.78
+    },
+    {
+      "date": "2027-01-01",
+      "away": "Presbyterian",
+      "home": "Radford",
+      "neutral": false,
+      "projected_favorite": "Radford",
+      "home_margin": 0,
+      "win_probability": 0.5
+    },
+    {
+      "date": "2027-01-01",
+      "away": "Iona",
+      "home": "Siena",
+      "neutral": false,
+      "projected_favorite": "Siena",
+      "home_margin": 8.7,
+      "win_probability": 0.78
+    },
+    {
+      "date": "2027-01-01",
+      "away": "Niagara",
+      "home": "Sacred Heart",
+      "neutral": false,
+      "projected_favorite": "Sacred Heart",
+      "home_margin": 4.8,
+      "win_probability": 0.67
+    },
+    {
+      "date": "2027-01-01",
+      "away": "Gardner Webb",
+      "home": "Winthrop",
+      "neutral": false,
+      "projected_favorite": "Winthrop",
+      "home_margin": 7.3,
+      "win_probability": 0.74
+    },
+    {
+      "date": "2027-01-01",
+      "away": "UNC Asheville",
+      "home": "USC Upstate",
+      "neutral": false,
+      "projected_favorite": "UNC Asheville",
+      "home_margin": -2.2,
+      "win_probability": 0.59
+    }
+  ],
+  "torvik_retrieved_at_utc": "2027-01-01T11:16:25.958Z",
+  "torvik_source": "automated",
+  "torvik_collection_status": "retained",
+  "haslam": [
+    {
+      "date": "2027-01-01",
+      "away": "Drake",
+      "home": "Murray State",
+      "neutral": false,
+      "away_score": 66.98,
+      "home_score": 83.36,
+      "home_margin": 16.38
+    },
+    {
+      "date": "2027-01-01",
+      "away": "Iona",
+      "home": "Siena",
+      "neutral": false,
+      "away_score": 75.86,
+      "home_score": 86.26,
+      "home_margin": 10.4
+    },
+    {
+      "date": "2027-01-01",
+      "away": "UIC",
+      "home": "Belmont",
+      "neutral": false,
+      "away_score": 65.64,
+      "home_score": 67.44,
+      "home_margin": 1.8
+    },
+    {
+      "date": "2027-01-01",
+      "away": "Presbyterian",
+      "home": "Radford",
+      "neutral": false,
+      "away_score": 70.44,
+      "home_score": 70.98,
+      "home_margin": 0.53
+    },
+    {
+      "date": "2027-01-01",
+      "away": "Merrimack",
+      "home": "Manhattan",
+      "neutral": false,
+      "away_score": 68.69,
+      "home_score": 65.24,
+      "home_margin": -3.45
+    },
+    {
+      "date": "2027-01-01",
+      "away": "Fairfield",
+      "home": "Rider",
+      "neutral": false,
+      "away_score": 73.78,
+      "home_score": 63.52,
+      "home_margin": -10.26
+    },
+    {
+      "date": "2027-01-01",
+      "away": "Charleston So.",
+      "home": "Longwood",
+      "neutral": false,
+      "away_score": 79.7,
+      "home_score": 84.1,
+      "home_margin": 4.4
+    },
+    {
+      "date": "2027-01-01",
+      "away": "Gardner-Webb",
+      "home": "Winthrop",
+      "neutral": false,
+      "away_score": 77.79,
+      "home_score": 81.38,
+      "home_margin": 3.59
+    },
+    {
+      "date": "2027-01-01",
+      "away": "Niagara",
+      "home": "Sacred Heart",
+      "neutral": false,
+      "away_score": 78.44,
+      "home_score": 83.08,
+      "home_margin": 4.64
+    },
+    {
+      "date": "2027-01-01",
+      "away": "Canisius",
+      "home": "Marist",
+      "neutral": false,
+      "away_score": 60.76,
+      "home_score": 71.77,
+      "home_margin": 11.01
+    },
+    {
+      "date": "2027-01-01",
+      "away": "UNC Asheville",
+      "home": "USC Upstate",
+      "neutral": false,
+      "away_score": 69.53,
+      "home_score": 71.18,
+      "home_margin": 1.65
+    },
+    {
+      "date": "2027-01-01",
+      "away": "St. Peter's",
+      "home": "Quinnipiac",
+      "neutral": false,
+      "away_score": 61.13,
+      "home_score": 63.27,
+      "home_margin": 2.14
+    }
+  ],
+  "haslam_retrieved_at_utc": "2027-01-02T00:28:45.254Z",
+  "haslam_source": "automated",
+  "haslam_collection_status": "fresh"
+}
